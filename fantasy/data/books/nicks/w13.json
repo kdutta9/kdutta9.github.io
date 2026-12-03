@@ -1,0 +1,3255 @@
+{
+  "id": "nicks",
+  "week": 13,
+  "season": "2026",
+  "bookName": "NICK'S SPORTSBOOK",
+  "tagline": "Official betting partner of Nick's",
+  "displayName": "Nick's",
+  "stakes": {
+    "buyIn": "$50",
+    "pot": "$600",
+    "structure": "places-1-through-4-pay",
+    "payouts": [
+      {
+        "place": 1,
+        "label": "$450",
+        "note": "the rest of the pot"
+      },
+      {
+        "place": 2,
+        "label": "$100",
+        "note": null
+      },
+      {
+        "place": 3,
+        "label": "$50",
+        "note": "buy-in back"
+      },
+      {
+        "place": 4,
+        "label": "the interest",
+        "note": "accrued interest on the pot sitting in a SoFi HYSA at 4.50% APY"
+      }
+    ],
+    "hysa": {
+      "principal": 600,
+      "apy": 0.045,
+      "start": "2026-09-01",
+      "payout": "2026-12-30",
+      "_comment": "4th place prize is COMPUTED, not fixed. See DESIGN.md 6.2."
+    }
+  },
+  "preview": {
+    "standfirst": "Twelve seats, six hundred dollars, and four of them get paid. This is the flattest field the model has priced — and one seat it has already given up on.",
+    "paragraphs": [
+      "Start with the shape of the board, because it is the whole story. In a perfectly even twelve-team league every seat would hold an 8.3% title chance. The favourite here holds 12.9%. The longshot holds 3.8%. That is a 3.4× spread between the best and worst rosters in the league, which sounds like a lot until you look at what the same number does one league over, where it is nearly double. Nobody in this room drafted their way to a championship. They drafted their way to a coin flip with a slight lean, and then they will spend fourteen weeks pretending otherwise.",
+      "The money is what makes this league read differently from a normal one. Four places pay, and they pay in descending order of dignity: four hundred and fifty dollars, then one hundred, then your buy-in handed back to you, then — for fourth exactly — whatever interest the pot happened to earn sitting in a savings account since September. That last prize is real, it is computed live further down this page, and at the time of writing it would not cover a sandwich. It is also the funniest line on either sheet, because somebody is going to finish fourth and have to decide whether to be happy about it.",
+      "Because four places pay, the number that actually governs this room is not the championship — it is the MONEY column in the table above, the chance a season ends with something in your hand. The favourite sits at 45.6%. Chris, at the bottom, sits at 18.1%. Every other seat is somewhere between, which is another way of saying almost everybody here is genuinely live and will still be genuinely live in November. Read the gold blocks rather than the ladders: four of twelve finishes pay in this league, and how much gold a seat carries is the whole of its season.",
+      "Then there are the forfeits. Last place spends a day at Bus Stop, open to close, with an hour off for every beer he drinks and an hour back on for every ten the rest of the league drinks — a punishment whose incentives are so badly designed that it loops back around to perfect. And every single week, the low scorer sings at Silver Clouds, with the song chosen by that week's high scorer. Those two markets are priced together on the week card, because they are not independent events: a hundred and forty point week makes you the DJ and makes somebody else the singer.",
+      "Which brings us to the seat this book has already buried. Chris drew a roster that finishes last in all seven futures markets on this sheet — last in the championship, last in top two, last in money back, last in the playoffs, last in the bye, last in points, and, inevitably, first in the Bus Stop at +370. His lineup forfeits its kicker slot outright, because nobody eligible is on the roster, which is worth about eight points a week he is spotting the field. He also never set a team name. And on the opening weekend of the season, his Golden Bears lost to UCLA. The house has taken the liberty of naming the seat for him."
+    ],
+    "writtenWeek": 1
+  },
+  "meta": {
+    "seed": 1592561723,
+    "sims": 25000,
+    "sources": "SLEEPER PROJECTIONS · 25K SIMS · VARIANCE FIT ON 2025 RESIDUALS",
+    "pulledAt": "2026-12-03T06:01:40.415Z",
+    "playersDate": "2026-12-03",
+    "scoringKeys": 48,
+    "throughWeek": 14,
+    "mae": 0.0239,
+    "overrides": [],
+    "disclosures": [
+      "Rosters frozen as of the pull — trades and pickups after it are not priced. A slot nobody on the roster can play is priced at the best free agent eligible for it, and marked waivers.",
+      "Lineups simulated as optimal; real managers are not, so totals run a touch high.",
+      "Player scores drawn independently, so stacked rosters are slightly under-varianced and moneylines run slightly long.",
+      "Season futures assume this week's rosters play out the year. Injuries, trades and the waiver wire are not forecast — only the historical size of that error is.",
+      "Playoff seeding is simulated on wins then points-for, and playoff games are simulated as games, not decided by season totals.",
+      "Not real betting."
+    ]
+  },
+  "matchups": [
+    {
+      "a": {
+        "rosterId": 4,
+        "manager": "arnst",
+        "team": "Need Loan HMU"
+      },
+      "b": {
+        "rosterId": 5,
+        "manager": "Christopheryu21",
+        "team": "Need Crumbs HMU"
+      },
+      "moneyline": {
+        "pA": 54.1,
+        "a": "−140",
+        "b": "+105"
+      },
+      "spread": {
+        "line": -3.5,
+        "a": "−3.5",
+        "b": "+3.5",
+        "price": "−110",
+        "pCover": 49.8
+      },
+      "total": {
+        "line": 253,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 50.1
+      },
+      "projected": {
+        "a": 129,
+        "b": 125.6
+      },
+      "simMedian": {
+        "a": 127.5,
+        "b": 124.2
+      }
+    },
+    {
+      "a": {
+        "rosterId": 6,
+        "manager": "Keeyan99",
+        "team": "Comet club?"
+      },
+      "b": {
+        "rosterId": 11,
+        "manager": "FonckYou",
+        "team": "Gus’s Balls"
+      },
+      "moneyline": {
+        "pA": 70.7,
+        "a": "−320",
+        "b": "+220"
+      },
+      "spread": {
+        "line": -17,
+        "a": "−17.0",
+        "b": "+17.0",
+        "price": "−110",
+        "pCover": 50.2
+      },
+      "total": {
+        "line": 250.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.8
+      },
+      "projected": {
+        "a": 134.4,
+        "b": 117.1
+      },
+      "simMedian": {
+        "a": 133,
+        "b": 115.8
+      }
+    },
+    {
+      "a": {
+        "rosterId": 9,
+        "manager": "goochsniffer2nd",
+        "team": "Loan Shark"
+      },
+      "b": {
+        "rosterId": 3,
+        "manager": "jc199",
+        "team": "Return of the Menace"
+      },
+      "moneyline": {
+        "pA": 57.2,
+        "a": "−160",
+        "b": "+115"
+      },
+      "spread": {
+        "line": -5.5,
+        "a": "−5.5",
+        "b": "+5.5",
+        "price": "−110",
+        "pCover": 50.2
+      },
+      "total": {
+        "line": 240.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.9
+      },
+      "projected": {
+        "a": 123.5,
+        "b": 118.4
+      },
+      "simMedian": {
+        "a": 122.3,
+        "b": 116.9
+      }
+    },
+    {
+      "a": {
+        "rosterId": 7,
+        "manager": "prozan",
+        "team": "Perc Thuggins"
+      },
+      "b": {
+        "rosterId": 2,
+        "manager": "rnath499",
+        "team": "Haircut Haircut 🗣️"
+      },
+      "moneyline": {
+        "pA": 80.6,
+        "a": "−650",
+        "b": "+380"
+      },
+      "spread": {
+        "line": -28.5,
+        "a": "−28.5",
+        "b": "+28.5",
+        "price": "−110",
+        "pCover": 50
+      },
+      "total": {
+        "line": 253.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.9
+      },
+      "projected": {
+        "a": 141.6,
+        "b": 112.8
+      },
+      "simMedian": {
+        "a": 140.2,
+        "b": 111.7
+      }
+    },
+    {
+      "a": {
+        "rosterId": 8,
+        "manager": "A5Kobe",
+        "team": "Beriousbeast"
+      },
+      "b": {
+        "rosterId": 10,
+        "manager": "MBurnes",
+        "team": "George Droyd"
+      },
+      "moneyline": {
+        "pA": 78.8,
+        "a": "−560",
+        "b": "+340"
+      },
+      "spread": {
+        "line": -25.5,
+        "a": "−25.5",
+        "b": "+25.5",
+        "price": "−110",
+        "pCover": 49.9
+      },
+      "total": {
+        "line": 257.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.9
+      },
+      "projected": {
+        "a": 142.7,
+        "b": 116.6
+      },
+      "simMedian": {
+        "a": 141,
+        "b": 115.3
+      }
+    },
+    {
+      "a": {
+        "rosterId": 1,
+        "manager": "kdutta",
+        "team": "Garbers mirror selfie"
+      },
+      "b": {
+        "rosterId": 12,
+        "manager": "TheHumSack",
+        "team": "Death By Foriegn War "
+      },
+      "moneyline": {
+        "pA": 87.1,
+        "a": "−1450",
+        "b": "+620"
+      },
+      "spread": {
+        "line": -35.5,
+        "a": "−35.5",
+        "b": "+35.5",
+        "price": "−110",
+        "pCover": 49.8
+      },
+      "total": {
+        "line": 257.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.9
+      },
+      "projected": {
+        "a": 147.1,
+        "b": 111.6
+      },
+      "simMedian": {
+        "a": 145.9,
+        "b": 110.1
+      }
+    }
+  ],
+  "punishment": {
+    "weekly": {
+      "name": "KARAOKE",
+      "copy": "Low scorer of the week sings at Silver Clouds. The week's high scorer picks the song.",
+      "rows": [
+        {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War ",
+          "pct": 18.8,
+          "price": "+330"
+        },
+        {
+          "rosterId": 2,
+          "manager": "rnath499",
+          "team": "Haircut Haircut 🗣️",
+          "pct": 18.1,
+          "price": "+340"
+        },
+        {
+          "rosterId": 10,
+          "manager": "MBurnes",
+          "team": "George Droyd",
+          "pct": 13.1,
+          "price": "+510"
+        },
+        {
+          "rosterId": 3,
+          "manager": "jc199",
+          "team": "Return of the Menace",
+          "pct": 12.3,
+          "price": "+550"
+        },
+        {
+          "rosterId": 11,
+          "manager": "FonckYou",
+          "team": "Gus’s Balls",
+          "pct": 12.1,
+          "price": "+560"
+        },
+        {
+          "rosterId": 9,
+          "manager": "goochsniffer2nd",
+          "team": "Loan Shark",
+          "pct": 7.7,
+          "price": "+940"
+        },
+        {
+          "rosterId": 5,
+          "manager": "Christopheryu21",
+          "team": "Need Crumbs HMU",
+          "pct": 6.5,
+          "price": "+1150"
+        },
+        {
+          "rosterId": 4,
+          "manager": "arnst",
+          "team": "Need Loan HMU",
+          "pct": 4.6,
+          "price": "+1650"
+        },
+        {
+          "rosterId": 6,
+          "manager": "Keeyan99",
+          "team": "Comet club?",
+          "pct": 3,
+          "price": "+2600"
+        },
+        {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins",
+          "pct": 1.6,
+          "price": "+4800"
+        },
+        {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast",
+          "pct": 1.4,
+          "price": "+5500"
+        },
+        {
+          "rosterId": 1,
+          "manager": "kdutta",
+          "team": "Garbers mirror selfie",
+          "pct": 0.7,
+          "price": "+11000"
+        }
+      ]
+    },
+    "paired": {
+      "name": "SONG SELECT",
+      "copy": "Sets the song. Low scorer of the week sings at Silver Clouds. The week's high scorer picks the song.",
+      "rows": [
+        {
+          "rosterId": 1,
+          "manager": "kdutta",
+          "team": "Garbers mirror selfie",
+          "pct": 23.6,
+          "price": "+240"
+        },
+        {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast",
+          "pct": 18.6,
+          "price": "+330"
+        },
+        {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins",
+          "pct": 18.4,
+          "price": "+340"
+        },
+        {
+          "rosterId": 6,
+          "manager": "Keeyan99",
+          "team": "Comet club?",
+          "pct": 10.9,
+          "price": "+630"
+        },
+        {
+          "rosterId": 4,
+          "manager": "arnst",
+          "team": "Need Loan HMU",
+          "pct": 7.1,
+          "price": "+1000"
+        },
+        {
+          "rosterId": 5,
+          "manager": "Christopheryu21",
+          "team": "Need Crumbs HMU",
+          "pct": 5.4,
+          "price": "+1400"
+        },
+        {
+          "rosterId": 9,
+          "manager": "goochsniffer2nd",
+          "team": "Loan Shark",
+          "pct": 4.5,
+          "price": "+1650"
+        },
+        {
+          "rosterId": 3,
+          "manager": "jc199",
+          "team": "Return of the Menace",
+          "pct": 3.1,
+          "price": "+2500"
+        },
+        {
+          "rosterId": 10,
+          "manager": "MBurnes",
+          "team": "George Droyd",
+          "pct": 2.5,
+          "price": "+3100"
+        },
+        {
+          "rosterId": 11,
+          "manager": "FonckYou",
+          "team": "Gus’s Balls",
+          "pct": 2.5,
+          "price": "+3100"
+        },
+        {
+          "rosterId": 2,
+          "manager": "rnath499",
+          "team": "Haircut Haircut 🗣️",
+          "pct": 1.9,
+          "price": "+4100"
+        },
+        {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War ",
+          "pct": 1.6,
+          "price": "+5000"
+        }
+      ]
+    },
+    "joints": [
+      {
+        "low": {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War "
+        },
+        "high": {
+          "rosterId": 1,
+          "manager": "kdutta",
+          "team": "Garbers mirror selfie"
+        },
+        "pct": 4.4,
+        "price": "+2000"
+      },
+      {
+        "low": {
+          "rosterId": 2,
+          "manager": "rnath499",
+          "team": "Haircut Haircut 🗣️"
+        },
+        "high": {
+          "rosterId": 1,
+          "manager": "kdutta",
+          "team": "Garbers mirror selfie"
+        },
+        "pct": 4.3,
+        "price": "+2050"
+      },
+      {
+        "low": {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War "
+        },
+        "high": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast"
+        },
+        "pct": 3.5,
+        "price": "+2500"
+      },
+      {
+        "low": {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War "
+        },
+        "high": {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins"
+        },
+        "pct": 3.5,
+        "price": "+2550"
+      },
+      {
+        "low": {
+          "rosterId": 2,
+          "manager": "rnath499",
+          "team": "Haircut Haircut 🗣️"
+        },
+        "high": {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins"
+        },
+        "pct": 3.3,
+        "price": "+2750"
+      },
+      {
+        "low": {
+          "rosterId": 2,
+          "manager": "rnath499",
+          "team": "Haircut Haircut 🗣️"
+        },
+        "high": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast"
+        },
+        "pct": 3.2,
+        "price": "+2800"
+      }
+    ],
+    "season": {
+      "name": "THE BUS STOP",
+      "copy": "Last place spends a day at Bus Stop, open to close. Every beer he drinks takes an hour off. Every ten beers the rest of the league drinks puts an hour back on."
+    }
+  },
+  "futures": {
+    "structure": "places-1-through-4-pay",
+    "payingPlaces": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "standings": [
+      {
+        "rosterId": 8,
+        "manager": "A5Kobe",
+        "team": "Beriousbeast",
+        "projFinish": 2,
+        "medianFinish": 2,
+        "projWins": 11.6,
+        "projLosses": 2.4,
+        "projPoints": 2136,
+        "dist": [
+          43.7,
+          21.7,
+          23.2,
+          11.4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 43.7,
+            "price": "−115"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 21.7,
+            "price": "+280"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 23.2,
+            "price": "+250"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 11.4,
+            "price": "+620"
+          }
+        ],
+        "inTheMoney": 100,
+        "playoffs": 100,
+        "bye": 100,
+        "pointsTitle": 99.9,
+        "last": 0,
+        "rank": 1
+      },
+      {
+        "rosterId": 7,
+        "manager": "prozan",
+        "team": "Perc Thuggins",
+        "projFinish": 2.8,
+        "medianFinish": 3,
+        "projWins": 10.3,
+        "projLosses": 3.7,
+        "projPoints": 1907,
+        "dist": [
+          18.7,
+          30.2,
+          18.5,
+          24.8,
+          3.5,
+          4.2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 18.7,
+            "price": "+340"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 30.2,
+            "price": "+170"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 18.5,
+            "price": "+340"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 24.8,
+            "price": "+230"
+          }
+        ],
+        "inTheMoney": 92.3,
+        "playoffs": 100,
+        "bye": 81.6,
+        "pointsTitle": 0,
+        "last": 0,
+        "rank": 2
+      },
+      {
+        "rosterId": 1,
+        "manager": "kdutta",
+        "team": "Garbers mirror selfie",
+        "projFinish": 3.8,
+        "medianFinish": 4,
+        "projWins": 7.4,
+        "projLosses": 6.6,
+        "projPoints": 1949,
+        "dist": [
+          14.8,
+          10.8,
+          20.8,
+          13.9,
+          22.7,
+          14.2,
+          1,
+          0.7,
+          0.4,
+          0.3,
+          0.3,
+          0.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 14.8,
+            "price": "+460"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 10.8,
+            "price": "+660"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 20.8,
+            "price": "+290"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 13.9,
+            "price": "+490"
+          }
+        ],
+        "inTheMoney": 60.2,
+        "playoffs": 97.1,
+        "bye": 0,
+        "pointsTitle": 0.1,
+        "last": 0.2,
+        "rank": 3
+      },
+      {
+        "rosterId": 4,
+        "manager": "arnst",
+        "team": "Need Loan HMU",
+        "projFinish": 3.8,
+        "medianFinish": 4,
+        "projWins": 9.1,
+        "projLosses": 4.9,
+        "projPoints": 1897,
+        "dist": [
+          10.1,
+          18.6,
+          13.5,
+          19.5,
+          18,
+          20.3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 10.1,
+            "price": "+710"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 18.6,
+            "price": "+340"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 13.5,
+            "price": "+500"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 19.5,
+            "price": "+320"
+          }
+        ],
+        "inTheMoney": 61.7,
+        "playoffs": 100,
+        "bye": 18.4,
+        "pointsTitle": 0,
+        "last": 0,
+        "rank": 4
+      },
+      {
+        "rosterId": 6,
+        "manager": "Keeyan99",
+        "team": "Comet club?",
+        "projFinish": 4.6,
+        "medianFinish": 5,
+        "projWins": 8.3,
+        "projLosses": 5.7,
+        "projPoints": 1718,
+        "dist": [
+          6.7,
+          7.3,
+          13.2,
+          13.4,
+          28.4,
+          26.6,
+          1,
+          1.1,
+          0.6,
+          0.6,
+          0.6,
+          0.7
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 6.7,
+            "price": "+1150"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 7.3,
+            "price": "+1050"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 13.2,
+            "price": "+520"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 13.4,
+            "price": "+520"
+          }
+        ],
+        "inTheMoney": 40.5,
+        "playoffs": 95.5,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 0.7,
+        "rank": 5
+      },
+      {
+        "rosterId": 3,
+        "manager": "jc199",
+        "team": "Return of the Menace",
+        "projFinish": 5.7,
+        "medianFinish": 6,
+        "projWins": 6.8,
+        "projLosses": 7.2,
+        "projPoints": 1795,
+        "dist": [
+          3.9,
+          7.7,
+          7.4,
+          11.8,
+          18.5,
+          23.5,
+          5.2,
+          7.3,
+          2.5,
+          3.5,
+          4,
+          4.7
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 3.9,
+            "price": "+2000"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 7.7,
+            "price": "+970"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 7.4,
+            "price": "+990"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 11.8,
+            "price": "+600"
+          }
+        ],
+        "inTheMoney": 30.8,
+        "playoffs": 72.8,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 4.7,
+        "rank": 6
+      },
+      {
+        "rosterId": 11,
+        "manager": "FonckYou",
+        "team": "Gus’s Balls",
+        "projFinish": 8.3,
+        "medianFinish": 8,
+        "projWins": 6.6,
+        "projLosses": 7.4,
+        "projPoints": 1531,
+        "dist": [
+          1.1,
+          2.3,
+          2.3,
+          3.9,
+          6.4,
+          9,
+          11.7,
+          18.2,
+          7.8,
+          10.9,
+          10.9,
+          15.5
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 1.1,
+            "price": "+7400"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 2.3,
+            "price": "+3400"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 2.3,
+            "price": "+3500"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 3.9,
+            "price": "+2050"
+          }
+        ],
+        "inTheMoney": 9.6,
+        "playoffs": 25,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 15.5,
+        "rank": 7
+      },
+      {
+        "rosterId": 5,
+        "manager": "Christopheryu21",
+        "team": "Need Crumbs HMU",
+        "projFinish": 8.6,
+        "medianFinish": 8,
+        "projWins": 5.1,
+        "projLosses": 8.9,
+        "projPoints": 1711,
+        "dist": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.3,
+          0.1,
+          32.9,
+          21.7,
+          14.1,
+          10.5,
+          11.5,
+          8.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 0.2,
+            "price": "+40000"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0.2,
+            "price": "+35000"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0.2,
+            "price": "+49000"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 0.2,
+            "price": "+53000"
+          }
+        ],
+        "inTheMoney": 0.8,
+        "playoffs": 1.2,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 8.2,
+        "rank": 8
+      },
+      {
+        "rosterId": 2,
+        "manager": "rnath499",
+        "team": "Haircut Haircut 🗣️",
+        "projFinish": 8.7,
+        "medianFinish": 8,
+        "projWins": 5.6,
+        "projLosses": 8.4,
+        "projPoints": 1746,
+        "dist": [
+          0.8,
+          1.1,
+          1,
+          1.2,
+          2.2,
+          2,
+          21.5,
+          22.3,
+          11.8,
+          11.5,
+          12.7,
+          11.9
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 0.8,
+            "price": "+10000"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 1.1,
+            "price": "+7200"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 1,
+            "price": "+8400"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 1.2,
+            "price": "+6500"
+          }
+        ],
+        "inTheMoney": 4.1,
+        "playoffs": 8.3,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 11.9,
+        "rank": 9
+      },
+      {
+        "rosterId": 10,
+        "manager": "MBurnes",
+        "team": "George Droyd",
+        "projFinish": 9.7,
+        "medianFinish": 10,
+        "projWins": 4.8,
+        "projLosses": 9.2,
+        "projPoints": 1610,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12.4,
+          10.3,
+          23.5,
+          21.3,
+          17.4,
+          15.1
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0,
+            "price": "+2028000"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 15.1,
+        "rank": 10
+      },
+      {
+        "rosterId": 9,
+        "manager": "goochsniffer2nd",
+        "team": "Loan Shark",
+        "projFinish": 9.7,
+        "medianFinish": 10,
+        "projWins": 4.7,
+        "projLosses": 9.3,
+        "projPoints": 1668,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13.8,
+          17.7,
+          12.6,
+          16.4,
+          18.1,
+          21.3
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 0,
+            "price": "+686000"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0,
+            "price": "+514000"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0,
+            "price": "+676000"
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 0,
+            "price": "+2058000"
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0.1,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 21.3,
+        "rank": 11
+      },
+      {
+        "rosterId": 12,
+        "manager": "TheHumSack",
+        "team": "Death By Foriegn War ",
+        "projFinish": 10.4,
+        "medianFinish": 10,
+        "projWins": 3.6,
+        "projLosses": 10.4,
+        "projPoints": 1456,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.6,
+          0.6,
+          26.9,
+          24.9,
+          24.6,
+          22.4
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$450",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 4,
+            "label": "the interest",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 22.4,
+        "rank": 12
+      }
+    ],
+    "markets": [
+      {
+        "key": "championship",
+        "name": "CHAMPIONSHIP",
+        "pays": "$450",
+        "rows": [
+          {
+            "rosterId": 8,
+            "manager": "A5Kobe",
+            "team": "Beriousbeast",
+            "pct": 43.7,
+            "price": "−130"
+          },
+          {
+            "rosterId": 7,
+            "manager": "prozan",
+            "team": "Perc Thuggins",
+            "pct": 18.7,
+            "price": "+310"
+          },
+          {
+            "rosterId": 1,
+            "manager": "kdutta",
+            "team": "Garbers mirror selfie",
+            "pct": 14.8,
+            "price": "+420"
+          },
+          {
+            "rosterId": 4,
+            "manager": "arnst",
+            "team": "Need Loan HMU",
+            "pct": 10.1,
+            "price": "+660"
+          },
+          {
+            "rosterId": 6,
+            "manager": "Keeyan99",
+            "team": "Comet club?",
+            "pct": 6.7,
+            "price": "+1050"
+          },
+          {
+            "rosterId": 3,
+            "manager": "jc199",
+            "team": "Return of the Menace",
+            "pct": 3.9,
+            "price": "+1850"
+          },
+          {
+            "rosterId": 11,
+            "manager": "FonckYou",
+            "team": "Gus’s Balls",
+            "pct": 1.1,
+            "price": "+6900"
+          },
+          {
+            "rosterId": 2,
+            "manager": "rnath499",
+            "team": "Haircut Haircut 🗣️",
+            "pct": 0.8,
+            "price": "+9700"
+          },
+          {
+            "rosterId": 5,
+            "manager": "Christopheryu21",
+            "team": "Need Crumbs HMU",
+            "pct": 0.2,
+            "price": "+38000"
+          },
+          {
+            "rosterId": 12,
+            "manager": "TheHumSack",
+            "team": "Death By Foriegn War ",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 10,
+            "manager": "MBurnes",
+            "team": "George Droyd",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 9,
+            "manager": "goochsniffer2nd",
+            "team": "Loan Shark",
+            "pct": 0,
+            "price": "+643000"
+          }
+        ]
+      },
+      {
+        "key": "lastPlace",
+        "name": "THE BUS STOP",
+        "copy": "Last place spends a day at Bus Stop, open to close. Every beer he drinks takes an hour off. Every ten beers the rest of the league drinks puts an hour back on.",
+        "pays": null,
+        "rows": [
+          {
+            "rosterId": 12,
+            "manager": "TheHumSack",
+            "team": "Death By Foriegn War ",
+            "pct": 22.4,
+            "price": "+270"
+          },
+          {
+            "rosterId": 9,
+            "manager": "goochsniffer2nd",
+            "team": "Loan Shark",
+            "pct": 21.3,
+            "price": "+290"
+          },
+          {
+            "rosterId": 11,
+            "manager": "FonckYou",
+            "team": "Gus’s Balls",
+            "pct": 15.5,
+            "price": "+440"
+          },
+          {
+            "rosterId": 10,
+            "manager": "MBurnes",
+            "team": "George Droyd",
+            "pct": 15.1,
+            "price": "+450"
+          },
+          {
+            "rosterId": 2,
+            "manager": "rnath499",
+            "team": "Haircut Haircut 🗣️",
+            "pct": 11.9,
+            "price": "+600"
+          },
+          {
+            "rosterId": 5,
+            "manager": "Christopheryu21",
+            "team": "Need Crumbs HMU",
+            "pct": 8.2,
+            "price": "+920"
+          },
+          {
+            "rosterId": 3,
+            "manager": "jc199",
+            "team": "Return of the Menace",
+            "pct": 4.7,
+            "price": "+1700"
+          },
+          {
+            "rosterId": 6,
+            "manager": "Keeyan99",
+            "team": "Comet club?",
+            "pct": 0.7,
+            "price": "+13000"
+          },
+          {
+            "rosterId": 1,
+            "manager": "kdutta",
+            "team": "Garbers mirror selfie",
+            "pct": 0.2,
+            "price": "+41000"
+          },
+          {
+            "rosterId": 8,
+            "manager": "A5Kobe",
+            "team": "Beriousbeast",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 4,
+            "manager": "arnst",
+            "team": "Need Loan HMU",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 7,
+            "manager": "prozan",
+            "team": "Perc Thuggins",
+            "pct": 0,
+            "price": null
+          }
+        ]
+      }
+    ],
+    "winTotals": [
+      {
+        "rosterId": 1,
+        "manager": "kdutta",
+        "team": "Garbers mirror selfie",
+        "line": 7.5,
+        "expected": 7.4,
+        "over": "+100",
+        "under": "−135",
+        "pOver": 46.4
+      },
+      {
+        "rosterId": 2,
+        "manager": "rnath499",
+        "team": "Haircut Haircut 🗣️",
+        "line": 5.5,
+        "expected": 5.6,
+        "over": "−150",
+        "under": "+110",
+        "pOver": 56.1
+      },
+      {
+        "rosterId": 3,
+        "manager": "jc199",
+        "team": "Return of the Menace",
+        "line": 6.5,
+        "expected": 6.8,
+        "over": "−250",
+        "under": "+180",
+        "pOver": 66.5
+      },
+      {
+        "rosterId": 4,
+        "manager": "arnst",
+        "team": "Need Loan HMU",
+        "line": 9.5,
+        "expected": 9.1,
+        "over": "+195",
+        "under": "−280",
+        "pOver": 31.3
+      },
+      {
+        "rosterId": 5,
+        "manager": "Christopheryu21",
+        "team": "Need Crumbs HMU",
+        "line": 5.5,
+        "expected": 5.1,
+        "over": "+210",
+        "under": "−310",
+        "pOver": 29.7
+      },
+      {
+        "rosterId": 6,
+        "manager": "Keeyan99",
+        "team": "Comet club?",
+        "line": 8.5,
+        "expected": 8.3,
+        "over": "+140",
+        "under": "−195",
+        "pOver": 38.8
+      },
+      {
+        "rosterId": 7,
+        "manager": "prozan",
+        "team": "Perc Thuggins",
+        "line": 10.5,
+        "expected": 10.3,
+        "over": "+145",
+        "under": "−200",
+        "pOver": 37.7
+      },
+      {
+        "rosterId": 8,
+        "manager": "A5Kobe",
+        "team": "Beriousbeast",
+        "line": 11.5,
+        "expected": 11.6,
+        "over": "−240",
+        "under": "+170",
+        "pOver": 65.6
+      },
+      {
+        "rosterId": 9,
+        "manager": "goochsniffer2nd",
+        "team": "Loan Shark",
+        "line": 4.5,
+        "expected": 4.7,
+        "over": "−230",
+        "under": "+160",
+        "pOver": 64.5
+      },
+      {
+        "rosterId": 10,
+        "manager": "MBurnes",
+        "team": "George Droyd",
+        "line": 4.5,
+        "expected": 4.8,
+        "over": "−220",
+        "under": "+160",
+        "pOver": 64.2
+      },
+      {
+        "rosterId": 11,
+        "manager": "FonckYou",
+        "team": "Gus’s Balls",
+        "line": 6.5,
+        "expected": 6.6,
+        "over": "−140",
+        "under": "+105",
+        "pOver": 54.2
+      },
+      {
+        "rosterId": 12,
+        "manager": "TheHumSack",
+        "team": "Death By Foriegn War ",
+        "line": 3.5,
+        "expected": 3.6,
+        "over": "−130",
+        "under": "−105",
+        "pOver": 52.3
+      }
+    ]
+  },
+  "lineups": [
+    {
+      "rosterId": 1,
+      "manager": "kdutta",
+      "team": "Garbers mirror selfie",
+      "projected": 147.1,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "mu": 20.8
+        },
+        {
+          "slot": "RB",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "mu": 21.2
+        },
+        {
+          "slot": "RB",
+          "name": "James Cook III",
+          "position": "RB",
+          "team": "BUF",
+          "mu": 18.6
+        },
+        {
+          "slot": "WR",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "mu": 15.3
+        },
+        {
+          "slot": "WR",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL",
+          "mu": 13.7
+        },
+        {
+          "slot": "TE",
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG",
+          "mu": 13.9
+        },
+        {
+          "slot": "FLEX",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "mu": 14
+        },
+        {
+          "slot": "FLEX",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "mu": 12.7
+        },
+        {
+          "slot": "K",
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX",
+          "mu": 8.1
+        },
+        {
+          "slot": "DEF",
+          "name": "Tampa Bay Buccaneers",
+          "position": "DEF",
+          "team": "TB",
+          "mu": 8.8,
+          "waiver": true
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 2,
+      "manager": "rnath499",
+      "team": "Haircut Haircut 🗣️",
+      "projected": 112.8,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
+          "mu": 13
+        },
+        {
+          "slot": "RB",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN",
+          "mu": 11.8
+        },
+        {
+          "slot": "RB",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU",
+          "mu": 9.1
+        },
+        {
+          "slot": "WR",
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "team": "CIN",
+          "mu": 17.7
+        },
+        {
+          "slot": "WR",
+          "name": "Rome Odunze",
+          "position": "WR",
+          "team": "CHI",
+          "mu": 12.9
+        },
+        {
+          "slot": "TE",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
+          "mu": 15.4
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO",
+          "mu": 9.1
+        },
+        {
+          "slot": "FLEX",
+          "name": "Caleb Douglas",
+          "position": "WR",
+          "team": "MIA",
+          "mu": 8.2
+        },
+        {
+          "slot": "K",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
+          "mu": 8.5,
+          "waiver": true
+        },
+        {
+          "slot": "DEF",
+          "name": "Pittsburgh Steelers",
+          "position": "DEF",
+          "team": "PIT",
+          "mu": 7.1
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 3,
+      "manager": "jc199",
+      "team": "Return of the Menace",
+      "projected": 118.4,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL",
+          "mu": 15.4
+        },
+        {
+          "slot": "RB",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "mu": 13.8
+        },
+        {
+          "slot": "RB",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI",
+          "mu": 6.9
+        },
+        {
+          "slot": "WR",
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "team": "DET",
+          "mu": 21
+        },
+        {
+          "slot": "WR",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
+          "mu": 15.3
+        },
+        {
+          "slot": "TE",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "mu": 10
+        },
+        {
+          "slot": "FLEX",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
+          "mu": 9.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 9.4
+        },
+        {
+          "slot": "K",
+          "name": "Tyler Bass",
+          "position": "K",
+          "team": "BUF",
+          "mu": 8.4
+        },
+        {
+          "slot": "DEF",
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB",
+          "mu": 8.3
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 4,
+      "manager": "arnst",
+      "team": "Need Loan HMU",
+      "projected": 129,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "team": "HOU",
+          "mu": 17.9
+        },
+        {
+          "slot": "RB",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF",
+          "mu": 20.2
+        },
+        {
+          "slot": "RB",
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR",
+          "mu": 15.3
+        },
+        {
+          "slot": "WR",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
+          "mu": 13.7
+        },
+        {
+          "slot": "WR",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN",
+          "mu": 11.4
+        },
+        {
+          "slot": "TE",
+          "name": "Travis Kelce",
+          "position": "TE",
+          "team": "KC",
+          "mu": 11.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
+          "mu": 8.9
+        },
+        {
+          "slot": "K",
+          "name": "Evan McPherson",
+          "position": "K",
+          "team": "CIN",
+          "mu": 8.2
+        },
+        {
+          "slot": "DEF",
+          "name": "Denver Broncos",
+          "position": "DEF",
+          "team": "DEN",
+          "mu": 12.5
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 5,
+      "manager": "Christopheryu21",
+      "team": "Need Crumbs HMU",
+      "projected": 125.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Caleb Williams",
+          "position": "QB",
+          "team": "CHI",
+          "mu": 18.3
+        },
+        {
+          "slot": "RB",
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "team": "KC",
+          "mu": 17.2
+        },
+        {
+          "slot": "RB",
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "team": "LAC",
+          "mu": 12.7
+        },
+        {
+          "slot": "WR",
+          "name": "Matthew Golden",
+          "position": "WR",
+          "team": "GB",
+          "mu": 16.9
+        },
+        {
+          "slot": "WR",
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "team": "CAR",
+          "mu": 13.4
+        },
+        {
+          "slot": "TE",
+          "name": "George Kittle",
+          "position": "TE",
+          "team": "SF",
+          "mu": 13.3
+        },
+        {
+          "slot": "FLEX",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG",
+          "mu": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA",
+          "mu": 8.8
+        },
+        {
+          "slot": "K",
+          "name": "Trey Smack",
+          "position": "K",
+          "team": "GB",
+          "mu": 8
+        },
+        {
+          "slot": "DEF",
+          "name": "San Francisco 49ers",
+          "position": "DEF",
+          "team": "SF",
+          "mu": 8
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 6,
+      "manager": "Keeyan99",
+      "team": "Comet club?",
+      "projected": 134.4,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "mu": 14.5
+        },
+        {
+          "slot": "RB",
+          "name": "Jonah Coleman",
+          "position": "RB",
+          "team": "DEN",
+          "mu": 18.1
+        },
+        {
+          "slot": "RB",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "mu": 15.1
+        },
+        {
+          "slot": "WR",
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN",
+          "mu": 17.2
+        },
+        {
+          "slot": "WR",
+          "name": "Luther Burden III",
+          "position": "WR",
+          "team": "CHI",
+          "mu": 15.6
+        },
+        {
+          "slot": "TE",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "mu": 8.6,
+          "waiver": true
+        },
+        {
+          "slot": "FLEX",
+          "name": "Tony Pollard",
+          "position": "RB",
+          "team": "TEN",
+          "mu": 14.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jaylen Warren",
+          "position": "RB",
+          "team": "PIT",
+          "mu": 13.1
+        },
+        {
+          "slot": "K",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
+          "mu": 8.5,
+          "waiver": true
+        },
+        {
+          "slot": "DEF",
+          "name": "Minnesota Vikings",
+          "position": "DEF",
+          "team": "MIN",
+          "mu": 8.9
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 7,
+      "manager": "prozan",
+      "team": "Perc Thuggins",
+      "projected": 141.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "mu": 18.1
+        },
+        {
+          "slot": "RB",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
+          "mu": 13.6
+        },
+        {
+          "slot": "RB",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "mu": 12.4
+        },
+        {
+          "slot": "WR",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
+          "mu": 27.6
+        },
+        {
+          "slot": "WR",
+          "name": "Christian Watson",
+          "position": "WR",
+          "team": "GB",
+          "mu": 17
+        },
+        {
+          "slot": "TE",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE",
+          "mu": 11
+        },
+        {
+          "slot": "FLEX",
+          "name": "Chris Olave",
+          "position": "WR",
+          "team": "NO",
+          "mu": 13.9
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "mu": 11.4
+        },
+        {
+          "slot": "K",
+          "name": "Jake Bates",
+          "position": "K",
+          "team": "DET",
+          "mu": 8.3
+        },
+        {
+          "slot": "DEF",
+          "name": "Cincinnati Bengals",
+          "position": "DEF",
+          "team": "CIN",
+          "mu": 8.4
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 8,
+      "manager": "A5Kobe",
+      "team": "Beriousbeast",
+      "projected": 142.7,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "mu": 19.9
+        },
+        {
+          "slot": "RB",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET",
+          "mu": 27.4
+        },
+        {
+          "slot": "RB",
+          "name": "Blake Corum",
+          "position": "RB",
+          "team": "LAR",
+          "mu": 14.2
+        },
+        {
+          "slot": "WR",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL",
+          "mu": 17.8
+        },
+        {
+          "slot": "WR",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG",
+          "mu": 15.1
+        },
+        {
+          "slot": "TE",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "mu": 10.6
+        },
+        {
+          "slot": "FLEX",
+          "name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU",
+          "mu": 15
+        },
+        {
+          "slot": "FLEX",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "mu": 8.3
+        },
+        {
+          "slot": "K",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
+          "mu": 8.5,
+          "waiver": true
+        },
+        {
+          "slot": "DEF",
+          "name": "Jacksonville Jaguars",
+          "position": "DEF",
+          "team": "JAX",
+          "mu": 5.8
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 9,
+      "manager": "goochsniffer2nd",
+      "team": "Loan Shark",
+      "projected": 123.5,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
+          "mu": 20.3
+        },
+        {
+          "slot": "RB",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN",
+          "mu": 11.6
+        },
+        {
+          "slot": "RB",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT",
+          "mu": 9.1
+        },
+        {
+          "slot": "WR",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "mu": 18.1
+        },
+        {
+          "slot": "WR",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "team": "TEN",
+          "mu": 14
+        },
+        {
+          "slot": "TE",
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "team": "DET",
+          "mu": 12.7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 11
+        },
+        {
+          "slot": "FLEX",
+          "name": "KC Concepcion Jr.",
+          "position": "WR",
+          "team": "CLE",
+          "mu": 10.4
+        },
+        {
+          "slot": "K",
+          "name": "Ka'imi Fairbairn",
+          "position": "K",
+          "team": "HOU",
+          "mu": 8.6
+        },
+        {
+          "slot": "DEF",
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "mu": 7.7
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 10,
+      "manager": "MBurnes",
+      "team": "George Droyd",
+      "projected": 116.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET",
+          "mu": 19.4
+        },
+        {
+          "slot": "RB",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "mu": 13.8
+        },
+        {
+          "slot": "RB",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "mu": 10.6
+        },
+        {
+          "slot": "WR",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "mu": 14.6
+        },
+        {
+          "slot": "WR",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "mu": 13.4
+        },
+        {
+          "slot": "TE",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX",
+          "mu": 8.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 12.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Tank Dell",
+          "position": "WR",
+          "team": "HOU",
+          "mu": 7.8
+        },
+        {
+          "slot": "K",
+          "name": "Chase McLaughlin",
+          "position": "K",
+          "team": "TB",
+          "mu": 8.7
+        },
+        {
+          "slot": "DEF",
+          "name": "Seattle Seahawks",
+          "position": "DEF",
+          "team": "SEA",
+          "mu": 6.6
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 11,
+      "manager": "FonckYou",
+      "team": "Gus’s Balls",
+      "projected": 117.1,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Josh Allen",
+          "position": "QB",
+          "team": "BUF",
+          "mu": 21.3
+        },
+        {
+          "slot": "RB",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "mu": 21.3
+        },
+        {
+          "slot": "RB",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO",
+          "mu": 10.8
+        },
+        {
+          "slot": "WR",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR",
+          "mu": 11.5
+        },
+        {
+          "slot": "WR",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "mu": 11.1
+        },
+        {
+          "slot": "TE",
+          "name": "Hunter Henry",
+          "position": "TE",
+          "team": "NE",
+          "mu": 7.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
+          "mu": 8.5
+        },
+        {
+          "slot": "FLEX",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 7.9
+        },
+        {
+          "slot": "K",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
+          "mu": 8.2
+        },
+        {
+          "slot": "DEF",
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF",
+          "mu": 8.7
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 12,
+      "manager": "TheHumSack",
+      "team": "Death By Foriegn War ",
+      "projected": 111.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Kirk Cousins",
+          "position": "QB",
+          "team": "MIN",
+          "mu": 17.2
+        },
+        {
+          "slot": "RB",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
+          "mu": 14.6
+        },
+        {
+          "slot": "RB",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE",
+          "mu": 11.6
+        },
+        {
+          "slot": "WR",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "mu": 13.8
+        },
+        {
+          "slot": "WR",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
+          "mu": 10.7
+        },
+        {
+          "slot": "TE",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "mu": 11.5
+        },
+        {
+          "slot": "FLEX",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB",
+          "mu": 8.1
+        },
+        {
+          "slot": "FLEX",
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI",
+          "mu": 7.4
+        },
+        {
+          "slot": "K",
+          "name": "Will Reichard",
+          "position": "K",
+          "team": "MIN",
+          "mu": 9.5
+        },
+        {
+          "slot": "DEF",
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "team": "WAS",
+          "mu": 7.4
+        }
+      ],
+      "emptySlots": []
+    }
+  ],
+  "restOfSeason": [
+    {
+      "rosterId": 1,
+      "manager": "kdutta",
+      "team": "Garbers mirror selfie",
+      "projected": 144.3
+    },
+    {
+      "rosterId": 2,
+      "manager": "rnath499",
+      "team": "Haircut Haircut 🗣️",
+      "projected": 128.2
+    },
+    {
+      "rosterId": 3,
+      "manager": "jc199",
+      "team": "Return of the Menace",
+      "projected": 126
+    },
+    {
+      "rosterId": 4,
+      "manager": "arnst",
+      "team": "Need Loan HMU",
+      "projected": 134.5
+    },
+    {
+      "rosterId": 5,
+      "manager": "Christopheryu21",
+      "team": "Need Crumbs HMU",
+      "projected": 136.6
+    },
+    {
+      "rosterId": 6,
+      "manager": "Keeyan99",
+      "team": "Comet club?",
+      "projected": 132.8
+    },
+    {
+      "rosterId": 7,
+      "manager": "prozan",
+      "team": "Perc Thuggins",
+      "projected": 140.9
+    },
+    {
+      "rosterId": 8,
+      "manager": "A5Kobe",
+      "team": "Beriousbeast",
+      "projected": 161.8
+    },
+    {
+      "rosterId": 9,
+      "manager": "goochsniffer2nd",
+      "team": "Loan Shark",
+      "projected": 121.1
+    },
+    {
+      "rosterId": 10,
+      "manager": "MBurnes",
+      "team": "George Droyd",
+      "projected": 130.1
+    },
+    {
+      "rosterId": 11,
+      "manager": "FonckYou",
+      "team": "Gus’s Balls",
+      "projected": 121.3
+    },
+    {
+      "rosterId": 12,
+      "manager": "TheHumSack",
+      "team": "Death By Foriegn War ",
+      "projected": 125.3
+    }
+  ],
+  "settled": {
+    "week": 12,
+    "matchups": [
+      {
+        "a": {
+          "rosterId": 6,
+          "manager": "Keeyan99",
+          "team": "Comet club?",
+          "points": 147.86
+        },
+        "b": {
+          "rosterId": 5,
+          "manager": "Christopheryu21",
+          "team": "Need Crumbs HMU",
+          "points": 123.3
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 56.7,
+            "a": "−155",
+            "b": "+115"
+          },
+          "spread": {
+            "line": -5.5,
+            "a": "−5.5",
+            "b": "+5.5",
+            "price": "−110",
+            "pCover": 50
+          },
+          "total": {
+            "line": 267.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.1
+          }
+        },
+        "margin": 24.56,
+        "total": 271.16,
+        "winner": "a",
+        "ats": "a",
+        "ou": "a",
+        "brier": 0.187
+      },
+      {
+        "a": {
+          "rosterId": 4,
+          "manager": "arnst",
+          "team": "Need Loan HMU",
+          "points": 161.34
+        },
+        "b": {
+          "rosterId": 9,
+          "manager": "goochsniffer2nd",
+          "team": "Loan Shark",
+          "points": 121
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 63.5,
+            "a": "−210",
+            "b": "+155"
+          },
+          "spread": {
+            "line": -11,
+            "a": "−11.0",
+            "b": "+11.0",
+            "price": "−110",
+            "pCover": 50
+          },
+          "total": {
+            "line": 257.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 49.8
+          }
+        },
+        "margin": 40.34,
+        "total": 282.34,
+        "winner": "a",
+        "ats": "a",
+        "ou": "a",
+        "brier": 0.133
+      },
+      {
+        "a": {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins",
+          "points": 155.82
+        },
+        "b": {
+          "rosterId": 11,
+          "manager": "FonckYou",
+          "team": "Gus’s Balls",
+          "points": 109.34
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 85.8,
+            "a": "−1200",
+            "b": "+550"
+          },
+          "spread": {
+            "line": -33,
+            "a": "−33.0",
+            "b": "+33.0",
+            "price": "−110",
+            "pCover": 50.3
+          },
+          "total": {
+            "line": 257,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50
+          }
+        },
+        "margin": 46.48,
+        "total": 265.16,
+        "winner": "a",
+        "ats": "a",
+        "ou": "a",
+        "brier": 0.02
+      },
+      {
+        "a": {
+          "rosterId": 10,
+          "manager": "MBurnes",
+          "team": "George Droyd",
+          "points": 115.32
+        },
+        "b": {
+          "rosterId": 3,
+          "manager": "jc199",
+          "team": "Return of the Menace",
+          "points": 158.74
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 57.7,
+            "a": "−165",
+            "b": "+120"
+          },
+          "spread": {
+            "line": -6,
+            "a": "−6.0",
+            "b": "+6.0",
+            "price": "−110",
+            "pCover": 50.2
+          },
+          "total": {
+            "line": 256.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 49.8
+          }
+        },
+        "margin": -43.42,
+        "total": 274.06,
+        "winner": "b",
+        "ats": "b",
+        "ou": "a",
+        "brier": 0.333
+      },
+      {
+        "a": {
+          "rosterId": 2,
+          "manager": "rnath499",
+          "team": "Haircut Haircut 🗣️",
+          "points": 120.82
+        },
+        "b": {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War ",
+          "points": 130.54
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 60,
+            "a": "−180",
+            "b": "+130"
+          },
+          "spread": {
+            "line": -8,
+            "a": "−8.0",
+            "b": "+8.0",
+            "price": "−110",
+            "pCover": 50.3
+          },
+          "total": {
+            "line": 255.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.2
+          }
+        },
+        "margin": -9.72,
+        "total": 251.36,
+        "winner": "b",
+        "ats": "b",
+        "ou": "b",
+        "brier": 0.36
+      },
+      {
+        "a": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast",
+          "points": 178.32
+        },
+        "b": {
+          "rosterId": 1,
+          "manager": "kdutta",
+          "team": "Garbers mirror selfie",
+          "points": 157.14
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 56.5,
+            "a": "−155",
+            "b": "+115"
+          },
+          "spread": {
+            "line": -6,
+            "a": "−6.0",
+            "b": "+6.0",
+            "price": "−110",
+            "pCover": 49.9
+          },
+          "total": {
+            "line": 293,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50
+          }
+        },
+        "margin": 21.18,
+        "total": 335.46,
+        "winner": "a",
+        "ats": "a",
+        "ou": "a",
+        "brier": 0.189
+      }
+    ],
+    "reportCard": {
+      "games": 6,
+      "straightUp": {
+        "w": 4,
+        "l": 2,
+        "p": 0
+      },
+      "ats": {
+        "w": 4,
+        "l": 2,
+        "p": 0
+      },
+      "total": {
+        "w": 5,
+        "l": 1,
+        "p": 0
+      },
+      "brier": 0.204,
+      "coinFlip": 0.25,
+      "expectedChalkWins": 3.8
+    },
+    "high": {
+      "rosterId": 8,
+      "manager": "A5Kobe",
+      "team": "Beriousbeast",
+      "points": 178.32
+    },
+    "low": {
+      "rosterId": 11,
+      "manager": "FonckYou",
+      "team": "Gus’s Balls",
+      "points": 109.34
+    },
+    "punishment": {
+      "low": {
+        "name": "KARAOKE",
+        "rosterId": 11,
+        "manager": "FonckYou",
+        "team": "Gus’s Balls",
+        "points": 109.34,
+        "price": "+185",
+        "pct": 28.2,
+        "rank": 1,
+        "of": 12,
+        "favourite": {
+          "rosterId": 11,
+          "manager": "FonckYou",
+          "team": "Gus’s Balls",
+          "pct": 28.2,
+          "price": "+185"
+        },
+        "hitFavourite": true
+      },
+      "high": {
+        "name": "SONG SELECT",
+        "rosterId": 8,
+        "manager": "A5Kobe",
+        "team": "Beriousbeast",
+        "points": 178.32,
+        "price": "+260",
+        "pct": 22.3,
+        "rank": 1,
+        "of": 12,
+        "favourite": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast",
+          "pct": 22.3,
+          "price": "+260"
+        },
+        "hitFavourite": true
+      },
+      "joint": {
+        "hit": {
+          "low": {
+            "rosterId": 11,
+            "manager": "FonckYou",
+            "team": "Gus’s Balls"
+          },
+          "high": {
+            "rosterId": 8,
+            "manager": "A5Kobe",
+            "team": "Beriousbeast"
+          },
+          "pct": 5.9,
+          "price": "+1450"
+        },
+        "offered": 6,
+        "low": {
+          "rosterId": 11,
+          "manager": "FonckYou",
+          "team": "Gus’s Balls",
+          "points": 109.34
+        },
+        "high": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast",
+          "points": 178.32
+        }
+      }
+    },
+    "bench": [
+      {
+        "rosterId": 11,
+        "manager": "FonckYou",
+        "team": "Gus’s Balls",
+        "points": 109.34,
+        "best": 132.36,
+        "left": 23.02,
+        "missed": [
+          {
+            "name": "Justice Hill",
+            "position": "RB",
+            "points": 14.5
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 8.8
+          },
+          {
+            "name": "Patrick Mahomes",
+            "position": "QB",
+            "points": 7.16
+          }
+        ]
+      },
+      {
+        "rosterId": 4,
+        "manager": "arnst",
+        "team": "Need Loan HMU",
+        "points": 161.34,
+        "best": 174.84,
+        "left": 13.5,
+        "missed": [
+          {
+            "name": "Deebo Samuel Sr.",
+            "position": "WR",
+            "points": 16.9
+          },
+          {
+            "name": "Josh Cameron",
+            "position": "WR",
+            "points": 10.8
+          }
+        ]
+      },
+      {
+        "rosterId": 2,
+        "manager": "rnath499",
+        "team": "Haircut Haircut 🗣️",
+        "points": 120.82,
+        "best": 132.12,
+        "left": 11.3,
+        "missed": [
+          {
+            "name": "Caleb Douglas",
+            "position": "WR",
+            "points": 7.9
+          },
+          {
+            "name": "Austin Ekeler",
+            "position": "RB",
+            "points": 5.9
+          }
+        ]
+      },
+      {
+        "rosterId": 3,
+        "manager": "jc199",
+        "team": "Return of the Menace",
+        "points": 158.74,
+        "best": 168.74,
+        "left": 10,
+        "missed": [
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "points": 15.9
+          }
+        ]
+      },
+      {
+        "rosterId": 6,
+        "manager": "Keeyan99",
+        "team": "Comet club?",
+        "points": 147.86,
+        "best": 156.96,
+        "left": 9.1,
+        "missed": [
+          {
+            "name": "Makai Lemon",
+            "position": "WR",
+            "points": 16.1
+          }
+        ]
+      },
+      {
+        "rosterId": 7,
+        "manager": "prozan",
+        "team": "Perc Thuggins",
+        "points": 155.82,
+        "best": 164.22,
+        "left": 8.4,
+        "missed": [
+          {
+            "name": "Chris Rodriguez Jr.",
+            "position": "RB",
+            "points": 21.8
+          },
+          {
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "points": 16.6
+          }
+        ]
+      },
+      {
+        "rosterId": 5,
+        "manager": "Christopheryu21",
+        "team": "Need Crumbs HMU",
+        "points": 123.3,
+        "best": 129.9,
+        "left": 6.6,
+        "missed": [
+          {
+            "name": "Mason Taylor",
+            "position": "TE",
+            "points": 8
+          },
+          {
+            "name": "Germie Bernard",
+            "position": "WR",
+            "points": 6.8
+          }
+        ]
+      },
+      {
+        "rosterId": 10,
+        "manager": "MBurnes",
+        "team": "George Droyd",
+        "points": 115.32,
+        "best": 120.02,
+        "left": 4.7,
+        "missed": [
+          {
+            "name": "Zonovan Knight",
+            "position": "RB",
+            "points": 5.4
+          }
+        ]
+      },
+      {
+        "rosterId": 9,
+        "manager": "goochsniffer2nd",
+        "team": "Loan Shark",
+        "points": 121,
+        "best": 125.1,
+        "left": 4.1,
+        "missed": [
+          {
+            "name": "Rico Dowdle",
+            "position": "RB",
+            "points": 6.4
+          }
+        ]
+      },
+      {
+        "rosterId": 12,
+        "manager": "TheHumSack",
+        "team": "Death By Foriegn War ",
+        "points": 130.54,
+        "best": 134.24,
+        "left": 3.7,
+        "missed": [
+          {
+            "name": "Chris Godwin Jr.",
+            "position": "WR",
+            "points": 8.9
+          },
+          {
+            "name": "Mark Andrews",
+            "position": "TE",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "rosterId": 8,
+        "manager": "A5Kobe",
+        "team": "Beriousbeast",
+        "points": 178.32,
+        "best": 178.92,
+        "left": 0.6,
+        "missed": [
+          {
+            "name": "DeMario Douglas",
+            "position": "WR",
+            "points": 4
+          }
+        ]
+      },
+      {
+        "rosterId": 1,
+        "manager": "kdutta",
+        "team": "Garbers mirror selfie",
+        "points": 157.14,
+        "best": 157.14,
+        "left": 0,
+        "missed": []
+      }
+    ],
+    "versus": [
+      {
+        "rosterId": 3,
+        "manager": "jc199",
+        "team": "Return of the Menace",
+        "points": 158.74,
+        "projected": 125.6,
+        "diff": 33.14
+      },
+      {
+        "rosterId": 8,
+        "manager": "A5Kobe",
+        "team": "Beriousbeast",
+        "points": 178.32,
+        "projected": 150.3,
+        "diff": 28.02
+      },
+      {
+        "rosterId": 4,
+        "manager": "arnst",
+        "team": "Need Loan HMU",
+        "points": 161.34,
+        "projected": 135.1,
+        "diff": 26.24
+      },
+      {
+        "rosterId": 1,
+        "manager": "kdutta",
+        "team": "Garbers mirror selfie",
+        "points": 157.14,
+        "projected": 144.7,
+        "diff": 12.44
+      },
+      {
+        "rosterId": 6,
+        "manager": "Keeyan99",
+        "team": "Comet club?",
+        "points": 147.86,
+        "projected": 137.2,
+        "diff": 10.66
+      },
+      {
+        "rosterId": 7,
+        "manager": "prozan",
+        "team": "Perc Thuggins",
+        "points": 155.82,
+        "projected": 146.1,
+        "diff": 9.72
+      },
+      {
+        "rosterId": 12,
+        "manager": "TheHumSack",
+        "team": "Death By Foriegn War ",
+        "points": 130.54,
+        "projected": 124.6,
+        "diff": 5.94
+      },
+      {
+        "rosterId": 9,
+        "manager": "goochsniffer2nd",
+        "team": "Loan Shark",
+        "points": 121,
+        "projected": 123.5,
+        "diff": -2.5
+      },
+      {
+        "rosterId": 11,
+        "manager": "FonckYou",
+        "team": "Gus’s Balls",
+        "points": 109.34,
+        "projected": 112.3,
+        "diff": -2.96
+      },
+      {
+        "rosterId": 5,
+        "manager": "Christopheryu21",
+        "team": "Need Crumbs HMU",
+        "points": 123.3,
+        "projected": 131.7,
+        "diff": -8.4
+      },
+      {
+        "rosterId": 2,
+        "manager": "rnath499",
+        "team": "Haircut Haircut 🗣️",
+        "points": 120.82,
+        "projected": 132.5,
+        "diff": -11.68
+      },
+      {
+        "rosterId": 10,
+        "manager": "MBurnes",
+        "team": "George Droyd",
+        "points": 115.32,
+        "projected": 131.7,
+        "diff": -16.38
+      }
+    ]
+  }
+}

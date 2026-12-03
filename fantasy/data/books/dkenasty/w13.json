@@ -1,0 +1,2832 @@
+{
+  "id": "dkenasty",
+  "week": 13,
+  "season": "2026",
+  "bookName": "DKENASTY SPORTSBOOK",
+  "tagline": "Official betting partner of DKEnasty",
+  "displayName": "DKEnasty",
+  "stakes": {
+    "buyIn": "$100",
+    "pot": "$1,200",
+    "structure": "winner-take-all",
+    "payouts": [
+      {
+        "place": 1,
+        "label": "$1,200",
+        "note": "winner take all — nobody else gets anything"
+      }
+    ],
+    "hysa": null
+  },
+  "preview": {
+    "standfirst": "Twelve hundred dollars, winner take all, and a commissioner who has not yet gotten around to inventing the punishment.",
+    "paragraphs": [
+      "This is a top-heavy league and the board says so immediately. tal262000's DNs open at 20.1% to win it — a fifth of the whole league in one seat — and carry a 9.5-win line and a 149.4-point week-one projection, both the highest on the sheet. His make-the-playoffs price is −2400, the shortest number posted anywhere in either book. From there it falls away to 3.1% at the bottom, a 6.5× spread between best and worst. Nick's league, priced by the identical model on the identical afternoon, runs 3.4×. That gap is dynasty doing exactly what dynasty is supposed to do: good teams keep their players, and advantages compound instead of resetting every August.",
+      "The payout structure then does something quite cruel to all of that. Winner take all means twelve hundred dollars sits in exactly one column of this sheet. A 77.2% chance of making the playoffs is worth, in dollars, nothing at all. A first-round bye is worth nothing. The points title is worth nothing. Every board on this page except the championship is pride, and the model prices them anyway because pride is what most of this league will be playing for by week ten. If you are looking for the only number that can be converted into money, it is the first one.",
+      "The weekly forfeit is the best-designed thing in either league. The low scorer places a ten-dollar parlay with eleven legs — one picked by each of the other managers — and the winnings, should they ever exist, are split league-wide. The lifetime record of this arrangement is zero hits. Trust the Process opens as the favourite to place it at 15.5%, which is consistent with everything else on his line: he is last in the championship, last in the playoffs, last in points, and holds the lowest projection in the league. He is also, in the other league, the reason a seat is currently named after a Cal loss.",
+      "As for the season-long punishment: there isn't one. The market is titled TBD because commissioner Lane spent the offseason proposing dogshit trades rather than designing a forfeit — and because MBurnes, who is still awaiting the punishment he already owes from last season, has been in no rush whatsoever to see it specified. That arrangement suited both of them right up until the board opened, because Burnes is the favourite to finish last again: 15.5% at +420, the shortest price on this market. A man with one undelivered forfeit is now odds-on to acquire a second. Lane's own seat sits at 4.9%, second-safest in the league, which is the sort of thing that tends to reduce a commissioner's urgency. The house's position is that an undesigned punishment is a punishment for everyone, and the market stays open until somebody writes it down."
+    ],
+    "writtenWeek": 1
+  },
+  "meta": {
+    "seed": 1592561984,
+    "sims": 25000,
+    "sources": "SLEEPER PROJECTIONS · 25K SIMS · VARIANCE FIT ON 2025 RESIDUALS",
+    "pulledAt": "2026-12-03T06:01:40.415Z",
+    "playersDate": "2026-12-03",
+    "scoringKeys": 42,
+    "throughWeek": 14,
+    "mae": 0.0187,
+    "overrides": [],
+    "disclosures": [
+      "Rosters frozen as of the pull — trades and pickups after it are not priced. A slot nobody on the roster can play is priced at the best free agent eligible for it, and marked waivers.",
+      "Lineups simulated as optimal; real managers are not, so totals run a touch high.",
+      "Player scores drawn independently, so stacked rosters are slightly under-varianced and moneylines run slightly long.",
+      "Season futures assume this week's rosters play out the year. Injuries, trades and the waiver wire are not forecast — only the historical size of that error is.",
+      "Playoff seeding is simulated on wins then points-for, and playoff games are simulated as games, not decided by season totals.",
+      "Not real betting."
+    ]
+  },
+  "matchups": [
+    {
+      "a": {
+        "rosterId": 6,
+        "manager": "jc199",
+        "team": "Disciples of Yakub"
+      },
+      "b": {
+        "rosterId": 10,
+        "manager": "ethansmith2580",
+        "team": "‘22 LA Rams "
+      },
+      "moneyline": {
+        "pA": 70.3,
+        "a": "−310",
+        "b": "+210"
+      },
+      "spread": {
+        "line": -16.5,
+        "a": "−16.5",
+        "b": "+16.5",
+        "price": "−110",
+        "pCover": 50.1
+      },
+      "total": {
+        "line": 247,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.7
+      },
+      "projected": {
+        "a": 132.6,
+        "b": 115.5
+      },
+      "simMedian": {
+        "a": 131,
+        "b": 114.3
+      }
+    },
+    {
+      "a": {
+        "rosterId": 7,
+        "manager": "samlaur",
+        "team": "Empyrean Athletic"
+      },
+      "b": {
+        "rosterId": 8,
+        "manager": "Garrettrh",
+        "team": "Rat"
+      },
+      "moneyline": {
+        "pA": 64.1,
+        "a": "−220",
+        "b": "+160"
+      },
+      "spread": {
+        "line": -11,
+        "a": "−11.0",
+        "b": "+11.0",
+        "price": "−110",
+        "pCover": 49.9
+      },
+      "total": {
+        "line": 236.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 50.3
+      },
+      "projected": {
+        "a": 124.3,
+        "b": 113.6
+      },
+      "simMedian": {
+        "a": 123.1,
+        "b": 112.1
+      }
+    },
+    {
+      "a": {
+        "rosterId": 11,
+        "manager": "rnath499",
+        "team": "The Washington Redskins"
+      },
+      "b": {
+        "rosterId": 12,
+        "manager": "BotBinLaden",
+        "team": "K9 FentPack"
+      },
+      "moneyline": {
+        "pA": 72.5,
+        "a": "−350",
+        "b": "+240"
+      },
+      "spread": {
+        "line": -20,
+        "a": "−20.0",
+        "b": "+20.0",
+        "price": "−110",
+        "pCover": 50.1
+      },
+      "total": {
+        "line": 278.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 50.2
+      },
+      "projected": {
+        "a": 150.1,
+        "b": 130.2
+      },
+      "simMedian": {
+        "a": 148.5,
+        "b": 128.4
+      }
+    },
+    {
+      "a": {
+        "rosterId": 2,
+        "manager": "tal262000",
+        "team": "The DNs"
+      },
+      "b": {
+        "rosterId": 9,
+        "manager": "Christopheryu21",
+        "team": "Trust the Process"
+      },
+      "moneyline": {
+        "pA": 83,
+        "a": "−830",
+        "b": "+450"
+      },
+      "spread": {
+        "line": -30.5,
+        "a": "−30.5",
+        "b": "+30.5",
+        "price": "−110",
+        "pCover": 49.9
+      },
+      "total": {
+        "line": 252,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.7
+      },
+      "projected": {
+        "a": 142.3,
+        "b": 111.3
+      },
+      "simMedian": {
+        "a": 140.6,
+        "b": 110
+      }
+    },
+    {
+      "a": {
+        "rosterId": 4,
+        "manager": "MBurnes",
+        "team": "Little St. Lane’s"
+      },
+      "b": {
+        "rosterId": 1,
+        "manager": "lanek12",
+        "team": "Lane Doe"
+      },
+      "moneyline": {
+        "pA": 54.3,
+        "a": "−140",
+        "b": "+105"
+      },
+      "spread": {
+        "line": -3.5,
+        "a": "−3.5",
+        "b": "+3.5",
+        "price": "−110",
+        "pCover": 50.1
+      },
+      "total": {
+        "line": 251,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 50
+      },
+      "projected": {
+        "a": 127.9,
+        "b": 124.8
+      },
+      "simMedian": {
+        "a": 126.6,
+        "b": 123.2
+      }
+    },
+    {
+      "a": {
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room"
+      },
+      "b": {
+        "rosterId": 3,
+        "manager": "Keeyan99",
+        "team": "Yan Dynasty"
+      },
+      "moneyline": {
+        "pA": 80.6,
+        "a": "−650",
+        "b": "+380"
+      },
+      "spread": {
+        "line": -27.5,
+        "a": "−27.5",
+        "b": "+27.5",
+        "price": "−110",
+        "pCover": 50.2
+      },
+      "total": {
+        "line": 258.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 50.2
+      },
+      "projected": {
+        "a": 144,
+        "b": 116
+      },
+      "simMedian": {
+        "a": 142.5,
+        "b": 114.6
+      }
+    }
+  ],
+  "punishment": {
+    "weekly": {
+      "name": "THE PARLAY WINDOW",
+      "copy": "Low scorer of the week places a $10 eleven-leg parlay — one leg picked by each other manager. Winnings split league-wide. It has never hit.",
+      "rows": [
+        {
+          "rosterId": 9,
+          "manager": "Christopheryu21",
+          "team": "Trust the Process",
+          "pct": 20.4,
+          "price": "+290"
+        },
+        {
+          "rosterId": 8,
+          "manager": "Garrettrh",
+          "team": "Rat",
+          "pct": 17.8,
+          "price": "+350"
+        },
+        {
+          "rosterId": 10,
+          "manager": "ethansmith2580",
+          "team": "‘22 LA Rams ",
+          "pct": 14.9,
+          "price": "+440"
+        },
+        {
+          "rosterId": 3,
+          "manager": "Keeyan99",
+          "team": "Yan Dynasty",
+          "pct": 14.5,
+          "price": "+450"
+        },
+        {
+          "rosterId": 1,
+          "manager": "lanek12",
+          "team": "Lane Doe",
+          "pct": 7.6,
+          "price": "+960"
+        },
+        {
+          "rosterId": 7,
+          "manager": "samlaur",
+          "team": "Empyrean Athletic",
+          "pct": 7.3,
+          "price": "+990"
+        },
+        {
+          "rosterId": 4,
+          "manager": "MBurnes",
+          "team": "Little St. Lane’s",
+          "pct": 5.3,
+          "price": "+1400"
+        },
+        {
+          "rosterId": 12,
+          "manager": "BotBinLaden",
+          "team": "K9 FentPack",
+          "pct": 4.8,
+          "price": "+1600"
+        },
+        {
+          "rosterId": 6,
+          "manager": "jc199",
+          "team": "Disciples of Yakub",
+          "pct": 3.7,
+          "price": "+2050"
+        },
+        {
+          "rosterId": 2,
+          "manager": "tal262000",
+          "team": "The DNs",
+          "pct": 1.8,
+          "price": "+4300"
+        },
+        {
+          "rosterId": 5,
+          "manager": "kdutta",
+          "team": "3 AM afters in bull room",
+          "pct": 1.3,
+          "price": "+6000"
+        },
+        {
+          "rosterId": 11,
+          "manager": "rnath499",
+          "team": "The Washington Redskins",
+          "pct": 0.7,
+          "price": "+12000"
+        }
+      ],
+      "parlay": {
+        "legs": 11,
+        "stake": 10,
+        "lifetimeHits": 0
+      }
+    },
+    "paired": null,
+    "joints": [],
+    "season": {
+      "name": "THE MILK MILE",
+      "copy": "Season loser runs the milk mile, as named by commissioner Lane in Costa Rica in week 5: one gallon of whole milk and four quarter-mile laps. Drink as much as you like before each lap, as long as the gallon is gone before the last lap starts. Burnes ran it in Costa Rica this season and won."
+    }
+  },
+  "futures": {
+    "structure": "winner-take-all",
+    "payingPlaces": [
+      1
+    ],
+    "standings": [
+      {
+        "rosterId": 2,
+        "manager": "tal262000",
+        "team": "The DNs",
+        "projFinish": 2.4,
+        "medianFinish": 2,
+        "projWins": 11.5,
+        "projLosses": 2.5,
+        "projPoints": 2065,
+        "dist": [
+          28.2,
+          23.9,
+          27,
+          20.9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 28.2,
+            "price": "+195"
+          }
+        ],
+        "inTheMoney": 28.2,
+        "playoffs": 100,
+        "bye": 100,
+        "pointsTitle": 96.1,
+        "last": 0,
+        "rank": 1
+      },
+      {
+        "rosterId": 7,
+        "manager": "samlaur",
+        "team": "Empyrean Athletic",
+        "projFinish": 3.2,
+        "medianFinish": 3,
+        "projWins": 10.3,
+        "projLosses": 3.7,
+        "projPoints": 1836,
+        "dist": [
+          12.5,
+          20,
+          22,
+          33.2,
+          5.1,
+          7.2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 12.5,
+            "price": "+570"
+          }
+        ],
+        "inTheMoney": 12.5,
+        "playoffs": 100,
+        "bye": 78.7,
+        "pointsTitle": 0,
+        "last": 0,
+        "rank": 2
+      },
+      {
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room",
+        "projFinish": 3.4,
+        "medianFinish": 3,
+        "projWins": 8.6,
+        "projLosses": 5.4,
+        "projPoints": 1962,
+        "dist": [
+          20.7,
+          16.3,
+          15.4,
+          11.6,
+          20.1,
+          15.8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 20.7,
+            "price": "+300"
+          }
+        ],
+        "inTheMoney": 20.7,
+        "playoffs": 99.9,
+        "bye": 4.4,
+        "pointsTitle": 3.9,
+        "last": 0,
+        "rank": 3
+      },
+      {
+        "rosterId": 11,
+        "manager": "rnath499",
+        "team": "The Washington Redskins",
+        "projFinish": 3.6,
+        "medianFinish": 4,
+        "projWins": 9.3,
+        "projLosses": 4.7,
+        "projPoints": 1809,
+        "dist": [
+          17.7,
+          17.3,
+          14.1,
+          12.1,
+          20.9,
+          17.3,
+          0.3,
+          0.2,
+          0.1,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 17.7,
+            "price": "+370"
+          }
+        ],
+        "inTheMoney": 17.7,
+        "playoffs": 99.4,
+        "bye": 15.7,
+        "pointsTitle": 0,
+        "last": 0,
+        "rank": 4
+      },
+      {
+        "rosterId": 6,
+        "manager": "jc199",
+        "team": "Disciples of Yakub",
+        "projFinish": 4.6,
+        "medianFinish": 5,
+        "projWins": 8.1,
+        "projLosses": 5.9,
+        "projPoints": 1841,
+        "dist": [
+          8.4,
+          9.9,
+          10.1,
+          11.2,
+          23.2,
+          31.2,
+          1.5,
+          1.9,
+          0.8,
+          0.7,
+          0.6,
+          0.5
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 8.4,
+            "price": "+890"
+          }
+        ],
+        "inTheMoney": 8.4,
+        "playoffs": 94,
+        "bye": 1.2,
+        "pointsTitle": 0,
+        "last": 0.5,
+        "rank": 5
+      },
+      {
+        "rosterId": 12,
+        "manager": "BotBinLaden",
+        "team": "K9 FentPack",
+        "projFinish": 5.7,
+        "medianFinish": 6,
+        "projWins": 6.9,
+        "projLosses": 7.1,
+        "projPoints": 1852,
+        "dist": [
+          8.3,
+          7.9,
+          7.2,
+          6.1,
+          18.2,
+          15.2,
+          12,
+          9.7,
+          6.3,
+          4.3,
+          3,
+          1.8
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 8.3,
+            "price": "+900"
+          }
+        ],
+        "inTheMoney": 8.3,
+        "playoffs": 62.8,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 1.8,
+        "rank": 6
+      },
+      {
+        "rosterId": 4,
+        "manager": "MBurnes",
+        "team": "Little St. Lane’s",
+        "projFinish": 8,
+        "medianFinish": 8,
+        "projWins": 6.3,
+        "projLosses": 7.7,
+        "projPoints": 1779,
+        "dist": [
+          1.3,
+          1.4,
+          1.1,
+          1.1,
+          3,
+          2.7,
+          31.9,
+          23.1,
+          14,
+          9.5,
+          6.8,
+          4.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 1.3,
+            "price": "+6500"
+          }
+        ],
+        "inTheMoney": 1.3,
+        "playoffs": 10.5,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 4.2,
+        "rank": 7
+      },
+      {
+        "rosterId": 8,
+        "manager": "Garrettrh",
+        "team": "Rat",
+        "projFinish": 8,
+        "medianFinish": 8,
+        "projWins": 6.7,
+        "projLosses": 7.3,
+        "projPoints": 1775,
+        "dist": [
+          1.7,
+          1.8,
+          1.7,
+          1.9,
+          4.7,
+          4.8,
+          22.8,
+          22.2,
+          13.5,
+          10.4,
+          8.6,
+          5.9
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 1.7,
+            "price": "+4900"
+          }
+        ],
+        "inTheMoney": 1.7,
+        "playoffs": 16.6,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 5.9,
+        "rank": 8
+      },
+      {
+        "rosterId": 1,
+        "manager": "lanek12",
+        "team": "Lane Doe",
+        "projFinish": 8.3,
+        "medianFinish": 8,
+        "projWins": 6.8,
+        "projLosses": 7.2,
+        "projPoints": 1679,
+        "dist": [
+          1.1,
+          1.6,
+          1.4,
+          1.9,
+          4.8,
+          5.8,
+          16.9,
+          21.3,
+          13.6,
+          12.9,
+          10.2,
+          8.4
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 1.1,
+            "price": "+7200"
+          }
+        ],
+        "inTheMoney": 1.1,
+        "playoffs": 16.7,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 8.4,
+        "rank": 9
+      },
+      {
+        "rosterId": 10,
+        "manager": "ethansmith2580",
+        "team": "‘22 LA Rams ",
+        "projFinish": 9.8,
+        "medianFinish": 10,
+        "projWins": 3.6,
+        "projLosses": 10.4,
+        "projPoints": 1590,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10.4,
+          15.1,
+          17.8,
+          20,
+          18.6,
+          18.1
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 18.1,
+        "rank": 10
+      },
+      {
+        "rosterId": 3,
+        "manager": "Keeyan99",
+        "team": "Yan Dynasty",
+        "projFinish": 10.5,
+        "medianFinish": 11,
+        "projWins": 2.5,
+        "projLosses": 11.5,
+        "projPoints": 1623,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2.5,
+          3.3,
+          18.1,
+          20.2,
+          27.7,
+          28.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 28.2,
+        "rank": 11
+      },
+      {
+        "rosterId": 9,
+        "manager": "Christopheryu21",
+        "team": "Trust the Process",
+        "projFinish": 10.6,
+        "medianFinish": 11,
+        "projWins": 3.3,
+        "projLosses": 10.7,
+        "projPoints": 1422,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1.8,
+          3.1,
+          15.9,
+          22,
+          24.5,
+          32.8
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$1,200",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 32.8,
+        "rank": 12
+      }
+    ],
+    "markets": [
+      {
+        "key": "championship",
+        "name": "CHAMPIONSHIP",
+        "pays": "$1,200",
+        "rows": [
+          {
+            "rosterId": 2,
+            "manager": "tal262000",
+            "team": "The DNs",
+            "pct": 28.2,
+            "price": "+180"
+          },
+          {
+            "rosterId": 5,
+            "manager": "kdutta",
+            "team": "3 AM afters in bull room",
+            "pct": 20.7,
+            "price": "+280"
+          },
+          {
+            "rosterId": 11,
+            "manager": "rnath499",
+            "team": "The Washington Redskins",
+            "pct": 17.7,
+            "price": "+340"
+          },
+          {
+            "rosterId": 7,
+            "manager": "samlaur",
+            "team": "Empyrean Athletic",
+            "pct": 12.5,
+            "price": "+530"
+          },
+          {
+            "rosterId": 6,
+            "manager": "jc199",
+            "team": "Disciples of Yakub",
+            "pct": 8.4,
+            "price": "+840"
+          },
+          {
+            "rosterId": 12,
+            "manager": "BotBinLaden",
+            "team": "K9 FentPack",
+            "pct": 8.3,
+            "price": "+850"
+          },
+          {
+            "rosterId": 8,
+            "manager": "Garrettrh",
+            "team": "Rat",
+            "pct": 1.7,
+            "price": "+4600"
+          },
+          {
+            "rosterId": 4,
+            "manager": "MBurnes",
+            "team": "Little St. Lane’s",
+            "pct": 1.3,
+            "price": "+6200"
+          },
+          {
+            "rosterId": 1,
+            "manager": "lanek12",
+            "team": "Lane Doe",
+            "pct": 1.1,
+            "price": "+6800"
+          },
+          {
+            "rosterId": 10,
+            "manager": "ethansmith2580",
+            "team": "‘22 LA Rams ",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 9,
+            "manager": "Christopheryu21",
+            "team": "Trust the Process",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 3,
+            "manager": "Keeyan99",
+            "team": "Yan Dynasty",
+            "pct": 0,
+            "price": null
+          }
+        ]
+      },
+      {
+        "key": "lastPlace",
+        "name": "THE MILK MILE",
+        "copy": "Season loser runs the milk mile, as named by commissioner Lane in Costa Rica in week 5: one gallon of whole milk and four quarter-mile laps. Drink as much as you like before each lap, as long as the gallon is gone before the last lap starts. Burnes ran it in Costa Rica this season and won.",
+        "pays": null,
+        "rows": [
+          {
+            "rosterId": 9,
+            "manager": "Christopheryu21",
+            "team": "Trust the Process",
+            "pct": 32.8,
+            "price": "+155"
+          },
+          {
+            "rosterId": 3,
+            "manager": "Keeyan99",
+            "team": "Yan Dynasty",
+            "pct": 28.2,
+            "price": "+195"
+          },
+          {
+            "rosterId": 10,
+            "manager": "ethansmith2580",
+            "team": "‘22 LA Rams ",
+            "pct": 18.1,
+            "price": "+360"
+          },
+          {
+            "rosterId": 1,
+            "manager": "lanek12",
+            "team": "Lane Doe",
+            "pct": 8.4,
+            "price": "+900"
+          },
+          {
+            "rosterId": 8,
+            "manager": "Garrettrh",
+            "team": "Rat",
+            "pct": 5.9,
+            "price": "+1300"
+          },
+          {
+            "rosterId": 4,
+            "manager": "MBurnes",
+            "team": "Little St. Lane’s",
+            "pct": 4.2,
+            "price": "+1900"
+          },
+          {
+            "rosterId": 12,
+            "manager": "BotBinLaden",
+            "team": "K9 FentPack",
+            "pct": 1.8,
+            "price": "+4400"
+          },
+          {
+            "rosterId": 6,
+            "manager": "jc199",
+            "team": "Disciples of Yakub",
+            "pct": 0.5,
+            "price": "+16000"
+          },
+          {
+            "rosterId": 5,
+            "manager": "kdutta",
+            "team": "3 AM afters in bull room",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 7,
+            "manager": "samlaur",
+            "team": "Empyrean Athletic",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 2,
+            "manager": "tal262000",
+            "team": "The DNs",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 11,
+            "manager": "rnath499",
+            "team": "The Washington Redskins",
+            "pct": 0,
+            "price": "+348000"
+          }
+        ]
+      }
+    ],
+    "winTotals": [
+      {
+        "rosterId": 1,
+        "manager": "lanek12",
+        "team": "Lane Doe",
+        "line": 6.5,
+        "expected": 6.8,
+        "over": "−230",
+        "under": "+165",
+        "pOver": 64.6
+      },
+      {
+        "rosterId": 2,
+        "manager": "tal262000",
+        "team": "The DNs",
+        "line": 11.5,
+        "expected": 11.5,
+        "over": "−155",
+        "under": "+115",
+        "pOver": 56.8
+      },
+      {
+        "rosterId": 3,
+        "manager": "Keeyan99",
+        "team": "Yan Dynasty",
+        "line": 2.5,
+        "expected": 2.5,
+        "over": "+120",
+        "under": "−165",
+        "pOver": 42
+      },
+      {
+        "rosterId": 4,
+        "manager": "MBurnes",
+        "team": "Little St. Lane’s",
+        "line": 6.5,
+        "expected": 6.3,
+        "over": "+140",
+        "under": "−190",
+        "pOver": 39.2
+      },
+      {
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room",
+        "line": 8.5,
+        "expected": 8.6,
+        "over": "−260",
+        "under": "+185",
+        "pOver": 67.2
+      },
+      {
+        "rosterId": 6,
+        "manager": "jc199",
+        "team": "Disciples of Yakub",
+        "line": 8.5,
+        "expected": 8.1,
+        "over": "+230",
+        "under": "−350",
+        "pOver": 27.9
+      },
+      {
+        "rosterId": 7,
+        "manager": "samlaur",
+        "team": "Empyrean Athletic",
+        "line": 10.5,
+        "expected": 10.3,
+        "over": "+115",
+        "under": "−155",
+        "pOver": 43.5
+      },
+      {
+        "rosterId": 8,
+        "manager": "Garrettrh",
+        "team": "Rat",
+        "line": 6.5,
+        "expected": 6.7,
+        "over": "−155",
+        "under": "+115",
+        "pOver": 56.4
+      },
+      {
+        "rosterId": 9,
+        "manager": "Christopheryu21",
+        "team": "Trust the Process",
+        "line": 3.5,
+        "expected": 3.3,
+        "over": "+200",
+        "under": "−290",
+        "pOver": 30.8
+      },
+      {
+        "rosterId": 10,
+        "manager": "ethansmith2580",
+        "team": "‘22 LA Rams ",
+        "line": 3.5,
+        "expected": 3.6,
+        "over": "−130",
+        "under": "−105",
+        "pOver": 52.4
+      },
+      {
+        "rosterId": 11,
+        "manager": "rnath499",
+        "team": "The Washington Redskins",
+        "line": 9.5,
+        "expected": 9.3,
+        "over": "+110",
+        "under": "−150",
+        "pOver": 43.9
+      },
+      {
+        "rosterId": 12,
+        "manager": "BotBinLaden",
+        "team": "K9 FentPack",
+        "line": 6.5,
+        "expected": 6.9,
+        "over": "−400",
+        "under": "+270",
+        "pOver": 74.6
+      }
+    ]
+  },
+  "lineups": [
+    {
+      "rosterId": 1,
+      "manager": "lanek12",
+      "team": "Lane Doe",
+      "projected": 124.8,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Bo Nix",
+          "position": "QB",
+          "team": "DEN",
+          "mu": 16.9
+        },
+        {
+          "slot": "RB",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "mu": 13.8
+        },
+        {
+          "slot": "RB",
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "team": "LAC",
+          "mu": 12.7
+        },
+        {
+          "slot": "WR",
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "team": "CIN",
+          "mu": 17.7
+        },
+        {
+          "slot": "WR",
+          "name": "Chris Olave",
+          "position": "WR",
+          "team": "NO",
+          "mu": 13.9
+        },
+        {
+          "slot": "TE",
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "team": "DET",
+          "mu": 12.7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "team": "CAR",
+          "mu": 13.4
+        },
+        {
+          "slot": "FLEX",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "mu": 8.6
+        },
+        {
+          "slot": "K",
+          "name": "Ka'imi Fairbairn",
+          "position": "K",
+          "team": "HOU",
+          "mu": 8.6
+        },
+        {
+          "slot": "DEF",
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "team": "DET",
+          "mu": 6.5
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 2,
+      "manager": "tal262000",
+      "team": "The DNs",
+      "projected": 142.3,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "mu": 19.9
+        },
+        {
+          "slot": "RB",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
+          "mu": 9.6
+        },
+        {
+          "slot": "RB",
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG",
+          "mu": 6.9,
+          "waiver": true
+        },
+        {
+          "slot": "WR",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
+          "mu": 27.6
+        },
+        {
+          "slot": "WR",
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "team": "DET",
+          "mu": 21
+        },
+        {
+          "slot": "TE",
+          "name": "Trey McBride",
+          "position": "TE",
+          "team": "ARI",
+          "mu": 15.4
+        },
+        {
+          "slot": "FLEX",
+          "name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU",
+          "mu": 15
+        },
+        {
+          "slot": "FLEX",
+          "name": "Dalton Kincaid",
+          "position": "TE",
+          "team": "BUF",
+          "mu": 9.6
+        },
+        {
+          "slot": "K",
+          "name": "Tyler Bass",
+          "position": "K",
+          "team": "BUF",
+          "mu": 8.4
+        },
+        {
+          "slot": "DEF",
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF",
+          "mu": 8.7
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 3,
+      "manager": "Keeyan99",
+      "team": "Yan Dynasty",
+      "projected": 116,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "team": "HOU",
+          "mu": 17.9
+        },
+        {
+          "slot": "RB",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
+          "mu": 13.6
+        },
+        {
+          "slot": "RB",
+          "name": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "team": "WAS",
+          "mu": 10.8
+        },
+        {
+          "slot": "WR",
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN",
+          "mu": 17.2
+        },
+        {
+          "slot": "WR",
+          "name": "Jalen Coker",
+          "position": "WR",
+          "team": "CAR",
+          "mu": 11.5
+        },
+        {
+          "slot": "TE",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "mu": 8.6,
+          "waiver": true
+        },
+        {
+          "slot": "FLEX",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "mu": 11.1
+        },
+        {
+          "slot": "FLEX",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE",
+          "mu": 9.5
+        },
+        {
+          "slot": "K",
+          "name": "Chad Ryland",
+          "position": "K",
+          "team": "ARI",
+          "mu": 7.1
+        },
+        {
+          "slot": "DEF",
+          "name": "Tampa Bay Buccaneers",
+          "position": "DEF",
+          "team": "TB",
+          "mu": 8.8
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 4,
+      "manager": "MBurnes",
+      "team": "Little St. Lane’s",
+      "projected": 127.9,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Kirk Cousins",
+          "position": "QB",
+          "team": "MIN",
+          "mu": 17.2
+        },
+        {
+          "slot": "RB",
+          "name": "Jonah Coleman",
+          "position": "RB",
+          "team": "DEN",
+          "mu": 18.1
+        },
+        {
+          "slot": "RB",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "mu": 15.1
+        },
+        {
+          "slot": "WR",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "mu": 14.6
+        },
+        {
+          "slot": "WR",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
+          "mu": 13.7
+        },
+        {
+          "slot": "TE",
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX",
+          "mu": 8.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Blake Corum",
+          "position": "RB",
+          "team": "LAR",
+          "mu": 14.2
+        },
+        {
+          "slot": "FLEX",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "mu": 8.3
+        },
+        {
+          "slot": "K",
+          "name": "Will Reichard",
+          "position": "K",
+          "team": "MIN",
+          "mu": 9.6
+        },
+        {
+          "slot": "DEF",
+          "name": "Philadelphia Eagles",
+          "position": "DEF",
+          "team": "PHI",
+          "mu": 8.3
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 5,
+      "manager": "kdutta",
+      "team": "3 AM afters in bull room",
+      "projected": 144,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "mu": 18.1
+        },
+        {
+          "slot": "RB",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "mu": 21.2
+        },
+        {
+          "slot": "RB",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF",
+          "mu": 20.2
+        },
+        {
+          "slot": "WR",
+          "name": "Christian Watson",
+          "position": "WR",
+          "team": "GB",
+          "mu": 17
+        },
+        {
+          "slot": "WR",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "mu": 13.4
+        },
+        {
+          "slot": "TE",
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO",
+          "mu": 7.5
+        },
+        {
+          "slot": "FLEX",
+          "name": "James Cook III",
+          "position": "RB",
+          "team": "BUF",
+          "mu": 18.6
+        },
+        {
+          "slot": "FLEX",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN",
+          "mu": 11.6
+        },
+        {
+          "slot": "K",
+          "name": "Jake Bates",
+          "position": "K",
+          "team": "DET",
+          "mu": 8.4
+        },
+        {
+          "slot": "DEF",
+          "name": "San Francisco 49ers",
+          "position": "DEF",
+          "team": "SF",
+          "mu": 8
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 6,
+      "manager": "jc199",
+      "team": "Disciples of Yakub",
+      "projected": 132.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET",
+          "mu": 19.4
+        },
+        {
+          "slot": "RB",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET",
+          "mu": 27.4
+        },
+        {
+          "slot": "RB",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "team": "JAX",
+          "mu": 14
+        },
+        {
+          "slot": "WR",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
+          "mu": 15.3
+        },
+        {
+          "slot": "WR",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
+          "mu": 8.5
+        },
+        {
+          "slot": "TE",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT",
+          "mu": 7.2
+        },
+        {
+          "slot": "FLEX",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "mu": 12.4
+        },
+        {
+          "slot": "FLEX",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE",
+          "mu": 11.6
+        },
+        {
+          "slot": "K",
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT",
+          "mu": 8.1
+        },
+        {
+          "slot": "DEF",
+          "name": "Minnesota Vikings",
+          "position": "DEF",
+          "team": "MIN",
+          "mu": 8.9
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 7,
+      "manager": "samlaur",
+      "team": "Empyrean Athletic",
+      "projected": 124.3,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
+          "mu": 20.3
+        },
+        {
+          "slot": "RB",
+          "name": "Jaylen Warren",
+          "position": "RB",
+          "team": "PIT",
+          "mu": 13.1
+        },
+        {
+          "slot": "RB",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "mu": 10.6
+        },
+        {
+          "slot": "WR",
+          "name": "CeeDee Lamb",
+          "position": "WR",
+          "team": "DAL",
+          "mu": 17.8
+        },
+        {
+          "slot": "WR",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "mu": 13.8
+        },
+        {
+          "slot": "TE",
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG",
+          "mu": 13.9
+        },
+        {
+          "slot": "FLEX",
+          "name": "T.J. Hockenson",
+          "position": "TE",
+          "team": "MIN",
+          "mu": 10.6
+        },
+        {
+          "slot": "FLEX",
+          "name": "Khalil Shakir",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 9.4
+        },
+        {
+          "slot": "K",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
+          "mu": 8.3
+        },
+        {
+          "slot": "DEF",
+          "name": "Seattle Seahawks",
+          "position": "DEF",
+          "team": "SEA",
+          "mu": 6.6
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 8,
+      "manager": "Garrettrh",
+      "team": "Rat",
+      "projected": 113.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN",
+          "mu": 15.8
+        },
+        {
+          "slot": "RB",
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR",
+          "mu": 15.3
+        },
+        {
+          "slot": "RB",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN",
+          "mu": 11.8
+        },
+        {
+          "slot": "WR",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG",
+          "mu": 15.1
+        },
+        {
+          "slot": "WR",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 11
+        },
+        {
+          "slot": "TE",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "team": "CIN",
+          "mu": 7.7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
+          "mu": 10.7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "team": "PIT",
+          "mu": 9.1
+        },
+        {
+          "slot": "K",
+          "name": "Chase McLaughlin",
+          "position": "K",
+          "team": "TB",
+          "mu": 8.8
+        },
+        {
+          "slot": "DEF",
+          "name": "Cincinnati Bengals",
+          "position": "DEF",
+          "team": "CIN",
+          "mu": 8.4
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 9,
+      "manager": "Christopheryu21",
+      "team": "Trust the Process",
+      "projected": 111.3,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
+          "mu": 20.3
+        },
+        {
+          "slot": "RB",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
+          "mu": 14.6
+        },
+        {
+          "slot": "RB",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "mu": 13.8
+        },
+        {
+          "slot": "WR",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN",
+          "mu": 11.4
+        },
+        {
+          "slot": "WR",
+          "name": "Jordan Addison",
+          "position": "WR",
+          "team": "MIN",
+          "mu": 8.4
+        },
+        {
+          "slot": "TE",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
+          "mu": 10.6
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jadarian Price",
+          "position": "RB",
+          "team": "SEA",
+          "mu": 8.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 7.9
+        },
+        {
+          "slot": "K",
+          "name": "Eddy Pineiro",
+          "position": "K",
+          "team": "SF",
+          "mu": 7.7
+        },
+        {
+          "slot": "DEF",
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "mu": 7.7,
+          "waiver": true
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 10,
+      "manager": "ethansmith2580",
+      "team": "‘22 LA Rams ",
+      "projected": 115.5,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jordan Love",
+          "position": "QB",
+          "team": "GB",
+          "mu": 20
+        },
+        {
+          "slot": "RB",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "mu": 12.7
+        },
+        {
+          "slot": "RB",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO",
+          "mu": 10.8
+        },
+        {
+          "slot": "WR",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL",
+          "mu": 13.7
+        },
+        {
+          "slot": "WR",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 12.8
+        },
+        {
+          "slot": "TE",
+          "name": "George Kittle",
+          "position": "TE",
+          "team": "SF",
+          "mu": 13.3
+        },
+        {
+          "slot": "FLEX",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 9.2
+        },
+        {
+          "slot": "FLEX",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU",
+          "mu": 9.1
+        },
+        {
+          "slot": "K",
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX",
+          "mu": 8.2
+        },
+        {
+          "slot": "DEF",
+          "name": "Tennessee Titans",
+          "position": "DEF",
+          "team": "TEN",
+          "mu": 5.6
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 11,
+      "manager": "rnath499",
+      "team": "The Washington Redskins",
+      "projected": 150.1,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Josh Allen",
+          "position": "QB",
+          "team": "BUF",
+          "mu": 21.3
+        },
+        {
+          "slot": "RB",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "mu": 21.3
+        },
+        {
+          "slot": "RB",
+          "name": "Tony Pollard",
+          "position": "RB",
+          "team": "TEN",
+          "mu": 14.8
+        },
+        {
+          "slot": "WR",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "mu": 18.1
+        },
+        {
+          "slot": "WR",
+          "name": "Matthew Golden",
+          "position": "WR",
+          "team": "GB",
+          "mu": 16.9
+        },
+        {
+          "slot": "TE",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "mu": 11.5
+        },
+        {
+          "slot": "FLEX",
+          "name": "Luther Burden III",
+          "position": "WR",
+          "team": "CHI",
+          "mu": 15.6
+        },
+        {
+          "slot": "FLEX",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "mu": 10
+        },
+        {
+          "slot": "K",
+          "name": "Evan McPherson",
+          "position": "K",
+          "team": "CIN",
+          "mu": 8.3
+        },
+        {
+          "slot": "DEF",
+          "name": "Denver Broncos",
+          "position": "DEF",
+          "team": "DEN",
+          "mu": 12.5
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 12,
+      "manager": "BotBinLaden",
+      "team": "K9 FentPack",
+      "projected": 130.2,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "mu": 20.8
+        },
+        {
+          "slot": "RB",
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "team": "KC",
+          "mu": 17.2
+        },
+        {
+          "slot": "RB",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "mu": 11.4
+        },
+        {
+          "slot": "WR",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "mu": 15.3
+        },
+        {
+          "slot": "WR",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "team": "TEN",
+          "mu": 14
+        },
+        {
+          "slot": "TE",
+          "name": "Travis Kelce",
+          "position": "TE",
+          "team": "KC",
+          "mu": 11.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Rome Odunze",
+          "position": "WR",
+          "team": "CHI",
+          "mu": 12.9
+        },
+        {
+          "slot": "FLEX",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE",
+          "mu": 11
+        },
+        {
+          "slot": "K",
+          "name": "Cameron Dicker",
+          "position": "K",
+          "team": "LAC",
+          "mu": 7.4
+        },
+        {
+          "slot": "DEF",
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB",
+          "mu": 8.3
+        }
+      ],
+      "emptySlots": []
+    }
+  ],
+  "restOfSeason": [
+    {
+      "rosterId": 1,
+      "manager": "lanek12",
+      "team": "Lane Doe",
+      "projected": 125.3
+    },
+    {
+      "rosterId": 2,
+      "manager": "tal262000",
+      "team": "The DNs",
+      "projected": 151.8
+    },
+    {
+      "rosterId": 3,
+      "manager": "Keeyan99",
+      "team": "Yan Dynasty",
+      "projected": 113.7
+    },
+    {
+      "rosterId": 4,
+      "manager": "MBurnes",
+      "team": "Little St. Lane’s",
+      "projected": 136
+    },
+    {
+      "rosterId": 5,
+      "manager": "kdutta",
+      "team": "3 AM afters in bull room",
+      "projected": 150.4
+    },
+    {
+      "rosterId": 6,
+      "manager": "jc199",
+      "team": "Disciples of Yakub",
+      "projected": 135.8
+    },
+    {
+      "rosterId": 7,
+      "manager": "samlaur",
+      "team": "Empyrean Athletic",
+      "projected": 135.9
+    },
+    {
+      "rosterId": 8,
+      "manager": "Garrettrh",
+      "team": "Rat",
+      "projected": 130.7
+    },
+    {
+      "rosterId": 9,
+      "manager": "Christopheryu21",
+      "team": "Trust the Process",
+      "projected": 110.9
+    },
+    {
+      "rosterId": 10,
+      "manager": "ethansmith2580",
+      "team": "‘22 LA Rams ",
+      "projected": 118.2
+    },
+    {
+      "rosterId": 11,
+      "manager": "rnath499",
+      "team": "The Washington Redskins",
+      "projected": 147.2
+    },
+    {
+      "rosterId": 12,
+      "manager": "BotBinLaden",
+      "team": "K9 FentPack",
+      "projected": 140.6
+    }
+  ],
+  "settled": {
+    "week": 12,
+    "matchups": [
+      {
+        "a": {
+          "rosterId": 8,
+          "manager": "Garrettrh",
+          "team": "Rat",
+          "points": 113.34
+        },
+        "b": {
+          "rosterId": 10,
+          "manager": "ethansmith2580",
+          "team": "‘22 LA Rams ",
+          "points": 72.82
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 79,
+            "a": "−560",
+            "b": "+340"
+          },
+          "spread": {
+            "line": -24.5,
+            "a": "−24.5",
+            "b": "+24.5",
+            "price": "−110",
+            "pCover": 49.7
+          },
+          "total": {
+            "line": 234.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.2
+          }
+        },
+        "margin": 40.52,
+        "total": 186.16,
+        "winner": "a",
+        "ats": "a",
+        "ou": "b",
+        "brier": 0.044
+      },
+      {
+        "a": {
+          "rosterId": 6,
+          "manager": "jc199",
+          "team": "Disciples of Yakub",
+          "points": 145.92
+        },
+        "b": {
+          "rosterId": 12,
+          "manager": "BotBinLaden",
+          "team": "K9 FentPack",
+          "points": 187.14
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 60.3,
+            "a": "−185",
+            "b": "+135"
+          },
+          "spread": {
+            "line": -8.5,
+            "a": "−8.5",
+            "b": "+8.5",
+            "price": "−110",
+            "pCover": 49.8
+          },
+          "total": {
+            "line": 259,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.3
+          }
+        },
+        "margin": -41.22,
+        "total": 333.06,
+        "winner": "b",
+        "ats": "b",
+        "ou": "a",
+        "brier": 0.364
+      },
+      {
+        "a": {
+          "rosterId": 7,
+          "manager": "samlaur",
+          "team": "Empyrean Athletic",
+          "points": 108.36
+        },
+        "b": {
+          "rosterId": 9,
+          "manager": "Christopheryu21",
+          "team": "Trust the Process",
+          "points": 98.7
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 87.5,
+            "a": "−1600",
+            "b": "+640"
+          },
+          "spread": {
+            "line": -36.5,
+            "a": "−36.5",
+            "b": "+36.5",
+            "price": "−110",
+            "pCover": 50.1
+          },
+          "total": {
+            "line": 255,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.1
+          }
+        },
+        "margin": 9.66,
+        "total": 207.06,
+        "winner": "a",
+        "ats": "b",
+        "ou": "b",
+        "brier": 0.016
+      },
+      {
+        "a": {
+          "rosterId": 11,
+          "manager": "rnath499",
+          "team": "The Washington Redskins",
+          "points": 101.54
+        },
+        "b": {
+          "rosterId": 4,
+          "manager": "MBurnes",
+          "team": "Little St. Lane’s",
+          "points": 117.64
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 51.5,
+            "a": "−125",
+            "b": "−110"
+          },
+          "spread": {
+            "line": -1.5,
+            "a": "−1.5",
+            "b": "+1.5",
+            "price": "−110",
+            "pCover": 49.7
+          },
+          "total": {
+            "line": 269.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.3
+          }
+        },
+        "margin": -16.1,
+        "total": 219.18,
+        "winner": "b",
+        "ats": "b",
+        "ou": "b",
+        "brier": 0.265
+      },
+      {
+        "a": {
+          "rosterId": 2,
+          "manager": "tal262000",
+          "team": "The DNs",
+          "points": 163.9
+        },
+        "b": {
+          "rosterId": 3,
+          "manager": "Keeyan99",
+          "team": "Yan Dynasty",
+          "points": 107.26
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 84.5,
+            "a": "−1000",
+            "b": "+500"
+          },
+          "spread": {
+            "line": -33.5,
+            "a": "−33.5",
+            "b": "+33.5",
+            "price": "−110",
+            "pCover": 50
+          },
+          "total": {
+            "line": 261,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 49.9
+          }
+        },
+        "margin": 56.64,
+        "total": 271.16,
+        "winner": "a",
+        "ats": "a",
+        "ou": "a",
+        "brier": 0.024
+      },
+      {
+        "a": {
+          "rosterId": 5,
+          "manager": "kdutta",
+          "team": "3 AM afters in bull room",
+          "points": 159.52
+        },
+        "b": {
+          "rosterId": 1,
+          "manager": "lanek12",
+          "team": "Lane Doe",
+          "points": 172.42
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 68.3,
+            "a": "−280",
+            "b": "+195"
+          },
+          "spread": {
+            "line": -16,
+            "a": "−16.0",
+            "b": "+16.0",
+            "price": "−110",
+            "pCover": 50.1
+          },
+          "total": {
+            "line": 275.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.1
+          }
+        },
+        "margin": -12.9,
+        "total": 331.94,
+        "winner": "b",
+        "ats": "b",
+        "ou": "a",
+        "brier": 0.466
+      }
+    ],
+    "reportCard": {
+      "games": 6,
+      "straightUp": {
+        "w": 3,
+        "l": 3,
+        "p": 0
+      },
+      "ats": {
+        "w": 2,
+        "l": 4,
+        "p": 0
+      },
+      "total": {
+        "w": 3,
+        "l": 3,
+        "p": 0
+      },
+      "brier": 0.197,
+      "coinFlip": 0.25,
+      "expectedChalkWins": 4.31
+    },
+    "high": {
+      "rosterId": 12,
+      "manager": "BotBinLaden",
+      "team": "K9 FentPack",
+      "points": 187.14
+    },
+    "low": {
+      "rosterId": 10,
+      "manager": "ethansmith2580",
+      "team": "‘22 LA Rams ",
+      "points": 72.82
+    },
+    "punishment": {
+      "low": {
+        "name": "THE PARLAY WINDOW",
+        "rosterId": 10,
+        "manager": "ethansmith2580",
+        "team": "‘22 LA Rams ",
+        "points": 72.82,
+        "price": "+160",
+        "pct": 30.7,
+        "rank": 1,
+        "of": 12,
+        "favourite": {
+          "rosterId": 10,
+          "manager": "ethansmith2580",
+          "team": "‘22 LA Rams ",
+          "pct": 30.7,
+          "price": "+160"
+        },
+        "hitFavourite": true
+      },
+      "high": null,
+      "joint": null
+    },
+    "bench": [
+      {
+        "rosterId": 7,
+        "manager": "samlaur",
+        "team": "Empyrean Athletic",
+        "points": 108.36,
+        "best": 154.86,
+        "left": 46.5,
+        "missed": [
+          {
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "points": 32.9
+          },
+          {
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "points": 18.3
+          }
+        ]
+      },
+      {
+        "rosterId": 3,
+        "manager": "Keeyan99",
+        "team": "Yan Dynasty",
+        "points": 107.26,
+        "best": 143.44,
+        "left": 36.18,
+        "missed": [
+          {
+            "name": "C.J. Stroud",
+            "position": "QB",
+            "points": 24.54
+          },
+          {
+            "name": "Michael Mayer",
+            "position": "TE",
+            "points": 18.3
+          }
+        ]
+      },
+      {
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room",
+        "points": 159.52,
+        "best": 178.92,
+        "left": 19.4,
+        "missed": [
+          {
+            "name": "Malachi Fields",
+            "position": "WR",
+            "points": 24
+          },
+          {
+            "name": "Emeka Egbuka",
+            "position": "WR",
+            "points": 20.4
+          },
+          {
+            "name": "Deebo Samuel Sr.",
+            "position": "WR",
+            "points": 16.9
+          }
+        ]
+      },
+      {
+        "rosterId": 4,
+        "manager": "MBurnes",
+        "team": "Little St. Lane’s",
+        "points": 117.64,
+        "best": 134.84,
+        "left": 17.2,
+        "missed": [
+          {
+            "name": "Makai Lemon",
+            "position": "WR",
+            "points": 16.1
+          },
+          {
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "points": 6.1
+          }
+        ]
+      },
+      {
+        "rosterId": 10,
+        "manager": "ethansmith2580",
+        "team": "‘22 LA Rams ",
+        "points": 72.82,
+        "best": 88.82,
+        "left": 16,
+        "missed": [
+          {
+            "name": "J.J. McCarthy",
+            "position": "QB",
+            "points": 13.62
+          },
+          {
+            "name": "Josh Cameron",
+            "position": "WR",
+            "points": 10.8
+          },
+          {
+            "name": "Dallas Goedert",
+            "position": "TE",
+            "points": 1.9
+          }
+        ]
+      },
+      {
+        "rosterId": 1,
+        "manager": "lanek12",
+        "team": "Lane Doe",
+        "points": 172.42,
+        "best": 186.22,
+        "left": 13.8,
+        "missed": [
+          {
+            "name": "Marvin Harrison Jr.",
+            "position": "WR",
+            "points": 16.3
+          }
+        ]
+      },
+      {
+        "rosterId": 9,
+        "manager": "Christopheryu21",
+        "team": "Trust the Process",
+        "points": 98.7,
+        "best": 112.16,
+        "left": 13.46,
+        "missed": [
+          {
+            "name": "Tyler Warren",
+            "position": "TE",
+            "points": 12.3
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 11.96
+          },
+          {
+            "name": "Michael Pittman Jr.",
+            "position": "WR",
+            "points": 1.7
+          }
+        ]
+      },
+      {
+        "rosterId": 6,
+        "manager": "jc199",
+        "team": "Disciples of Yakub",
+        "points": 145.92,
+        "best": 158.52,
+        "left": 12.6,
+        "missed": [
+          {
+            "name": "DK Metcalf",
+            "position": "WR",
+            "points": 12.6
+          },
+          {
+            "name": "Mack Hollins",
+            "position": "WR",
+            "points": 12.2
+          },
+          {
+            "name": "Chris Godwin Jr.",
+            "position": "WR",
+            "points": 8.9
+          }
+        ]
+      },
+      {
+        "rosterId": 8,
+        "manager": "Garrettrh",
+        "team": "Rat",
+        "points": 113.34,
+        "best": 125.44,
+        "left": 12.1,
+        "missed": [
+          {
+            "name": "Mason Taylor",
+            "position": "TE",
+            "points": 8
+          },
+          {
+            "name": "Rico Dowdle",
+            "position": "RB",
+            "points": 6.4
+          }
+        ]
+      },
+      {
+        "rosterId": 11,
+        "manager": "rnath499",
+        "team": "The Washington Redskins",
+        "points": 101.54,
+        "best": 113.64,
+        "left": 12.1,
+        "missed": [
+          {
+            "name": "Adonai Mitchell",
+            "position": "WR",
+            "points": 15.5
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 4.9
+          }
+        ]
+      },
+      {
+        "rosterId": 12,
+        "manager": "BotBinLaden",
+        "team": "K9 FentPack",
+        "points": 187.14,
+        "best": 189.74,
+        "left": 2.6,
+        "missed": [
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "points": 15.9
+          },
+          {
+            "name": "Travis Kelce",
+            "position": "TE",
+            "points": 11.1
+          }
+        ]
+      },
+      {
+        "rosterId": 2,
+        "manager": "tal262000",
+        "team": "The DNs",
+        "points": 163.9,
+        "best": 163.9,
+        "left": 0,
+        "missed": []
+      }
+    ],
+    "versus": [
+      {
+        "rosterId": 12,
+        "manager": "BotBinLaden",
+        "team": "K9 FentPack",
+        "points": 187.14,
+        "projected": 126.1,
+        "diff": 61.04
+      },
+      {
+        "rosterId": 1,
+        "manager": "lanek12",
+        "team": "Lane Doe",
+        "points": 172.42,
+        "projected": 130.3,
+        "diff": 42.12
+      },
+      {
+        "rosterId": 2,
+        "manager": "tal262000",
+        "team": "The DNs",
+        "points": 163.9,
+        "projected": 148.2,
+        "diff": 15.7
+      },
+      {
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room",
+        "points": 159.52,
+        "projected": 146.4,
+        "diff": 13.12
+      },
+      {
+        "rosterId": 6,
+        "manager": "jc199",
+        "team": "Disciples of Yakub",
+        "points": 145.92,
+        "projected": 134.4,
+        "diff": 11.52
+      },
+      {
+        "rosterId": 3,
+        "manager": "Keeyan99",
+        "team": "Yan Dynasty",
+        "points": 107.26,
+        "projected": 114.4,
+        "diff": -7.14
+      },
+      {
+        "rosterId": 9,
+        "manager": "Christopheryu21",
+        "team": "Trust the Process",
+        "points": 98.7,
+        "projected": 109.9,
+        "diff": -11.2
+      },
+      {
+        "rosterId": 8,
+        "manager": "Garrettrh",
+        "team": "Rat",
+        "points": 113.34,
+        "projected": 130.5,
+        "diff": -17.16
+      },
+      {
+        "rosterId": 4,
+        "manager": "MBurnes",
+        "team": "Little St. Lane’s",
+        "points": 117.64,
+        "projected": 135.1,
+        "diff": -17.46
+      },
+      {
+        "rosterId": 10,
+        "manager": "ethansmith2580",
+        "team": "‘22 LA Rams ",
+        "points": 72.82,
+        "projected": 106,
+        "diff": -33.18
+      },
+      {
+        "rosterId": 11,
+        "manager": "rnath499",
+        "team": "The Washington Redskins",
+        "points": 101.54,
+        "projected": 136.3,
+        "diff": -34.76
+      },
+      {
+        "rosterId": 7,
+        "manager": "samlaur",
+        "team": "Empyrean Athletic",
+        "points": 108.36,
+        "projected": 146.5,
+        "diff": -38.14
+      }
+    ]
+  }
+}
