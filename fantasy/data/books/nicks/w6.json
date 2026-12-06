@@ -28,15 +28,37 @@
       {
         "place": 4,
         "label": "the interest",
-        "note": "accrued interest on the pot sitting in a SoFi HYSA at 4.50% APY"
+        "note": "accrued interest on the pot sitting in a SoFi HYSA at 3.30% APY"
       }
     ],
     "hysa": {
-      "principal": 600,
-      "apy": 0.045,
-      "start": "2026-09-01",
+      "apy": 0.033,
       "payout": "2026-12-30",
-      "_comment": "4th place prize is COMPUTED, not fixed. See DESIGN.md 6.2."
+      "deposits": [
+        {
+          "date": "2026-09-15",
+          "amount": 450
+        },
+        {
+          "date": "2026-10-15",
+          "amount": 150
+        }
+      ],
+      "credits": [
+        {
+          "date": "2026-09-30",
+          "amount": 0.62
+        },
+        {
+          "date": "2026-10-31",
+          "amount": 1.47
+        },
+        {
+          "date": "2026-11-30",
+          "amount": 1.61
+        }
+      ],
+      "_comment": "4th place prize is COMPUTED, not fixed. See DESIGN.md 6.2. credits are the SoFi statement lines; add each month-end credit as it posts. 3.30% APY is the rate the Oct and Nov credits imply; it only prices the days since the last statement."
     }
   },
   "preview": {
