@@ -1,0 +1,2418 @@
+{
+  "id": "loog",
+  "week": 14,
+  "season": "2026",
+  "bookName": "THE ORDINARY GENTLEMEN",
+  "tagline": "Official betting partner of the League of Ordinary Gentlemen",
+  "displayName": "League of Ordinary Gentlemen",
+  "stakes": {
+    "buyIn": "$50",
+    "pot": "$500",
+    "structure": "places-1-through-3-pay",
+    "payouts": [
+      {
+        "place": 1,
+        "label": "$350",
+        "note": null
+      },
+      {
+        "place": 2,
+        "label": "$100",
+        "note": null
+      },
+      {
+        "place": 3,
+        "label": "$50",
+        "note": "buy-in back"
+      }
+    ],
+    "hysa": null
+  },
+  "preview": {
+    "writtenWeek": 1,
+    "standfirst": "Ten seats, five hundred dollars, three of them paid. Sixth season, two keepers a side, and the flattest board of the three books.",
+    "paragraphs": [
+      "In an even ten-team league every seat would hold a 10% title chance. The favourite here opens at 15.9%, the longest price at 7.0% — a 2.3× spread between the best and worst rosters. The same model priced Nick's at 3.4× and DKEnasty at 6.5× on the same afternoon, so this is comfortably the tightest of the three. The likeliest reason is simply that ten teams share the player pool that the other two spread across twelve: every roster here is deeper, and depth is what compresses the gap between the top and the bottom of a league. Six of ten make the playoffs, which means more than half the field is in, and on these numbers no seat is below a 50% shot at that.",
+      "Fifty dollars in, three places out: $350, $100, and the buy-in back for third. Nine starters rather than ten puts weekly totals in the 234–252 range, a little under the other two books. The one genuinely lopsided line on the card is Jahmyracle on Ice at −260 over bmilgram, a 14.2-point projection gap that comes out at 67.2% once the vig is stripped — the largest edge on any of the three sheets this week. Last place is settled on the consolation bracket rather than on record, so a bad team that wins a single game in week 15 climbs straight out of it."
+    ]
+  },
+  "meta": {
+    "seed": 1592570019,
+    "sims": 25000,
+    "sources": "SLEEPER PROJECTIONS · 25K SIMS · VARIANCE FIT ON 2025 RESIDUALS",
+    "pulledAt": "2026-12-10T08:20:26.019Z",
+    "playersDate": "2026-12-10",
+    "scoringKeys": 147,
+    "throughWeek": 14,
+    "mae": 0.2243,
+    "overrides": [],
+    "disclosures": [
+      "Rosters frozen as of the pull — trades and pickups after it are not priced. A slot nobody on the roster can play is priced at the best free agent eligible for it, and marked waivers.",
+      "Lineups simulated as optimal; real managers are not, so totals run a touch high.",
+      "Player scores drawn independently, so stacked rosters are slightly under-varianced and moneylines run slightly long.",
+      "Season futures assume this week's rosters play out the year. Injuries, trades and the waiver wire are not forecast — only the historical size of that error is.",
+      "Playoff seeding is simulated on wins then points-for, and playoff games are simulated as games, not decided by season totals.",
+      "Not real betting."
+    ]
+  },
+  "matchups": [
+    {
+      "a": {
+        "rosterId": 3,
+        "manager": "tazioer",
+        "team": "McLovin"
+      },
+      "b": {
+        "rosterId": 6,
+        "manager": "tushawarma",
+        "team": "❄️"
+      },
+      "moneyline": {
+        "pA": 73.5,
+        "a": "−380",
+        "b": "+250"
+      },
+      "spread": {
+        "line": -17.5,
+        "a": "−17.5",
+        "b": "+17.5",
+        "price": "−110",
+        "pCover": 50
+      },
+      "total": {
+        "line": 202.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.7
+      },
+      "projected": {
+        "a": 110.8,
+        "b": 93.2
+      },
+      "simMedian": {
+        "a": 109.5,
+        "b": 91.6
+      }
+    },
+    {
+      "a": {
+        "rosterId": 4,
+        "manager": "Zregi4",
+        "team": "Skat in LaPorta Potty"
+      },
+      "b": {
+        "rosterId": 10,
+        "manager": "bmilgram",
+        "team": "bmilgram"
+      },
+      "moneyline": {
+        "pA": 50.1,
+        "a": "−115",
+        "b": "−115"
+      },
+      "spread": {
+        "line": 0,
+        "a": "PK",
+        "b": "PK",
+        "price": "−110",
+        "pCover": 50.1
+      },
+      "total": {
+        "line": 242,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.9
+      },
+      "projected": {
+        "a": 122,
+        "b": 121.7
+      },
+      "simMedian": {
+        "a": 120.3,
+        "b": 120.1
+      }
+    },
+    {
+      "a": {
+        "rosterId": 7,
+        "manager": "jirish42",
+        "team": "Jahmyracle on Ice"
+      },
+      "b": {
+        "rosterId": 1,
+        "manager": "rbrodskiy",
+        "team": "Easy Breece-y"
+      },
+      "moneyline": {
+        "pA": 72.6,
+        "a": "−350",
+        "b": "+240"
+      },
+      "spread": {
+        "line": -20.5,
+        "a": "−20.5",
+        "b": "+20.5",
+        "price": "−110",
+        "pCover": 49.8
+      },
+      "total": {
+        "line": 256.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.8
+      },
+      "projected": {
+        "a": 139.1,
+        "b": 119.1
+      },
+      "simMedian": {
+        "a": 137.3,
+        "b": 117.3
+      }
+    },
+    {
+      "a": {
+        "rosterId": 9,
+        "manager": "MattGar0124",
+        "team": "The Warren Ukraine"
+      },
+      "b": {
+        "rosterId": 5,
+        "manager": "aruni3",
+        "team": "aruni3"
+      },
+      "moneyline": {
+        "pA": 52.9,
+        "a": "−130",
+        "b": "−105"
+      },
+      "spread": {
+        "line": -2,
+        "a": "−2.0",
+        "b": "+2.0",
+        "price": "−110",
+        "pCover": 50
+      },
+      "total": {
+        "line": 215.5,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.9
+      },
+      "projected": {
+        "a": 109.2,
+        "b": 107.5
+      },
+      "simMedian": {
+        "a": 108.1,
+        "b": 106.1
+      }
+    },
+    {
+      "a": {
+        "rosterId": 8,
+        "manager": "kdutta",
+        "team": "T-Posers"
+      },
+      "b": {
+        "rosterId": 2,
+        "manager": "shayaz",
+        "team": "Step Brockers"
+      },
+      "moneyline": {
+        "pA": 70.3,
+        "a": "−310",
+        "b": "+210"
+      },
+      "spread": {
+        "line": -17,
+        "a": "−17.0",
+        "b": "+17.0",
+        "price": "−110",
+        "pCover": 49.8
+      },
+      "total": {
+        "line": 243,
+        "over": "−110",
+        "under": "−110",
+        "pOver": 49.8
+      },
+      "projected": {
+        "a": 130.6,
+        "b": 113.5
+      },
+      "simMedian": {
+        "a": 129.1,
+        "b": 112.1
+      }
+    }
+  ],
+  "punishment": {
+    "weekly": {
+      "name": "LOW SCORER OF THE WEEK",
+      "copy": "Fewest points in the league in a given week. No forfeit attached — this one is just the number.",
+      "rows": [
+        {
+          "rosterId": 6,
+          "manager": "tushawarma",
+          "team": "❄️",
+          "pct": 39,
+          "price": "+105"
+        },
+        {
+          "rosterId": 5,
+          "manager": "aruni3",
+          "team": "aruni3",
+          "pct": 13.8,
+          "price": "+480"
+        },
+        {
+          "rosterId": 9,
+          "manager": "MattGar0124",
+          "team": "The Warren Ukraine",
+          "pct": 11.5,
+          "price": "+590"
+        },
+        {
+          "rosterId": 3,
+          "manager": "tazioer",
+          "team": "McLovin",
+          "pct": 10.4,
+          "price": "+670"
+        },
+        {
+          "rosterId": 2,
+          "manager": "shayaz",
+          "team": "Step Brockers",
+          "pct": 8.5,
+          "price": "+850"
+        },
+        {
+          "rosterId": 1,
+          "manager": "rbrodskiy",
+          "team": "Easy Breece-y",
+          "pct": 5.5,
+          "price": "+1350"
+        },
+        {
+          "rosterId": 10,
+          "manager": "bmilgram",
+          "team": "bmilgram",
+          "pct": 4.4,
+          "price": "+1700"
+        },
+        {
+          "rosterId": 4,
+          "manager": "Zregi4",
+          "team": "Skat in LaPorta Potty",
+          "pct": 4,
+          "price": "+1900"
+        },
+        {
+          "rosterId": 8,
+          "manager": "kdutta",
+          "team": "T-Posers",
+          "pct": 1.8,
+          "price": "+4200"
+        },
+        {
+          "rosterId": 7,
+          "manager": "jirish42",
+          "team": "Jahmyracle on Ice",
+          "pct": 1,
+          "price": "+7700"
+        }
+      ]
+    },
+    "paired": null,
+    "joints": [],
+    "season": {
+      "name": "LAST PLACE",
+      "copy": "Tenth. Settled on the consolation bracket rather than on record, so a bad team that wins one game in week 15 climbs out of it."
+    }
+  },
+  "futures": {
+    "structure": "places-1-through-3-pay",
+    "payingPlaces": [
+      1,
+      2,
+      3
+    ],
+    "standings": [
+      {
+        "rosterId": 8,
+        "manager": "kdutta",
+        "team": "T-Posers",
+        "projFinish": 2.4,
+        "medianFinish": 2,
+        "projWins": 8.7,
+        "projLosses": 5.3,
+        "projPoints": 1893,
+        "dist": [
+          31.2,
+          25.1,
+          24.7,
+          14.6,
+          2.8,
+          1.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 31.2,
+            "price": "+165"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 25.1,
+            "price": "+230"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 24.7,
+            "price": "+240"
+          }
+        ],
+        "inTheMoney": 81.1,
+        "playoffs": 100,
+        "bye": 84.1,
+        "pointsTitle": 0.9,
+        "last": 0,
+        "rank": 1
+      },
+      {
+        "rosterId": 7,
+        "manager": "jirish42",
+        "team": "Jahmyracle on Ice",
+        "projFinish": 2.6,
+        "medianFinish": 2,
+        "projWins": 7.7,
+        "projLosses": 6.3,
+        "projPoints": 1974,
+        "dist": [
+          33.5,
+          20.7,
+          17.6,
+          9.8,
+          12.5,
+          5.9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 33.5,
+            "price": "+145"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 20.7,
+            "price": "+300"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 17.6,
+            "price": "+370"
+          }
+        ],
+        "inTheMoney": 71.8,
+        "playoffs": 100,
+        "bye": 34.9,
+        "pointsTitle": 99.1,
+        "last": 0,
+        "rank": 2
+      },
+      {
+        "rosterId": 3,
+        "manager": "tazioer",
+        "team": "McLovin",
+        "projFinish": 3.2,
+        "medianFinish": 3,
+        "projWins": 8.7,
+        "projLosses": 5.3,
+        "projPoints": 1696,
+        "dist": [
+          10.8,
+          19.8,
+          21.9,
+          35.6,
+          5.9,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 10.8,
+            "price": "+660"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 19.8,
+            "price": "+320"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 21.9,
+            "price": "+280"
+          }
+        ],
+        "inTheMoney": 52.6,
+        "playoffs": 100,
+        "bye": 76.9,
+        "pointsTitle": 0,
+        "last": 0,
+        "rank": 3
+      },
+      {
+        "rosterId": 9,
+        "manager": "MattGar0124",
+        "team": "The Warren Ukraine",
+        "projFinish": 4,
+        "medianFinish": 4,
+        "projWins": 7.5,
+        "projLosses": 6.5,
+        "projPoints": 1758,
+        "dist": [
+          9.6,
+          13.3,
+          13.5,
+          15.3,
+          23.5,
+          24.8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 9.6,
+            "price": "+770"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 13.3,
+            "price": "+520"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 13.5,
+            "price": "+520"
+          }
+        ],
+        "inTheMoney": 36.3,
+        "playoffs": 100,
+        "bye": 3.9,
+        "pointsTitle": 0,
+        "last": 0,
+        "rank": 4
+      },
+      {
+        "rosterId": 2,
+        "manager": "shayaz",
+        "team": "Step Brockers",
+        "projFinish": 4.2,
+        "medianFinish": 5,
+        "projWins": 7.3,
+        "projLosses": 6.7,
+        "projPoints": 1637,
+        "dist": [
+          9.4,
+          12.3,
+          13,
+          13,
+          25.8,
+          23,
+          0.7,
+          0.9,
+          1,
+          1
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 9.4,
+            "price": "+780"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 12.3,
+            "price": "+570"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 13,
+            "price": "+540"
+          }
+        ],
+        "inTheMoney": 34.8,
+        "playoffs": 96.5,
+        "bye": 0.2,
+        "pointsTitle": 0,
+        "last": 1,
+        "rank": 5
+      },
+      {
+        "rosterId": 6,
+        "manager": "tushawarma",
+        "team": "❄️",
+        "projFinish": 5.4,
+        "medianFinish": 5,
+        "projWins": 7.3,
+        "projLosses": 6.7,
+        "projPoints": 1611,
+        "dist": [
+          4.5,
+          6.9,
+          7.3,
+          9.3,
+          22.8,
+          30,
+          2.9,
+          4.4,
+          4.8,
+          7
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 4.5,
+            "price": "+1750"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 6.9,
+            "price": "+1100"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 7.3,
+            "price": "+1050"
+          }
+        ],
+        "inTheMoney": 18.8,
+        "playoffs": 80.9,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 7,
+        "rank": 6
+      },
+      {
+        "rosterId": 5,
+        "manager": "aruni3",
+        "team": "aruni3",
+        "projFinish": 8,
+        "medianFinish": 8,
+        "projWins": 6.5,
+        "projLosses": 7.5,
+        "projPoints": 1596,
+        "dist": [
+          0.9,
+          1.6,
+          1.8,
+          2.4,
+          6.6,
+          8.6,
+          10.8,
+          18.9,
+          18,
+          30.4
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 0.9,
+            "price": "+8700"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 1.6,
+            "price": "+5000"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 1.8,
+            "price": "+4500"
+          }
+        ],
+        "inTheMoney": 4.4,
+        "playoffs": 22,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 30.4,
+        "rank": 7
+      },
+      {
+        "rosterId": 4,
+        "manager": "Zregi4",
+        "team": "Skat in LaPorta Potty",
+        "projFinish": 8.2,
+        "medianFinish": 8,
+        "projWins": 4.5,
+        "projLosses": 9.5,
+        "projPoints": 1663,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          36.1,
+          24.1,
+          24.6,
+          15.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 15.2,
+        "rank": 8
+      },
+      {
+        "rosterId": 10,
+        "manager": "bmilgram",
+        "team": "bmilgram",
+        "projFinish": 8.5,
+        "medianFinish": 9,
+        "projWins": 6.5,
+        "projLosses": 7.5,
+        "projPoints": 1540,
+        "dist": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.2,
+          0.2,
+          25.6,
+          22.2,
+          29.3,
+          22.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 0.1,
+            "price": "+159000"
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0.1,
+            "price": "+65000"
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0.1,
+            "price": "+99000"
+          }
+        ],
+        "inTheMoney": 0.3,
+        "playoffs": 0.7,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 22.2,
+        "rank": 9
+      },
+      {
+        "rosterId": 1,
+        "manager": "rbrodskiy",
+        "team": "Easy Breece-y",
+        "projFinish": 8.5,
+        "medianFinish": 8,
+        "projWins": 5.3,
+        "projLosses": 8.7,
+        "projPoints": 1654,
+        "dist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          29.5,
+          22.3,
+          24.2
+        ],
+        "money": [
+          {
+            "place": 1,
+            "label": "$350",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 2,
+            "label": "$100",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "place": 3,
+            "label": "$50",
+            "pct": 0,
+            "price": null
+          }
+        ],
+        "inTheMoney": 0,
+        "playoffs": 0,
+        "bye": 0,
+        "pointsTitle": 0,
+        "last": 24.2,
+        "rank": 10
+      }
+    ],
+    "markets": [
+      {
+        "key": "championship",
+        "name": "CHAMPIONSHIP",
+        "pays": "$350",
+        "rows": [
+          {
+            "rosterId": 7,
+            "manager": "jirish42",
+            "team": "Jahmyracle on Ice",
+            "pct": 33.5,
+            "price": "+135"
+          },
+          {
+            "rosterId": 8,
+            "manager": "kdutta",
+            "team": "T-Posers",
+            "pct": 31.2,
+            "price": "+150"
+          },
+          {
+            "rosterId": 3,
+            "manager": "tazioer",
+            "team": "McLovin",
+            "pct": 10.8,
+            "price": "+620"
+          },
+          {
+            "rosterId": 9,
+            "manager": "MattGar0124",
+            "team": "The Warren Ukraine",
+            "pct": 9.6,
+            "price": "+720"
+          },
+          {
+            "rosterId": 2,
+            "manager": "shayaz",
+            "team": "Step Brockers",
+            "pct": 9.4,
+            "price": "+730"
+          },
+          {
+            "rosterId": 6,
+            "manager": "tushawarma",
+            "team": "❄️",
+            "pct": 4.5,
+            "price": "+1600"
+          },
+          {
+            "rosterId": 5,
+            "manager": "aruni3",
+            "team": "aruni3",
+            "pct": 0.9,
+            "price": "+8200"
+          },
+          {
+            "rosterId": 10,
+            "manager": "bmilgram",
+            "team": "bmilgram",
+            "pct": 0.1,
+            "price": "+150000"
+          },
+          {
+            "rosterId": 1,
+            "manager": "rbrodskiy",
+            "team": "Easy Breece-y",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 4,
+            "manager": "Zregi4",
+            "team": "Skat in LaPorta Potty",
+            "pct": 0,
+            "price": null
+          }
+        ]
+      },
+      {
+        "key": "lastPlace",
+        "name": "LAST PLACE",
+        "copy": "Tenth. Settled on the consolation bracket rather than on record, so a bad team that wins one game in week 15 climbs out of it.",
+        "pays": null,
+        "rows": [
+          {
+            "rosterId": 5,
+            "manager": "aruni3",
+            "team": "aruni3",
+            "pct": 30.4,
+            "price": "+185"
+          },
+          {
+            "rosterId": 1,
+            "manager": "rbrodskiy",
+            "team": "Easy Breece-y",
+            "pct": 24.2,
+            "price": "+260"
+          },
+          {
+            "rosterId": 10,
+            "manager": "bmilgram",
+            "team": "bmilgram",
+            "pct": 22.2,
+            "price": "+290"
+          },
+          {
+            "rosterId": 4,
+            "manager": "Zregi4",
+            "team": "Skat in LaPorta Potty",
+            "pct": 15.2,
+            "price": "+470"
+          },
+          {
+            "rosterId": 6,
+            "manager": "tushawarma",
+            "team": "❄️",
+            "pct": 7,
+            "price": "+1100"
+          },
+          {
+            "rosterId": 2,
+            "manager": "shayaz",
+            "team": "Step Brockers",
+            "pct": 1,
+            "price": "+8600"
+          },
+          {
+            "rosterId": 7,
+            "manager": "jirish42",
+            "team": "Jahmyracle on Ice",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 3,
+            "manager": "tazioer",
+            "team": "McLovin",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 8,
+            "manager": "kdutta",
+            "team": "T-Posers",
+            "pct": 0,
+            "price": null
+          },
+          {
+            "rosterId": 9,
+            "manager": "MattGar0124",
+            "team": "The Warren Ukraine",
+            "pct": 0,
+            "price": null
+          }
+        ]
+      }
+    ],
+    "winTotals": [
+      {
+        "rosterId": 1,
+        "manager": "rbrodskiy",
+        "team": "Easy Breece-y",
+        "line": 5.5,
+        "expected": 5.3,
+        "over": "+240",
+        "under": "−350",
+        "pOver": 27.4
+      },
+      {
+        "rosterId": 2,
+        "manager": "shayaz",
+        "team": "Step Brockers",
+        "line": 7.5,
+        "expected": 7.3,
+        "over": "+210",
+        "under": "−310",
+        "pOver": 29.7
+      },
+      {
+        "rosterId": 3,
+        "manager": "tazioer",
+        "team": "McLovin",
+        "line": 8.5,
+        "expected": 8.7,
+        "over": "−380",
+        "under": "+250",
+        "pOver": 73.5
+      },
+      {
+        "rosterId": 4,
+        "manager": "Zregi4",
+        "team": "Skat in LaPorta Potty",
+        "line": 4.5,
+        "expected": 4.5,
+        "over": "−115",
+        "under": "−115",
+        "pOver": 50.1
+      },
+      {
+        "rosterId": 5,
+        "manager": "aruni3",
+        "team": "aruni3",
+        "line": 6.5,
+        "expected": 6.5,
+        "over": "−105",
+        "under": "−130",
+        "pOver": 47.1
+      },
+      {
+        "rosterId": 6,
+        "manager": "tushawarma",
+        "team": "❄️",
+        "line": 7.5,
+        "expected": 7.3,
+        "over": "+250",
+        "under": "−380",
+        "pOver": 26.5
+      },
+      {
+        "rosterId": 7,
+        "manager": "jirish42",
+        "team": "Jahmyracle on Ice",
+        "line": 7.5,
+        "expected": 7.7,
+        "over": "−350",
+        "under": "+240",
+        "pOver": 72.6
+      },
+      {
+        "rosterId": 8,
+        "manager": "kdutta",
+        "team": "T-Posers",
+        "line": 8.5,
+        "expected": 8.7,
+        "over": "−310",
+        "under": "+210",
+        "pOver": 70.3
+      },
+      {
+        "rosterId": 9,
+        "manager": "MattGar0124",
+        "team": "The Warren Ukraine",
+        "line": 7.5,
+        "expected": 7.5,
+        "over": "−130",
+        "under": "−105",
+        "pOver": 52.9
+      },
+      {
+        "rosterId": 10,
+        "manager": "bmilgram",
+        "team": "bmilgram",
+        "line": 6.5,
+        "expected": 6.5,
+        "over": "−115",
+        "under": "−115",
+        "pOver": 49.9
+      }
+    ]
+  },
+  "lineups": [
+    {
+      "rosterId": 1,
+      "manager": "rbrodskiy",
+      "team": "Easy Breece-y",
+      "projected": 119.1,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
+          "mu": 17.2
+        },
+        {
+          "slot": "RB",
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND",
+          "mu": 15.9
+        },
+        {
+          "slot": "RB",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
+          "mu": 15.5
+        },
+        {
+          "slot": "WR",
+          "name": "Matthew Golden",
+          "position": "WR",
+          "team": "GB",
+          "mu": 15.6
+        },
+        {
+          "slot": "WR",
+          "name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU",
+          "mu": 15.2
+        },
+        {
+          "slot": "TE",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "team": "IND",
+          "mu": 10.4
+        },
+        {
+          "slot": "FLEX",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "mu": 15
+        },
+        {
+          "slot": "K",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
+          "mu": 6.9
+        },
+        {
+          "slot": "DEF",
+          "name": "Jacksonville Jaguars",
+          "position": "DEF",
+          "team": "JAX",
+          "mu": 7.4
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 2,
+      "manager": "shayaz",
+      "team": "Step Brockers",
+      "projected": 113.5,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF",
+          "mu": 19
+        },
+        {
+          "slot": "RB",
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "team": "LAC",
+          "mu": 13.8
+        },
+        {
+          "slot": "RB",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "mu": 12.8
+        },
+        {
+          "slot": "WR",
+          "name": "Christian Watson",
+          "position": "WR",
+          "team": "GB",
+          "mu": 16.1
+        },
+        {
+          "slot": "WR",
+          "name": "Tetairoa McMillan",
+          "position": "WR",
+          "team": "CAR",
+          "mu": 15.1
+        },
+        {
+          "slot": "TE",
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL",
+          "mu": 7.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Luther Burden III",
+          "position": "WR",
+          "team": "CHI",
+          "mu": 13.8
+        },
+        {
+          "slot": "K",
+          "name": "Spencer Shrader",
+          "position": "K",
+          "team": "IND",
+          "mu": 7.4
+        },
+        {
+          "slot": "DEF",
+          "name": "Tampa Bay Buccaneers",
+          "position": "DEF",
+          "team": "TB",
+          "mu": 7.7
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 3,
+      "manager": "tazioer",
+      "team": "McLovin",
+      "projected": 110.8,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Caleb Williams",
+          "position": "QB",
+          "team": "CHI",
+          "mu": 18.3
+        },
+        {
+          "slot": "RB",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "mu": 15.6
+        },
+        {
+          "slot": "RB",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "team": "NE",
+          "mu": 15.3
+        },
+        {
+          "slot": "WR",
+          "name": "Zay Flowers",
+          "position": "WR",
+          "team": "BAL",
+          "mu": 16.6
+        },
+        {
+          "slot": "WR",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ",
+          "mu": 13.8
+        },
+        {
+          "slot": "TE",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "mu": 7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI",
+          "mu": 10.4
+        },
+        {
+          "slot": "K",
+          "name": "Tyler Bass",
+          "position": "K",
+          "team": "BUF",
+          "mu": 6.4
+        },
+        {
+          "slot": "DEF",
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE",
+          "mu": 7.4
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 4,
+      "manager": "Zregi4",
+      "team": "Skat in LaPorta Potty",
+      "projected": 122,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Josh Allen",
+          "position": "QB",
+          "team": "BUF",
+          "mu": 19.5
+        },
+        {
+          "slot": "RB",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "mu": 19.2
+        },
+        {
+          "slot": "RB",
+          "name": "Tony Pollard",
+          "position": "RB",
+          "team": "TEN",
+          "mu": 16.4
+        },
+        {
+          "slot": "WR",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "mu": 14.4
+        },
+        {
+          "slot": "WR",
+          "name": "Rome Odunze",
+          "position": "WR",
+          "team": "CHI",
+          "mu": 13.4
+        },
+        {
+          "slot": "TE",
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "team": "DET",
+          "mu": 12.2
+        },
+        {
+          "slot": "FLEX",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG",
+          "mu": 13.2
+        },
+        {
+          "slot": "K",
+          "name": "Evan McPherson",
+          "position": "K",
+          "team": "CIN",
+          "mu": 6.7
+        },
+        {
+          "slot": "DEF",
+          "name": "Denver Broncos",
+          "position": "DEF",
+          "team": "DEN",
+          "mu": 7.1
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 5,
+      "manager": "aruni3",
+      "team": "aruni3",
+      "projected": 107.5,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "team": "HOU",
+          "mu": 19.3
+        },
+        {
+          "slot": "RB",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN",
+          "mu": 9.8
+        },
+        {
+          "slot": "RB",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "mu": 9.7
+        },
+        {
+          "slot": "WR",
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "team": "CIN",
+          "mu": 17.3
+        },
+        {
+          "slot": "WR",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
+          "mu": 14.6
+        },
+        {
+          "slot": "TE",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "team": "PIT",
+          "mu": 7.7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Chris Olave",
+          "position": "WR",
+          "team": "NO",
+          "mu": 13.3
+        },
+        {
+          "slot": "K",
+          "name": "Brandon McManus",
+          "position": "K",
+          "team": "LAR",
+          "mu": 6
+        },
+        {
+          "slot": "DEF",
+          "name": "Seattle Seahawks",
+          "position": "DEF",
+          "team": "SEA",
+          "mu": 9.8
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 6,
+      "manager": "tushawarma",
+      "team": "❄️",
+      "projected": 93.2,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jordan Love",
+          "position": "QB",
+          "team": "GB",
+          "mu": 17.4
+        },
+        {
+          "slot": "RB",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "mu": 14.3
+        },
+        {
+          "slot": "RB",
+          "name": "Samaje Perine",
+          "position": "RB",
+          "team": "CIN",
+          "mu": 8
+        },
+        {
+          "slot": "WR",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "mu": 13.2
+        },
+        {
+          "slot": "WR",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 4.7
+        },
+        {
+          "slot": "TE",
+          "name": "George Kittle",
+          "position": "TE",
+          "team": "SF",
+          "mu": 13.6
+        },
+        {
+          "slot": "FLEX",
+          "name": "Rachaad White",
+          "position": "RB",
+          "team": "WAS",
+          "mu": 3.3
+        },
+        {
+          "slot": "K",
+          "name": "Ka'imi Fairbairn",
+          "position": "K",
+          "team": "HOU",
+          "mu": 7.1
+        },
+        {
+          "slot": "DEF",
+          "name": "Chicago Bears",
+          "position": "DEF",
+          "team": "CHI",
+          "mu": 11.6
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 7,
+      "manager": "jirish42",
+      "team": "Jahmyracle on Ice",
+      "projected": 139.1,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "mu": 17.8
+        },
+        {
+          "slot": "RB",
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "team": "DET",
+          "mu": 27.1
+        },
+        {
+          "slot": "RB",
+          "name": "Chuba Hubbard",
+          "position": "RB",
+          "team": "CAR",
+          "mu": 19.3
+        },
+        {
+          "slot": "WR",
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "team": "SEA",
+          "mu": 21.9
+        },
+        {
+          "slot": "WR",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "team": "TEN",
+          "mu": 15.1
+        },
+        {
+          "slot": "TE",
+          "name": "Dalton Kincaid",
+          "position": "TE",
+          "team": "BUF",
+          "mu": 9.3
+        },
+        {
+          "slot": "FLEX",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL",
+          "mu": 14.4
+        },
+        {
+          "slot": "K",
+          "name": "Will Reichard",
+          "position": "K",
+          "team": "MIN",
+          "mu": 6.8
+        },
+        {
+          "slot": "DEF",
+          "name": "Minnesota Vikings",
+          "position": "DEF",
+          "team": "MIN",
+          "mu": 7.5
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 8,
+      "manager": "kdutta",
+      "team": "T-Posers",
+      "projected": 130.6,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET",
+          "mu": 19.1
+        },
+        {
+          "slot": "RB",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "team": "SF",
+          "mu": 19
+        },
+        {
+          "slot": "RB",
+          "name": "James Cook III",
+          "position": "RB",
+          "team": "BUF",
+          "mu": 16.9
+        },
+        {
+          "slot": "WR",
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "team": "DET",
+          "mu": 20.6
+        },
+        {
+          "slot": "WR",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "mu": 14.9
+        },
+        {
+          "slot": "TE",
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG",
+          "mu": 12.1
+        },
+        {
+          "slot": "FLEX",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 13.3
+        },
+        {
+          "slot": "K",
+          "name": "Cam Little",
+          "position": "K",
+          "team": "JAX",
+          "mu": 6.8
+        },
+        {
+          "slot": "DEF",
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "team": "DET",
+          "mu": 8,
+          "waiver": true
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 9,
+      "manager": "MattGar0124",
+      "team": "The Warren Ukraine",
+      "projected": 109.2,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "team": "CIN",
+          "mu": 18.7
+        },
+        {
+          "slot": "RB",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "mu": 19.3
+        },
+        {
+          "slot": "RB",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU",
+          "mu": 11.6
+        },
+        {
+          "slot": "WR",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF",
+          "mu": 12.4
+        },
+        {
+          "slot": "WR",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "mu": 11.9
+        },
+        {
+          "slot": "TE",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE",
+          "mu": 10.3
+        },
+        {
+          "slot": "FLEX",
+          "name": "Jaylen Warren",
+          "position": "RB",
+          "team": "PIT",
+          "mu": 11.2
+        },
+        {
+          "slot": "K",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
+          "mu": 6.8
+        },
+        {
+          "slot": "DEF",
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "mu": 6.9
+        }
+      ],
+      "emptySlots": []
+    },
+    {
+      "rosterId": 10,
+      "manager": "bmilgram",
+      "team": "bmilgram",
+      "projected": 121.7,
+      "players": [
+        {
+          "slot": "QB",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "mu": 17.1
+        },
+        {
+          "slot": "RB",
+          "name": "Kenneth Walker III",
+          "position": "RB",
+          "team": "KC",
+          "mu": 22.8
+        },
+        {
+          "slot": "RB",
+          "name": "Saquon Barkley",
+          "position": "RB",
+          "team": "PHI",
+          "mu": 13
+        },
+        {
+          "slot": "WR",
+          "name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN",
+          "mu": 18.2
+        },
+        {
+          "slot": "WR",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
+          "mu": 12.9
+        },
+        {
+          "slot": "TE",
+          "name": "Travis Kelce",
+          "position": "TE",
+          "team": "KC",
+          "mu": 12.8
+        },
+        {
+          "slot": "FLEX",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "mu": 10.4
+        },
+        {
+          "slot": "K",
+          "name": "Jake Bates",
+          "position": "K",
+          "team": "DET",
+          "mu": 7.4
+        },
+        {
+          "slot": "DEF",
+          "name": "San Francisco 49ers",
+          "position": "DEF",
+          "team": "SF",
+          "mu": 7.1
+        }
+      ],
+      "emptySlots": []
+    }
+  ],
+  "restOfSeason": [
+    {
+      "rosterId": 1,
+      "manager": "rbrodskiy",
+      "team": "Easy Breece-y",
+      "projected": 121.2
+    },
+    {
+      "rosterId": 2,
+      "manager": "shayaz",
+      "team": "Step Brockers",
+      "projected": 121.6
+    },
+    {
+      "rosterId": 3,
+      "manager": "tazioer",
+      "team": "McLovin",
+      "projected": 117.5
+    },
+    {
+      "rosterId": 4,
+      "manager": "Zregi4",
+      "team": "Skat in LaPorta Potty",
+      "projected": 130.9
+    },
+    {
+      "rosterId": 5,
+      "manager": "aruni3",
+      "team": "aruni3",
+      "projected": 112.1
+    },
+    {
+      "rosterId": 6,
+      "manager": "tushawarma",
+      "team": "❄️",
+      "projected": 113.8
+    },
+    {
+      "rosterId": 7,
+      "manager": "jirish42",
+      "team": "Jahmyracle on Ice",
+      "projected": 141.2
+    },
+    {
+      "rosterId": 8,
+      "manager": "kdutta",
+      "team": "T-Posers",
+      "projected": 137.2
+    },
+    {
+      "rosterId": 9,
+      "manager": "MattGar0124",
+      "team": "The Warren Ukraine",
+      "projected": 119.3
+    },
+    {
+      "rosterId": 10,
+      "manager": "bmilgram",
+      "team": "bmilgram",
+      "projected": 124
+    }
+  ],
+  "settled": {
+    "week": 13,
+    "matchups": [
+      {
+        "a": {
+          "rosterId": 10,
+          "manager": "bmilgram",
+          "team": "bmilgram",
+          "points": 127.56
+        },
+        "b": {
+          "rosterId": 3,
+          "manager": "tazioer",
+          "team": "McLovin",
+          "points": 92.86
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 70.7,
+            "a": "−320",
+            "b": "+220"
+          },
+          "spread": {
+            "line": -15.5,
+            "a": "−15.5",
+            "b": "+15.5",
+            "price": "−110",
+            "pCover": 50
+          },
+          "total": {
+            "line": 209.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 49.9
+          }
+        },
+        "margin": 34.7,
+        "total": 220.42,
+        "winner": "a",
+        "ats": "a",
+        "ou": "a",
+        "brier": 0.086
+      },
+      {
+        "a": {
+          "rosterId": 1,
+          "manager": "rbrodskiy",
+          "team": "Easy Breece-y",
+          "points": 100.3
+        },
+        "b": {
+          "rosterId": 6,
+          "manager": "tushawarma",
+          "team": "❄️",
+          "points": 83.56
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 57,
+            "a": "−160",
+            "b": "+115"
+          },
+          "spread": {
+            "line": -5.5,
+            "a": "−5.5",
+            "b": "+5.5",
+            "price": "−110",
+            "pCover": 49.8
+          },
+          "total": {
+            "line": 232,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 49.8
+          }
+        },
+        "margin": 16.74,
+        "total": 183.86,
+        "winner": "a",
+        "ats": "a",
+        "ou": "b",
+        "brier": 0.185
+      },
+      {
+        "a": {
+          "rosterId": 4,
+          "manager": "Zregi4",
+          "team": "Skat in LaPorta Potty",
+          "points": 130.88
+        },
+        "b": {
+          "rosterId": 5,
+          "manager": "aruni3",
+          "team": "aruni3",
+          "points": 93.92
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 80.7,
+            "a": "−650",
+            "b": "+380"
+          },
+          "spread": {
+            "line": -27.5,
+            "a": "−27.5",
+            "b": "+27.5",
+            "price": "−110",
+            "pCover": 50.2
+          },
+          "total": {
+            "line": 242,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.2
+          }
+        },
+        "margin": 36.96,
+        "total": 224.8,
+        "winner": "a",
+        "ats": "a",
+        "ou": "b",
+        "brier": 0.037
+      },
+      {
+        "a": {
+          "rosterId": 7,
+          "manager": "jirish42",
+          "team": "Jahmyracle on Ice",
+          "points": 117.62
+        },
+        "b": {
+          "rosterId": 2,
+          "manager": "shayaz",
+          "team": "Step Brockers",
+          "points": 127.42
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 75,
+            "a": "−420",
+            "b": "+270"
+          },
+          "spread": {
+            "line": -22,
+            "a": "−22.0",
+            "b": "+22.0",
+            "price": "−110",
+            "pCover": 50.3
+          },
+          "total": {
+            "line": 251.5,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.2
+          }
+        },
+        "margin": -9.8,
+        "total": 245.04,
+        "winner": "b",
+        "ats": "b",
+        "ou": "b",
+        "brier": 0.563
+      },
+      {
+        "a": {
+          "rosterId": 8,
+          "manager": "kdutta",
+          "team": "T-Posers",
+          "points": 116.22
+        },
+        "b": {
+          "rosterId": 9,
+          "manager": "MattGar0124",
+          "team": "The Warren Ukraine",
+          "points": 75.04
+        },
+        "played": true,
+        "posted": {
+          "moneyline": {
+            "pA": 58.8,
+            "a": "−170",
+            "b": "+125"
+          },
+          "spread": {
+            "line": -7,
+            "a": "−7.0",
+            "b": "+7.0",
+            "price": "−110",
+            "pCover": 49.9
+          },
+          "total": {
+            "line": 244,
+            "over": "−110",
+            "under": "−110",
+            "pOver": 50.1
+          }
+        },
+        "margin": 41.18,
+        "total": 191.26,
+        "winner": "a",
+        "ats": "a",
+        "ou": "b",
+        "brier": 0.17
+      }
+    ],
+    "reportCard": {
+      "games": 5,
+      "straightUp": {
+        "w": 4,
+        "l": 1,
+        "p": 0
+      },
+      "ats": {
+        "w": 4,
+        "l": 1,
+        "p": 0
+      },
+      "total": {
+        "w": 1,
+        "l": 4,
+        "p": 0
+      },
+      "brier": 0.208,
+      "coinFlip": 0.25,
+      "expectedChalkWins": 3.42
+    },
+    "high": {
+      "rosterId": 4,
+      "manager": "Zregi4",
+      "team": "Skat in LaPorta Potty",
+      "points": 130.88
+    },
+    "low": {
+      "rosterId": 9,
+      "manager": "MattGar0124",
+      "team": "The Warren Ukraine",
+      "points": 75.04
+    },
+    "punishment": {
+      "low": {
+        "name": "LOW SCORER OF THE WEEK",
+        "rosterId": 9,
+        "manager": "MattGar0124",
+        "team": "The Warren Ukraine",
+        "points": 75.04,
+        "price": "+1100",
+        "pct": 6.7,
+        "rank": 7,
+        "of": 10,
+        "favourite": {
+          "rosterId": 3,
+          "manager": "tazioer",
+          "team": "McLovin",
+          "pct": 33.7,
+          "price": "+135"
+        },
+        "hitFavourite": false
+      },
+      "high": null,
+      "joint": null
+    },
+    "bench": [
+      {
+        "rosterId": 7,
+        "manager": "jirish42",
+        "team": "Jahmyracle on Ice",
+        "points": 117.62,
+        "best": 140.52,
+        "left": 22.9,
+        "missed": [
+          {
+            "name": "Ladd McConkey",
+            "position": "WR",
+            "points": 17.2
+          },
+          {
+            "name": "Dalton Kincaid",
+            "position": "TE",
+            "points": 14.1
+          }
+        ]
+      },
+      {
+        "rosterId": 2,
+        "manager": "shayaz",
+        "team": "Step Brockers",
+        "points": 127.42,
+        "best": 147.92,
+        "left": 20.5,
+        "missed": [
+          {
+            "name": "KC Concepcion Jr.",
+            "position": "WR",
+            "points": 17.4
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.4
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 10.7
+          }
+        ]
+      },
+      {
+        "rosterId": 4,
+        "manager": "Zregi4",
+        "team": "Skat in LaPorta Potty",
+        "points": 130.88,
+        "best": 148.48,
+        "left": 17.6,
+        "missed": [
+          {
+            "name": "Aaron Jones Sr.",
+            "position": "RB",
+            "points": 16.8
+          },
+          {
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "points": 10.8
+          }
+        ]
+      },
+      {
+        "rosterId": 9,
+        "manager": "MattGar0124",
+        "team": "The Warren Ukraine",
+        "points": 75.04,
+        "best": 92.24,
+        "left": 17.2,
+        "missed": [
+          {
+            "name": "Josh Downs",
+            "position": "WR",
+            "points": 16.6
+          },
+          {
+            "name": "Kansas City Chiefs",
+            "position": "DEF",
+            "points": 8
+          },
+          {
+            "name": "Woody Marks",
+            "position": "RB",
+            "points": 7.9
+          }
+        ]
+      },
+      {
+        "rosterId": 1,
+        "manager": "rbrodskiy",
+        "team": "Easy Breece-y",
+        "points": 100.3,
+        "best": 116.04,
+        "left": 15.74,
+        "missed": [
+          {
+            "name": "Quinshon Judkins",
+            "position": "RB",
+            "points": 10.4
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 10.24
+          }
+        ]
+      },
+      {
+        "rosterId": 10,
+        "manager": "bmilgram",
+        "team": "bmilgram",
+        "points": 127.56,
+        "best": 141.46,
+        "left": 13.9,
+        "missed": [
+          {
+            "name": "RJ Harvey",
+            "position": "RB",
+            "points": 17.6
+          }
+        ]
+      },
+      {
+        "rosterId": 5,
+        "manager": "aruni3",
+        "team": "aruni3",
+        "points": 93.92,
+        "best": 107.48,
+        "left": 13.56,
+        "missed": [
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 21.68
+          },
+          {
+            "name": "Ollie Gordon II",
+            "position": "RB",
+            "points": 5.6
+          }
+        ]
+      },
+      {
+        "rosterId": 6,
+        "manager": "tushawarma",
+        "team": "❄️",
+        "points": 83.56,
+        "best": 93.56,
+        "left": 10,
+        "missed": [
+          {
+            "name": "Chicago Bears",
+            "position": "DEF",
+            "points": 15
+          }
+        ]
+      },
+      {
+        "rosterId": 3,
+        "manager": "tazioer",
+        "team": "McLovin",
+        "points": 92.86,
+        "best": 102.56,
+        "left": 9.7,
+        "missed": [
+          {
+            "name": "Xavier Worthy",
+            "position": "WR",
+            "points": 8.5
+          },
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "points": 7.8
+          },
+          {
+            "name": "Ryan Flournoy",
+            "position": "WR",
+            "points": 7.3
+          }
+        ]
+      },
+      {
+        "rosterId": 8,
+        "manager": "kdutta",
+        "team": "T-Posers",
+        "points": 116.22,
+        "best": 117.02,
+        "left": 0.8,
+        "missed": [
+          {
+            "name": "Jordan Mason",
+            "position": "RB",
+            "points": 11.5
+          }
+        ]
+      }
+    ],
+    "versus": [
+      {
+        "rosterId": 10,
+        "manager": "bmilgram",
+        "team": "bmilgram",
+        "points": 127.56,
+        "projected": 113.4,
+        "diff": 14.16
+      },
+      {
+        "rosterId": 2,
+        "manager": "shayaz",
+        "team": "Step Brockers",
+        "points": 127.42,
+        "projected": 115.3,
+        "diff": 12.12
+      },
+      {
+        "rosterId": 4,
+        "manager": "Zregi4",
+        "team": "Skat in LaPorta Potty",
+        "points": 130.88,
+        "projected": 135.6,
+        "diff": -4.72
+      },
+      {
+        "rosterId": 3,
+        "manager": "tazioer",
+        "team": "McLovin",
+        "points": 92.86,
+        "projected": 97.7,
+        "diff": -4.84
+      },
+      {
+        "rosterId": 8,
+        "manager": "kdutta",
+        "team": "T-Posers",
+        "points": 116.22,
+        "projected": 126.6,
+        "diff": -10.38
+      },
+      {
+        "rosterId": 5,
+        "manager": "aruni3",
+        "team": "aruni3",
+        "points": 93.92,
+        "projected": 108.2,
+        "diff": -14.28
+      },
+      {
+        "rosterId": 1,
+        "manager": "rbrodskiy",
+        "team": "Easy Breece-y",
+        "points": 100.3,
+        "projected": 119.5,
+        "diff": -19.2
+      },
+      {
+        "rosterId": 7,
+        "manager": "jirish42",
+        "team": "Jahmyracle on Ice",
+        "points": 117.62,
+        "projected": 137.9,
+        "diff": -20.28
+      },
+      {
+        "rosterId": 6,
+        "manager": "tushawarma",
+        "team": "❄️",
+        "points": 83.56,
+        "projected": 113.8,
+        "diff": -30.24
+      },
+      {
+        "rosterId": 9,
+        "manager": "MattGar0124",
+        "team": "The Warren Ukraine",
+        "points": 75.04,
+        "projected": 119.2,
+        "diff": -44.16
+      }
+    ]
+  }
+}
