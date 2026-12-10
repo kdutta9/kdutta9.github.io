@@ -1205,7 +1205,7 @@ runs the toilet bowl, losers advancing, so anyone who misses the playoffs can en
 `,Ec=`---
 league: dkenasty
 week: 14
-headline: THE TENDERLOIN BOWL
+headline: LAST CALL
 byline: The House · Week 14
 panels: top
 ---
@@ -6615,7 +6615,7 @@ Rohan is +380 against a Title Favorite, at 8.3% to make the playoffs and +600 fo
 `,e1=`---
 league: nicks
 week: 14
-headline: THE BICOASTAL BOWL
+headline: TWO SEATS LEFT
 byline: The House · Week 14
 panels: top
 ---
