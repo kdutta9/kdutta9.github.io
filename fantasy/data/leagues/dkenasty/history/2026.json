@@ -1,0 +1,1072 @@
+{
+  "season": 2026,
+  "sleeperLeagueId": "1312065600469606400",
+  "status": "post_season",
+  "playoffWeekStart": 15,
+  "playoffTeams": 6,
+  "rosters": [
+    {
+      "rosterId": 1,
+      "ownerId": "996943484835680256",
+      "handle": "lanek12",
+      "wins": 7,
+      "losses": 7,
+      "ties": 0,
+      "pf": 1670.56
+    },
+    {
+      "rosterId": 2,
+      "ownerId": "982414335727210496",
+      "handle": "tal262000",
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "pf": 2023.84
+    },
+    {
+      "rosterId": 3,
+      "ownerId": "1125599191713120256",
+      "handle": "Keeyan99",
+      "wins": 4,
+      "losses": 10,
+      "ties": 0,
+      "pf": 1665.26
+    },
+    {
+      "rosterId": 4,
+      "ownerId": "996587741225889792",
+      "handle": "MBurnes",
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "pf": 1683.96
+    },
+    {
+      "rosterId": 5,
+      "ownerId": "996584691635490816",
+      "handle": "kdutta",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1945
+    },
+    {
+      "rosterId": 6,
+      "ownerId": "996587614507548672",
+      "handle": "jc199",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1777.64
+    },
+    {
+      "rosterId": 7,
+      "ownerId": "1126366830563569664",
+      "handle": "samlaur",
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "pf": 1852.96
+    },
+    {
+      "rosterId": 8,
+      "ownerId": "1030950382731628544",
+      "handle": "Garrettrh",
+      "wins": 7,
+      "losses": 7,
+      "ties": 0,
+      "pf": 1783.72
+    },
+    {
+      "rosterId": 9,
+      "ownerId": "1134643347680952320",
+      "handle": "Christopheryu21",
+      "wins": 3,
+      "losses": 11,
+      "ties": 0,
+      "pf": 1348.96
+    },
+    {
+      "rosterId": 10,
+      "ownerId": "1000477849335234560",
+      "handle": "ethansmith2580",
+      "wins": 3,
+      "losses": 11,
+      "ties": 0,
+      "pf": 1562.84
+    },
+    {
+      "rosterId": 11,
+      "ownerId": "1004919110507081728",
+      "handle": "rnath499",
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1820.92
+    },
+    {
+      "rosterId": 12,
+      "ownerId": "1133633891434414080",
+      "handle": "BotBinLaden",
+      "wins": 7,
+      "losses": 7,
+      "ties": 0,
+      "pf": 1860.78
+    }
+  ],
+  "weeks": {
+    "1": [
+      {
+        "rosterId": 1,
+        "matchupId": 6,
+        "points": 121.4
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 5,
+        "points": 199.86
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 5,
+        "points": 164.76
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 4,
+        "points": 116.22
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 6,
+        "points": 131.86
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 2,
+        "points": 138.84
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 3,
+        "points": 135.72
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 1,
+        "points": 123.8
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 3,
+        "points": 117.46
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 109.46
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 4,
+        "points": 122.36
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 2,
+        "points": 124.66
+      }
+    ],
+    "2": [
+      {
+        "rosterId": 1,
+        "matchupId": 5,
+        "points": 121
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 4,
+        "points": 181.72
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 6,
+        "points": 165.18
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 5,
+        "points": 118.56
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 6,
+        "points": 118.9
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 1,
+        "points": 129.18
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 2,
+        "points": 127.22
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 2,
+        "points": 114.46
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 4,
+        "points": 99.44
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 64.1
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 3,
+        "points": 103.72
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 3,
+        "points": 129.78
+      }
+    ],
+    "3": [
+      {
+        "rosterId": 1,
+        "matchupId": 4,
+        "points": 104.1
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 3,
+        "points": 133.54
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 6,
+        "points": 105.84
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 6,
+        "points": 109.92
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 5,
+        "points": 147.74
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 2,
+        "points": 170.46
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 1,
+        "points": 119.86
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 3,
+        "points": 129.84
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 5,
+        "points": 87.92
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 109.24
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 2,
+        "points": 171.16
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 4,
+        "points": 152.38
+      }
+    ],
+    "4": [
+      {
+        "rosterId": 1,
+        "matchupId": 3,
+        "points": 164.74
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 2,
+        "points": 124.42
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 5,
+        "points": 133.1
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 6,
+        "points": 108.62
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 4,
+        "points": 98.68
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 3,
+        "points": 133.28
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 2,
+        "points": 141.96
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 4,
+        "points": 155.2
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 6,
+        "points": 116.78
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 109.48
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 1,
+        "points": 129.92
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 5,
+        "points": 153.42
+      }
+    ],
+    "5": [
+      {
+        "rosterId": 1,
+        "matchupId": 2,
+        "points": 98.74
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 1,
+        "points": 149.26
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 4,
+        "points": 121.02
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 5,
+        "points": 124.5
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 3,
+        "points": 187.24
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 4,
+        "points": 134.54
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 3,
+        "points": 152.96
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 5,
+        "points": 135.24
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 6,
+        "points": 137.06
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 139.88
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 2,
+        "points": 142.2
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 6,
+        "points": 72.8
+      }
+    ],
+    "6": [
+      {
+        "rosterId": 1,
+        "matchupId": 1,
+        "points": 101.96
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 2,
+        "points": 131.96
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 3,
+        "points": 99.88
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 4,
+        "points": 114.3
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 2,
+        "points": 122.94
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 5,
+        "points": 122.62
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 4,
+        "points": 116.2
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 6,
+        "points": 119.08
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 5,
+        "points": 98
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 112.14
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 3,
+        "points": 148
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 6,
+        "points": 129.12
+      }
+    ],
+    "7": [
+      {
+        "rosterId": 1,
+        "matchupId": 2,
+        "points": 112.32
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 3,
+        "points": 169.42
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 2,
+        "points": 83.3
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 3,
+        "points": 146.48
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 1,
+        "points": 131
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 6,
+        "points": 113.42
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 5,
+        "points": 135.64
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 6,
+        "points": 109.2
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 4,
+        "points": 76.4
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 114.96
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 4,
+        "points": 108.58
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 5,
+        "points": 119.38
+      }
+    ],
+    "8": [
+      {
+        "rosterId": 1,
+        "matchupId": 3,
+        "points": 90.86
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 4,
+        "points": 107.18
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 1,
+        "points": 152.14
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 2,
+        "points": 176.08
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 2,
+        "points": 124.2
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 6,
+        "points": 137.24
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 6,
+        "points": 127.96
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 5,
+        "points": 120.08
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 3,
+        "points": 87.48
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 148.62
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 5,
+        "points": 132.46
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 4,
+        "points": 126.98
+      }
+    ],
+    "9": [
+      {
+        "rosterId": 1,
+        "matchupId": 4,
+        "points": 146.08
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 5,
+        "points": 108.68
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 2,
+        "points": 89.08
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 1,
+        "points": 115.24
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 3,
+        "points": 168.88
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 5,
+        "points": 70.7
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 6,
+        "points": 136.44
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 4,
+        "points": 121.8
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 2,
+        "points": 107.16
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 114.58
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 6,
+        "points": 157.86
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 3,
+        "points": 167.34
+      }
+    ],
+    "10": [
+      {
+        "rosterId": 1,
+        "matchupId": 5,
+        "points": 103.38
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 6,
+        "points": 170.06
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 3,
+        "points": 89.32
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 2,
+        "points": 144.98
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 4,
+        "points": 154.24
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 4,
+        "points": 148.92
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 5,
+        "points": 148.92
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 3,
+        "points": 147.72
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 1,
+        "points": 80.26
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 133.7
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 6,
+        "points": 117.84
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 2,
+        "points": 106.96
+      }
+    ],
+    "11": [
+      {
+        "rosterId": 1,
+        "matchupId": 6,
+        "points": 92.4
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 6,
+        "points": 131.14
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 4,
+        "points": 82.56
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 3,
+        "points": 121.8
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 5,
+        "points": 122.54
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 3,
+        "points": 127.56
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 4,
+        "points": 124.26
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 2,
+        "points": 141.4
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 2,
+        "points": 92.96
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 127.32
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 5,
+        "points": 76.16
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 1,
+        "points": 111.6
+      }
+    ],
+    "12": [
+      {
+        "rosterId": 1,
+        "matchupId": 6,
+        "points": 172.42
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 5,
+        "points": 163.9
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 5,
+        "points": 107.26
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 4,
+        "points": 117.64
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 6,
+        "points": 159.52
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 2,
+        "points": 145.92
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 3,
+        "points": 108.36
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 1,
+        "points": 113.34
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 3,
+        "points": 98.7
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 72.82
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 4,
+        "points": 101.54
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 2,
+        "points": 187.14
+      }
+    ],
+    "13": [
+      {
+        "rosterId": 1,
+        "matchupId": 5,
+        "points": 106.4
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 4,
+        "points": 99.72
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 6,
+        "points": 153.2
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 5,
+        "points": 111.28
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 6,
+        "points": 140.06
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 1,
+        "points": 101.32
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 2,
+        "points": 120.98
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 2,
+        "points": 89.02
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 4,
+        "points": 71.3
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 96.86
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 3,
+        "points": 129.58
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 3,
+        "points": 154.54
+      }
+    ],
+    "14": [
+      {
+        "rosterId": 1,
+        "matchupId": 4,
+        "points": 134.76
+      },
+      {
+        "rosterId": 2,
+        "matchupId": 3,
+        "points": 152.98
+      },
+      {
+        "rosterId": 3,
+        "matchupId": 6,
+        "points": 118.62
+      },
+      {
+        "rosterId": 4,
+        "matchupId": 6,
+        "points": 58.34
+      },
+      {
+        "rosterId": 5,
+        "matchupId": 5,
+        "points": 137.2
+      },
+      {
+        "rosterId": 6,
+        "matchupId": 2,
+        "points": 103.64
+      },
+      {
+        "rosterId": 7,
+        "matchupId": 1,
+        "points": 156.48
+      },
+      {
+        "rosterId": 8,
+        "matchupId": 3,
+        "points": 163.54
+      },
+      {
+        "rosterId": 9,
+        "matchupId": 5,
+        "points": 78.04
+      },
+      {
+        "rosterId": 10,
+        "matchupId": 1,
+        "points": 109.68
+      },
+      {
+        "rosterId": 11,
+        "matchupId": 2,
+        "points": 179.54
+      },
+      {
+        "rosterId": 12,
+        "matchupId": 4,
+        "points": 124.68
+      }
+    ]
+  },
+  "winners": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 5,
+      "t2": 6
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 12,
+      "t2": 11
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 2,
+      "t2": null,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 7,
+      "t2": null,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ]
+}
