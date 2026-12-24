@@ -2008,7 +2008,7 @@ panels: top
          ALTERNATE STANDINGS: 5 Besnoy 7-7 (1860.78) · 6 RAT 7-7 (1783.72) · 7 BCJ 7-7 (1777.64) · 8 BURNES 7-7 (1692.16) · 9 Lane 7-7 (1670.56).
          So the Rat makes the playoffs, BCJ misses by 6.08 points, and Burnes still plays Lane in round one of the toilet bowl.
        COSTA RICA (w5 receipts): went — Kunal, Burnes (his house), Lane, BCJ, Tal, Besnoy, the Rat, Ethan. Home — Keeyan, Laur, Chris, Rohan.
-         Chris not invited (lore.md). The Laur–Rohan semifinal is two of the four who stayed home; the other two are both in the toilet semis.
+         Chris's invitation: revoked by Burnes (Kunal's edit, 2026-12-24). The Laur–Rohan semifinal is two of the four who stayed home; the other two are both in the toilet semis.
        CHRIS v BURNES: Chris won wk4, 116.78–108.62. His three wins all year: Burnes (wk4), Besnoy (wk5), Keeyan (wk9).
        TAL v KUNAL: all-play, regular season only: Tal 109-45, Kunal 102-52, Laur 100-54 (top three). Tal won wk6, 131.96–122.94. LAUR v ROHAN: Rohan won wk9, 157.86–136.44.
        ETHAN v KEEYAN: Keeyan won wk8, 152.14–148.62.
@@ -2032,11 +2032,10 @@ line is −125. It should come with a coin.
 healthy adults wins.
 
 Down in the toilet bowl, **Chris plays Burnes**, and this one's personal. Burnes hosted a trip to
-Costa Rica in October. Eight members of this league went. Chris wasn't invited. On Sunday the loser goes to the milk mile
-final, and Chris would like to extend an invitation.
+Costa Rica in October. Eight members of this league went. Burnes revoked Chris' invitation like Aqib Talib snatching Michael Crabtree's chain. On Sunday the loser goes to the milk mile final, and Chris would like to extend an invitation.
 
 The house got here on Monday night, by the grace of Eli Raridon. It was up **4.80** with one player left, a
-tight end, against BCJ's Chiefs defence. **Tommy DeVito** threw Raridon a 49-yard touchdown in the first quarter
+backup tight end, against BCJ's Chiefs defence. **Tommy DeVito** threw Raridon a 49-yard touchdown in the first quarter
 and beat Patrick Mahomes with eight seconds left. That's the defending champion gone, and a Patriots
 quarterback on the house's Christmas card.
 
@@ -2053,7 +2052,7 @@ There's a Naughty List this year. The house checked it twice, because the man at
      Lane, with nothing left to play for, scores the week's high again: fair 7.1%
      The commissioner scores 162.84 again: fair 9.4% -->
 
-**1. Burnes.** One count of guest-list negligence, in Guanacaste. One count of the excuse. See the audit below.
+**1. Burnes.** One count of chain-snatching, in Guanacaste. One count of the excuse. See the audit below.
 
 **2. Besnoy.** Benched DeVonta Smith (**19.9**) and Harold Fannin (**18.4**) for KC Concepcion (5.6) and Travis Kelce
 (11.2). Starting the first two was worth 21.5. He lost by **19.56.** He out-thought a win.
@@ -2076,7 +2075,7 @@ does the whole route and goes home to the cold.
 - Lane, with nothing left to play for, scores the week's high again: **Yes +1200** · **No −2400**
 - The commissioner scores 162.84 again: **Yes +890** · **No −2400**
 
-## The Excuse, Audited
+## It's a Wonderful Excuse
 
 Burnes, on losing to Lane in the toilet bowl:
 
@@ -2090,12 +2089,14 @@ Burnes:
 
 > "It's the same excuse. Just repeated many times"
 
+Every time a bell rings, somebody hears about Parker Washington.
+
 The house pulled the file. Week eleven, Jaguars at Giants, fourth quarter, third-and-nine at the twelve.
 Washington has it in the end zone. Ruled incomplete, challenged, upheld. The rules analyst on the
 broadcast said it was a touchdown. The house has no quarrel with that. **Burnes got robbed.**
 
-So give it to him. Twelve yards, a catch and a touchdown is **8.2 points.** Burnes lost that week to BCJ by
-**5.76.** He wins, 130.00 to 127.56. He finishes 7-7. Here's what happens next.
+So give it to him. There's a Christmas movie about this: an angel shows a man the world where one thing went
+differently. Twelve yards, a catch and a touchdown is **8.2 points.** Burnes lost that week to BCJ by **5.76.** He wins, 130.00 to 127.56. He finishes 7-7. Here's what happens next.
 
 - **The Rat makes the playoffs**, as the 6 seed, on points.
 - **BCJ, the defending champion, misses**, by **6.08 points.**
@@ -2117,7 +2118,8 @@ The call cost somebody a playoff spot. **It was the Rat.** If anybody gets to co
      Either semifinal is decided by 5 or fewer: fair 22.4%
      All four semifinalists score 130: fair 15.4%
      Keeyan's old gifts, McCaffrey (Kunal) and Taylor (Laur), combine for 40: fair 30.9%
-     McCaffrey, the first pick Chris ever made here, outscores every Chris starter: fair 27.7% -->
+     McCaffrey, the first pick this league ever made, outscores everybody Chris starts: fair 27.7%
+     The Home Alone double: Laur or Rohan wins the title AND Chris or Keeyan runs the mile: fair 30.1% -->
 
 **None of these four has ever won it.** There will be a first-time champion, and the only way to find out who is to
 let them play.
@@ -2141,12 +2143,13 @@ loss from the milk mile final. So staying home is either the secret to a champio
 - Either semifinal is decided by 5 or fewer: **Yes +320** · **No −500**
 - All four semifinalists score 130: **Yes +500** · **No −1000**
 - Keeyan's old gifts, McCaffrey (Kunal) and Taylor (Laur), combine for 40: **Yes +200** · **No −290**
-- McCaffrey, the first pick Chris ever made here, outscores every Chris starter: **Yes +240** · **No −350**
+- McCaffrey, the first pick this league ever made, outscores everybody Chris starts: **Yes +240** · **No −350**
+- The Home Alone double: Laur or Rohan wins the title AND Chris or Keeyan runs the mile: **Yes +210** · **No −300**
 
 ## Milk and Cookies
 
 <!-- printed by scripts/props/specials-w16.mjs
-     Costa Rica, the sequel: Chris beats Burnes: fair 23.7%
+     Home Alone 2: Chris beats Burnes again: fair 23.7%
      Chris wins by 20 and books his own flight: fair 8.6%
      Burnes wins by 50: fair 17.9%
      Chris runs the milk mile: fair 43.7%
@@ -2154,20 +2157,19 @@ loss from the milk mile final. So staying home is either the secret to a champio
      The milk mile alumni double: Tal wins the title AND Burnes runs it again: fair 2.9%
      Chris v Keeyan for the milk: fair 42.8%
      Chris v Ethan for the milk: fair 33.5%
-     The Ethan–Keeyan loser gets Chris in the final: fair 76.3%
-     The Ethan–Keeyan loser gets Chris and runs the mile anyway: fair 32.6%
+     Chris makes the milk mile final and gets out of it: fair 32.6%
      Chris places the parlay: fair 28.7% -->
 
-Leave a glass out for Santa. Leave a **gallon** out for Chris.
+Leave a glass out for Santa. Leave a **gallon** out for whoever loses twice.
 
-**Chris is +105** to run the milk mile. He's 3-11, and one of the three was **Burnes**, 116.78 to 108.62, in week four. That
-was the weekend Burnes was hosting in Costa Rica. Chris beat him from home. So he has motive, and he has done it
-before. He also has a projection of **110.3**, the lowest in the league, and he's +300.
+**Chris is +105** to run the milk mile, but everybody has seen this movie. The family flies off, one kid gets left
+home, and the kid wins. In week four, the weekend Burnes was hosting in Costa Rica, **Chris beat him from home**,
+116.78 to 108.62. The sequel is Sunday. Chris is projected for 110.3 and he's **+300.** The Wet Bandits were
+favourites too.
 
-**In the other game, Ethan plays Keeyan**, and the loser gets to pray. What he's praying for is Chris. The prayer is
-answered **76.3%** of the time. Even so, the loser runs the mile **46.9%** of the time.
+**In the other game, Ethan plays Keeyan**, and the loser gets to pray. He runs the mile **46.9%** of the time.
 
-- Costa Rica, the sequel: Chris beats Burnes: **Yes +290** · **No −460**
+- Home Alone 2: Chris beats Burnes again: **Yes +290** · **No −460**
 - Chris wins by 20 and books his own flight: **Yes +980** · **No −2400**
 - Burnes wins by 50: **Yes +420** · **No −750**
 - Chris runs the milk mile: **Yes +115** · **No −155**
@@ -2175,17 +2177,16 @@ answered **76.3%** of the time. Even so, the loser runs the mile **46.9%** of th
 - The milk mile alumni double: Tal wins the title AND Burnes runs it again: **Yes +3100** · **No −2400**
 - Chris v Keeyan for the milk: **Yes +120** · **No −160**
 - Chris v Ethan for the milk: **Yes +175** · **No −250**
-- The Ethan–Keeyan loser gets Chris in the final: **Yes −460** · **No +290**
-- The Ethan–Keeyan loser gets Chris and runs the mile anyway: **Yes +185** · **No −260**
+- Chris makes the milk mile final and gets out of it: **Yes +185** · **No −260**
 - Chris places the parlay: **Yes +220** · **No −330**
 
 Tal, last week: "Hammering the milk mile alumni double at +6600." That's Tal winning the title while Burnes runs the mile
 again. **It's +3100 now.** Burnes held up his end. Tal bet on himself to win and on a friend to drink a gallon of milk, and
 the house has never seen a more honest description of this league.
 
-## The Charts and the Process
+## The Airing of Grievances
 
-The house shared its all-time rankings before the playoffs. The reviews:
+The house shared its all-time rankings before the playoffs. Festivus was Wednesday, so here are the reviews:
 
 > BCJ: "I, for one, support this rhetoric"
 
@@ -2199,11 +2200,11 @@ The house shared its all-time rankings before the playoffs. The reviews:
 
 That man is **Chris**, an accountant telling the house to stick to charts. All right. One chart. The process
 is supposed to result in draft picks. Through 2029, **Keeyan holds thirteen. Chris holds seven**, tied with the house
-and BCJ for the fewest in the league. The house and BCJ spent theirs on playoff teams. Chris spent his on Michael Pittman and
-the opportunity to set parlays and drink a gallon of milk.
+and BCJ for the fewest in the league. The house and BCJ spent theirs on playoff teams. 
+Chris spent his on Michael Pittman and Travis Hunter.
 
-He does have the **1.01** and the **1.06** next year. After that he's off the clock until 2028. For a certified parlay man,
-that's a two-leg ticket.
+And two of Chris's seven are the **1.01** and the **1.06** next year. He opens the first present under the tree. For a
+certified parlay man, that's a two-leg ticket.
 
 ## Under the Tree
 
@@ -2239,7 +2240,7 @@ disclosed.
 
 The one it missed was **Lane**, +135, by 27.36. **Keeyan** had the low at 93.10, as the **+310** favourite, and places the parlay.
 
-## Last Week's Specials
+## Last Week's Specials, Unwrapped
 
 - BCJ beats Kunal: **No −560 wins.** BCJ in a third straight final and BCJ repeats: **No and No.**
 - A first-time champion: **Yes −2400 wins**, already. None of the four has one.
@@ -2267,7 +2268,7 @@ Sean Tucker starts for the house with Bucky Irving away from the Bucs. There's n
 
 ## matchup:11-7
 
-**The gritty one.** Rohan has Bijan Robinson (knee) and Drake London (concussion protocol) listed, and this price has both of them
+**The Island of Misfit Toys.** Rohan has Bijan Robinson (knee) and Drake London (concussion protocol) listed, and this price has both of them
 in. Laur has Barkley, Maye and Henderson out. If Bijan sits, Laur is the favourite. Rohan won in week nine, 157.86 to 136.44.
 
 ## matchup:12-6
@@ -2276,16 +2277,15 @@ in. Laur has Barkley, Maye and Henderson out. If Bijan sits, Laur is the favouri
 
 ## matchup:4-9
 
-**The Costa Rica game.** Chris is +300. He won the last one. The loser plays for the milk, and if it's Burnes, he'll have
-an explanation.
+**Mr. Can't Count PF vs The So-Called Process.** Chris is +300. He won the last one. The loser plays for the milk, and if it's Burnes, he'll have an explanation.
 
 ## matchup:10-3
 
-**The loser prays for Chris.** Last year these two were the runner-up and the 1 seed. Keeyan won in week eight by 3.52.
+**It's been a rough year.** Last year, these two were the runner-up and the 1 seed. Keeyan won in week eight by 3.52.
 
 ## matchup:8-1
 
-Two free men. One of them should be in the playoffs, according to Burnes.
+**Two free men.** One of them should be in the playoffs, according to Burnes.
 
 ## punishment
 
@@ -8160,8 +8160,8 @@ went from +680 to +1800** when he lost the bye. Fonck went from +20000 to **+520
 `,d1=`---
 league: nicks
 week: 16
-headline: THE THREE GHOSTS OF FONCK
-futuresHeadline: FOUR LEFT, AND ALL FOUR GET PAID
+headline: ’TIS THE SEMIS
+futuresHeadline: FOUR STOCKINGS, AND ONE HAS FIVE DOLLARS IN IT
 byline: The House · Christmas Week
 theme: christmas
 panels: top
@@ -8213,7 +8213,7 @@ the Bus Stop final for the second year in a row.
 
 Four jolly good fellows left. All four get paid. One of them gets paid about five dollars.
 
-## The Three Ghosts
+## The Three Ghosts of Fonck
 
 <!-- printed by scripts/props/specials-w16.mjs
      Ghost of Christmas Past: Josh Jacobs outscores Jalen Coker: fair 68.4%
@@ -8245,7 +8245,7 @@ the Bowers trade, it's 24.8%. If he'd done neither, it's **32.8%**, an ordinary 
 - Ghost of Christmas Yet to Come: Fonck reaches the final: **Yes +570** · **No −1250**
 - Tiny Tim wins the whole thing: Fonck, 7-7, takes the title: **Yes +1200** · **No −2400**
 
-## Put Some Respect on Arnst
+## All Arnst Wants for Christmas
 
 <!-- printed by scripts/props/specials-w16.mjs
      Arnst beats Prozan: fair 43.1%
@@ -8280,7 +8280,8 @@ hasn't played one.
 They've played once. Prozan won by 7.96, and Tyler Bass had 17. Bass is on Jacob's team now. The defendant
 appears without his best witness.
 
-The house still makes Arnst the underdog, **126.9 to 132.7.** It's aware of how that looks.
+The house still makes Arnst the underdog, **126.9 to 132.7.** It's aware of how that looks. The
+respect has shipped. It's just not getting there by Christmas.
 
 - Arnst beats Prozan: **Yes +115** · **No −155**
 - Arnst beats the house's projection again (over 126.9): **Yes −105** · **No −130**
@@ -8293,7 +8294,7 @@ The house still makes Arnst the underdog, **126.9 to 132.7.** It's aware of how 
 As for Prozan's review: the house had Kunal at −260 and Kunal lost, so yes, wrong. Prozan's own AI had Fonck
 one tier below a real chance. It's been a hard month for computers.
 
-## The Twelve Days of Christmas
+## The Twelve Lines of Christmas
 
 <!-- printed by scripts/props/specials-w16.mjs
      Twelve drummers drumming: all twelve teams score 100: fair 27.2%
@@ -8380,7 +8381,8 @@ One game tonight, three tomorrow, and a lot of you will be checking your phones 
 Bills defence**, all in the same game. Prozan gets Smith-Njigba, Watson and Kyren Williams. Kobe has one present,
 Blake Corum. Keeyan has five, and he's playing for fifth.
 
-**Oanta gets nothing.** Not one of his projected starters plays on Christmas Day.
+**Oanta gets nothing.** Not one of his projected starters plays on Christmas Day. His stocking is
+just a sock.
 
 - Christmas Eve: C.J. Stroud, Arnst's quarterback, scores 20 in Philadelphia: **Yes +260** · **No −400**
 - Christmas Eve: Nico Collins gives Kobe 15 before Fonck has played anybody: **Yes +220** · **No −320**
@@ -8390,7 +8392,7 @@ Blake Corum. Keeyan has five, and he's playing for fifth.
 - Keeyan, playing for fifth, gets 60 on Christmas from five players: **Yes +160** · **No −220**
 - Coal: somebody's Christmas Day starter in this league scores 2 or fewer: **Yes −760** · **No +420**
 
-## The Karaoke Ledger
+## The Carol-oke Ledger
 
 **Oanta sings, and Arnst picks.** Oanta had the low at 61.38. Arnst had the high at **150.90**, and he was **+1000** to
 take Song Select. House ruling: a team on a bye can't sing and can't pick.
@@ -8414,7 +8416,7 @@ Rohan right at −125. A coin would have done better, and a coin doesn't have to
 
 One of those losses was the house's own.
 
-## Last Week's Specials
+## Last Week's Specials, Unwrapped
 
 - Arnst gets his day in court: **Yes +180 wins.** Bicoastal Bowl II, Kunal beats Arnst and gets Prozan: **No +180 wins.**
 - The unluckiest man in the league wins it, Kunal: **No −620 wins.** He's still unlucky.
@@ -8465,7 +8467,7 @@ running backs.
 
 ## matchup:3-2
 
-Two free men. Neither of them can go to Bus Stop, and both of them would like you to know it.
+**Silent night.** Two free men. Neither of them can go to Bus Stop, and both of them would like you to know it.
 
 ## punishment
 
