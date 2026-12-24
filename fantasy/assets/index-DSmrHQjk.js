@@ -8213,7 +8213,7 @@ the Bus Stop final for the second year in a row.
 
 Four jolly good fellows left. All four get paid. One of them gets paid about five dollars.
 
-## The Three Ghosts of Fonck
+## The Three Ghosts of Christmas Fonck
 
 <!-- printed by scripts/props/specials-w16.mjs
      Ghost of Christmas Past: Josh Jacobs outscores Jalen Coker: fair 68.4%
