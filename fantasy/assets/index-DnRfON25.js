@@ -2456,7 +2456,7 @@ championship**, while Chris plays for the milk. The prosecution would like a min
 
 - **Exhibit A:** Last year he went 10-4 and lost in the final. This year he's **3-11.**
 - **Exhibit B:** He's down **298.20 points.** That's more than two whole weeks of football.
-- **Exhibit C:** He named the team the '22 LA Rams, who went 5-12. The house prefers the '03 Raiders: runner-up, no money, and now one game away from the dairy.
+- **Exhibit C:** He named the team the '22 LA Rams, who went 5-12 after a championship. The house prefers the '24 49ers: a dismal season after a Super Bowl appearance.
 - **For the defence:** He calls **Keeyan** to the stand. Keeyan went from 12-2 to 4-10 and lost **395.52** points. That's further. Keeyan got off by beating Ethan last Sunday.
 
 **The verdict comes Monday.** Ethan's a **−195** favourite to walk. He won their only meeting, 133.70 to 80.26. The house finds both men guilty and can only
