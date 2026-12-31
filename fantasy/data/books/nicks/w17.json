@@ -81,7 +81,14 @@
     "scoringKeys": 48,
     "throughWeek": 14,
     "mae": 0.0234,
-    "overrides": [],
+    "overrides": [
+      {
+        "player": "Christian McCaffrey",
+        "was": 21.4,
+        "pts": 0,
+        "note": "kidney, expected to miss, priced as out 12-31"
+      }
+    ],
     "disclosures": [
       "Rosters frozen as of the pull — trades and pickups after it are not priced. A slot nobody on the roster can play is priced at the best free agent eligible for it, and marked waivers.",
       "Lineups simulated as optimal; real managers are not, so totals run a touch high.",
@@ -95,40 +102,40 @@
     {
       "round": "CHAMPIONSHIP",
       "a": {
-        "rosterId": 4,
-        "manager": "arnst",
-        "team": "Need Loan HMU"
-      },
-      "b": {
         "rosterId": 11,
         "manager": "FonckYou",
         "team": "Gus’s Balls"
       },
+      "b": {
+        "rosterId": 4,
+        "manager": "arnst",
+        "team": "Need Loan HMU"
+      },
       "moneyline": {
-        "pA": 51.2,
-        "a": "−120",
-        "b": "−110"
+        "pA": 64.2,
+        "a": "−220",
+        "b": "+160"
       },
       "spread": {
-        "line": -1,
-        "a": "−1.0",
-        "b": "+1.0",
+        "line": -11.5,
+        "a": "−11.5",
+        "b": "+11.5",
         "price": "−110",
-        "pCover": 50
+        "pCover": 49.9
       },
       "total": {
-        "line": 259,
+        "line": 247,
         "over": "−110",
         "under": "−110",
-        "pOver": 49.9
+        "pOver": 49.7
       },
       "projected": {
-        "a": 130.5,
-        "b": 129.8
+        "a": 129.8,
+        "b": 118.2
       },
       "simMedian": {
-        "a": 129.3,
-        "b": 128.4
+        "a": 128.5,
+        "b": 116.8
       }
     },
     {
@@ -144,8 +151,8 @@
         "team": "Perc Thuggins"
       },
       "moneyline": {
-        "pA": 79.2,
-        "a": "−570",
+        "pA": 79.3,
+        "a": "−580",
         "b": "+350"
       },
       "spread": {
@@ -156,18 +163,18 @@
         "pCover": 49.9
       },
       "total": {
-        "line": 288.5,
+        "line": 288,
         "over": "−110",
         "under": "−110",
-        "pOver": 49.9
+        "pOver": 50.3
       },
       "projected": {
         "a": 159.4,
         "b": 130.3
       },
       "simMedian": {
-        "a": 158.1,
-        "b": 129
+        "a": 157.8,
+        "b": 128.9
       }
     },
     {
@@ -183,7 +190,7 @@
         "team": "Death By Foriegn War "
       },
       "moneyline": {
-        "pA": 51.5,
+        "pA": 51.4,
         "a": "−125",
         "b": "−110"
       },
@@ -192,21 +199,21 @@
         "a": "−1.0",
         "b": "+1.0",
         "price": "−110",
-        "pCover": 50.2
+        "pCover": 50.1
       },
       "total": {
-        "line": 242.5,
+        "line": 242,
         "over": "−110",
         "under": "−110",
-        "pOver": 49.8
+        "pOver": 50.2
       },
       "projected": {
         "a": 122.5,
         "b": 121.4
       },
       "simMedian": {
-        "a": 121.3,
-        "b": 119.8
+        "a": 121.2,
+        "b": 119.7
       }
     },
     {
@@ -227,25 +234,25 @@
         "b": "+320"
       },
       "spread": {
-        "line": -24,
-        "a": "−24.0",
-        "b": "+24.0",
+        "line": -24.5,
+        "a": "−24.5",
+        "b": "+24.5",
         "price": "−110",
-        "pCover": 50.2
+        "pCover": 49.7
       },
       "total": {
-        "line": 256.5,
+        "line": 256,
         "over": "−110",
         "under": "−110",
-        "pOver": 49.9
+        "pOver": 50.1
       },
       "projected": {
         "a": 141.1,
         "b": 116.6
       },
       "simMedian": {
-        "a": 139.8,
-        "b": 115.4
+        "a": 139.6,
+        "b": 115
       }
     }
   ],
@@ -258,57 +265,57 @@
           "rosterId": 9,
           "manager": "goochsniffer2nd",
           "team": "Loan Shark",
-          "pct": 26.3,
-          "price": "+200"
-        },
-        {
-          "rosterId": 12,
-          "manager": "TheHumSack",
-          "team": "Death By Foriegn War ",
-          "pct": 19.3,
-          "price": "+310"
-        },
-        {
-          "rosterId": 10,
-          "manager": "MBurnes",
-          "team": "George Droyd",
-          "pct": 18.5,
-          "price": "+330"
-        },
-        {
-          "rosterId": 7,
-          "manager": "prozan",
-          "team": "Perc Thuggins",
-          "pct": 10.8,
-          "price": "+640"
+          "pct": 23.6,
+          "price": "+240"
         },
         {
           "rosterId": 4,
           "manager": "arnst",
           "team": "Need Loan HMU",
-          "pct": 10.2,
-          "price": "+690"
+          "pct": 20.9,
+          "price": "+280"
+        },
+        {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War ",
+          "pct": 17.1,
+          "price": "+370"
+        },
+        {
+          "rosterId": 10,
+          "manager": "MBurnes",
+          "team": "George Droyd",
+          "pct": 16.2,
+          "price": "+400"
+        },
+        {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins",
+          "pct": 9.4,
+          "price": "+750"
         },
         {
           "rosterId": 11,
           "manager": "FonckYou",
           "team": "Gus’s Balls",
-          "pct": 9.5,
-          "price": "+740"
+          "pct": 8.3,
+          "price": "+860"
         },
         {
           "rosterId": 5,
           "manager": "Christopheryu21",
           "team": "Need Crumbs HMU",
-          "pct": 4.3,
-          "price": "+1750"
+          "pct": 3.6,
+          "price": "+2100"
         },
         {
           "rosterId": 8,
           "manager": "A5Kobe",
           "team": "Beriousbeast",
-          "pct": 1,
-          "price": "+7800"
+          "pct": 0.8,
+          "price": "+9900"
         }
       ]
     },
@@ -320,57 +327,57 @@
           "rosterId": 8,
           "manager": "A5Kobe",
           "team": "Beriousbeast",
-          "pct": 45.8,
-          "price": "−135"
+          "pct": 47.8,
+          "price": "−150"
         },
         {
           "rosterId": 5,
           "manager": "Christopheryu21",
           "team": "Need Crumbs HMU",
-          "pct": 17.5,
-          "price": "+360"
+          "pct": 18.8,
+          "price": "+330"
         },
         {
           "rosterId": 7,
           "manager": "prozan",
           "team": "Perc Thuggins",
-          "pct": 8.8,
-          "price": "+810"
-        },
-        {
-          "rosterId": 4,
-          "manager": "arnst",
-          "team": "Need Loan HMU",
-          "pct": 8.6,
-          "price": "+830"
+          "pct": 9.4,
+          "price": "+750"
         },
         {
           "rosterId": 11,
           "manager": "FonckYou",
           "team": "Gus’s Balls",
-          "pct": 7.5,
-          "price": "+970"
+          "pct": 8.2,
+          "price": "+880"
         },
         {
           "rosterId": 10,
           "manager": "MBurnes",
           "team": "George Droyd",
-          "pct": 4.8,
-          "price": "+1550"
+          "pct": 5.1,
+          "price": "+1500"
         },
         {
           "rosterId": 12,
           "manager": "TheHumSack",
           "team": "Death By Foriegn War ",
-          "pct": 4.2,
-          "price": "+1800"
+          "pct": 4.6,
+          "price": "+1650"
+        },
+        {
+          "rosterId": 4,
+          "manager": "arnst",
+          "team": "Need Loan HMU",
+          "pct": 3.3,
+          "price": "+2300"
         },
         {
           "rosterId": 9,
           "manager": "goochsniffer2nd",
           "team": "Loan Shark",
-          "pct": 2.8,
-          "price": "+2700"
+          "pct": 2.9,
+          "price": "+2650"
         }
       ]
     },
@@ -386,50 +393,8 @@
           "manager": "A5Kobe",
           "team": "Beriousbeast"
         },
-        "pct": 11.8,
-        "price": "+690"
-      },
-      {
-        "low": {
-          "rosterId": 12,
-          "manager": "TheHumSack",
-          "team": "Death By Foriegn War "
-        },
-        "high": {
-          "rosterId": 8,
-          "manager": "A5Kobe",
-          "team": "Beriousbeast"
-        },
-        "pct": 8.9,
-        "price": "+950"
-      },
-      {
-        "low": {
-          "rosterId": 10,
-          "manager": "MBurnes",
-          "team": "George Droyd"
-        },
-        "high": {
-          "rosterId": 8,
-          "manager": "A5Kobe",
-          "team": "Beriousbeast"
-        },
-        "pct": 8.7,
-        "price": "+970"
-      },
-      {
-        "low": {
-          "rosterId": 7,
-          "manager": "prozan",
-          "team": "Perc Thuggins"
-        },
-        "high": {
-          "rosterId": 8,
-          "manager": "A5Kobe",
-          "team": "Beriousbeast"
-        },
-        "pct": 5.1,
-        "price": "+1700"
+        "pct": 11,
+        "price": "+740"
       },
       {
         "low": {
@@ -442,8 +407,50 @@
           "manager": "A5Kobe",
           "team": "Beriousbeast"
         },
-        "pct": 4.8,
-        "price": "+1800"
+        "pct": 10,
+        "price": "+830"
+      },
+      {
+        "low": {
+          "rosterId": 12,
+          "manager": "TheHumSack",
+          "team": "Death By Foriegn War "
+        },
+        "high": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast"
+        },
+        "pct": 8.3,
+        "price": "+1000"
+      },
+      {
+        "low": {
+          "rosterId": 10,
+          "manager": "MBurnes",
+          "team": "George Droyd"
+        },
+        "high": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast"
+        },
+        "pct": 7.9,
+        "price": "+1050"
+      },
+      {
+        "low": {
+          "rosterId": 7,
+          "manager": "prozan",
+          "team": "Perc Thuggins"
+        },
+        "high": {
+          "rosterId": 8,
+          "manager": "A5Kobe",
+          "team": "Beriousbeast"
+        },
+        "pct": 4.6,
+        "price": "+1950"
       },
       {
         "low": {
@@ -456,8 +463,8 @@
           "manager": "Christopheryu21",
           "team": "Need Crumbs HMU"
         },
-        "pct": 4.7,
-        "price": "+1850"
+        "pct": 4.4,
+        "price": "+2050"
       }
     ],
     "season": {
@@ -478,14 +485,14 @@
         "rosterId": 11,
         "manager": "FonckYou",
         "team": "Gus’s Balls",
-        "projFinish": 1.5,
-        "medianFinish": 2,
+        "projFinish": 1.4,
+        "medianFinish": 12,
         "projWins": 7,
         "projLosses": 7,
         "projPoints": 1540,
         "dist": [
-          48.8,
-          51.2,
+          64.2,
+          35.8,
           0,
           0,
           0,
@@ -501,14 +508,14 @@
           {
             "place": 1,
             "label": "$450",
-            "pct": 48.8,
-            "price": "−110"
+            "pct": 64.2,
+            "price": "−220"
           },
           {
             "place": 2,
             "label": "$100",
-            "pct": 51.2,
-            "price": "−120"
+            "pct": 35.8,
+            "price": "+160"
           },
           {
             "place": 3,
@@ -534,14 +541,14 @@
         "rosterId": 4,
         "manager": "arnst",
         "team": "Need Loan HMU",
-        "projFinish": 1.5,
-        "medianFinish": 12,
+        "projFinish": 1.6,
+        "medianFinish": 2,
         "projWins": 9,
         "projLosses": 5,
         "projPoints": 1885,
         "dist": [
-          51.2,
-          48.8,
+          35.8,
+          64.2,
           0,
           0,
           0,
@@ -557,14 +564,14 @@
           {
             "place": 1,
             "label": "$450",
-            "pct": 51.2,
-            "price": "−120"
+            "pct": 35.8,
+            "price": "+160"
           },
           {
             "place": 2,
             "label": "$100",
-            "pct": 48.8,
-            "price": "−110"
+            "pct": 64.2,
+            "price": "−220"
           },
           {
             "place": 3,
@@ -598,8 +605,8 @@
         "dist": [
           0,
           0,
-          79.2,
-          20.8,
+          79.3,
+          20.7,
           0,
           0,
           0,
@@ -625,13 +632,13 @@
           {
             "place": 3,
             "label": "$50",
-            "pct": 79.2,
-            "price": "−570"
+            "pct": 79.3,
+            "price": "−580"
           },
           {
             "place": 4,
             "label": "the interest",
-            "pct": 20.8,
+            "pct": 20.7,
             "price": "+350"
           }
         ],
@@ -654,8 +661,8 @@
         "dist": [
           0,
           0,
-          20.8,
-          79.2,
+          20.7,
+          79.3,
           0,
           0,
           0,
@@ -681,14 +688,14 @@
           {
             "place": 3,
             "label": "$50",
-            "pct": 20.8,
+            "pct": 20.7,
             "price": "+350"
           },
           {
             "place": 4,
             "label": "the interest",
-            "pct": 79.2,
-            "price": "−570"
+            "pct": 79.3,
+            "price": "−580"
           }
         ],
         "inTheMoney": 100,
@@ -1054,8 +1061,8 @@
           0,
           0,
           0,
-          48.5,
-          51.5
+          48.6,
+          51.4
         ],
         "money": [
           {
@@ -1087,7 +1094,7 @@
         "playoffs": 0,
         "bye": 0,
         "pointsTitle": 0,
-        "last": 51.5,
+        "last": 51.4,
         "rank": 11
       },
       {
@@ -1110,8 +1117,8 @@
           0,
           0,
           0,
-          51.5,
-          48.5
+          51.4,
+          48.6
         ],
         "money": [
           {
@@ -1143,7 +1150,7 @@
         "playoffs": 0,
         "bye": 0,
         "pointsTitle": 0,
-        "last": 48.5,
+        "last": 48.6,
         "rank": 12
       }
     ],
@@ -1154,18 +1161,18 @@
         "pays": "$450",
         "rows": [
           {
-            "rosterId": 4,
-            "manager": "arnst",
-            "team": "Need Loan HMU",
-            "pct": 51.2,
-            "price": "−120"
-          },
-          {
             "rosterId": 11,
             "manager": "FonckYou",
             "team": "Gus’s Balls",
-            "pct": 48.8,
-            "price": "−110"
+            "pct": 64.2,
+            "price": "−220"
+          },
+          {
+            "rosterId": 4,
+            "manager": "arnst",
+            "team": "Need Loan HMU",
+            "pct": 35.8,
+            "price": "+160"
           },
           {
             "rosterId": 8,
@@ -1249,14 +1256,14 @@
             "rosterId": 12,
             "manager": "TheHumSack",
             "team": "Death By Foriegn War ",
-            "pct": 51.5,
+            "pct": 51.4,
             "price": "−125"
           },
           {
             "rosterId": 10,
             "manager": "MBurnes",
             "team": "George Droyd",
-            "pct": 48.5,
+            "pct": 48.6,
             "price": "−110"
           },
           {
@@ -1698,7 +1705,7 @@
       "rosterId": 4,
       "manager": "arnst",
       "team": "Need Loan HMU",
-      "projected": 130.5,
+      "projected": 118.2,
       "players": [
         {
           "slot": "QB",
@@ -1709,17 +1716,17 @@
         },
         {
           "slot": "RB",
-          "name": "Christian McCaffrey",
-          "position": "RB",
-          "team": "SF",
-          "mu": 21.4
-        },
-        {
-          "slot": "RB",
           "name": "Chuba Hubbard",
           "position": "RB",
           "team": "CAR",
           "mu": 17.3
+        },
+        {
+          "slot": "RB",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "mu": 15.5
         },
         {
           "slot": "WR",
@@ -1744,17 +1751,17 @@
         },
         {
           "slot": "FLEX",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV",
-          "mu": 15.5
-        },
-        {
-          "slot": "FLEX",
           "name": "Jeremiyah Love",
           "position": "RB",
           "team": "ARI",
           "mu": 11.3
+        },
+        {
+          "slot": "FLEX",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "mu": 9.1
         },
         {
           "slot": "K",

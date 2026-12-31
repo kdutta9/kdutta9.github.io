@@ -45,7 +45,14 @@
     "scoringKeys": 147,
     "throughWeek": 14,
     "mae": 0.2383,
-    "overrides": [],
+    "overrides": [
+      {
+        "player": "Christian McCaffrey",
+        "was": 21.4,
+        "pts": 0,
+        "note": "kidney, expected to miss, priced as out 12-31"
+      }
+    ],
     "disclosures": [
       "Rosters frozen as of the pull — trades and pickups after it are not priced. A slot nobody on the roster can play is priced at the best free agent eligible for it, and marked waivers.",
       "Lineups simulated as optimal; real managers are not, so totals run a touch high.",
@@ -69,30 +76,30 @@
         "team": "T-Posers"
       },
       "moneyline": {
-        "pA": 61.6,
-        "a": "−195",
-        "b": "+140"
+        "pA": 69.4,
+        "a": "−290",
+        "b": "+200"
       },
       "spread": {
-        "line": -10,
-        "a": "−10.0",
-        "b": "+10.0",
+        "line": -17.5,
+        "a": "−17.5",
+        "b": "+17.5",
         "price": "−110",
-        "pCover": 50.1
+        "pCover": 50
       },
       "total": {
-        "line": 278,
+        "line": 270.5,
         "over": "−110",
         "under": "−110",
-        "pOver": 50
+        "pOver": 50.1
       },
       "projected": {
         "a": 145.2,
-        "b": 134.6
+        "b": 127.4
       },
       "simMedian": {
-        "a": 143.4,
-        "b": 132.9
+        "a": 143.5,
+        "b": 125.7
       }
     },
     {
@@ -108,19 +115,19 @@
         "team": "❄️"
       },
       "moneyline": {
-        "pA": 65.1,
-        "a": "−230",
-        "b": "+165"
+        "pA": 65.3,
+        "a": "−240",
+        "b": "+170"
       },
       "spread": {
         "line": -12.5,
         "a": "−12.5",
         "b": "+12.5",
         "price": "−110",
-        "pCover": 49.9
+        "pCover": 49.8
       },
       "total": {
-        "line": 234,
+        "line": 233.5,
         "over": "−110",
         "under": "−110",
         "pOver": 50.1
@@ -130,7 +137,7 @@
         "b": 111.7
       },
       "simMedian": {
-        "a": 122.4,
+        "a": 122.1,
         "b": 110.3
       }
     }
@@ -144,29 +151,29 @@
           "rosterId": 6,
           "manager": "tushawarma",
           "team": "❄️",
-          "pct": 52.8,
-          "price": "−195"
+          "pct": 49.2,
+          "price": "−160"
         },
         {
           "rosterId": 2,
           "manager": "shayaz",
           "team": "Step Brockers",
-          "pct": 26.9,
-          "price": "+195"
+          "pct": 24.6,
+          "price": "+220"
         },
         {
           "rosterId": 8,
           "manager": "kdutta",
           "team": "T-Posers",
-          "pct": 13.5,
-          "price": "+490"
+          "pct": 20.1,
+          "price": "+300"
         },
         {
           "rosterId": 7,
           "manager": "jirish42",
           "team": "Jahmyracle on Ice",
-          "pct": 6.7,
-          "price": "+1100"
+          "pct": 6,
+          "price": "+1200"
         }
       ]
     },
@@ -189,14 +196,14 @@
         "rosterId": 7,
         "manager": "jirish42",
         "team": "Jahmyracle on Ice",
-        "projFinish": 1.4,
+        "projFinish": 1.3,
         "medianFinish": 10,
         "projWins": 8,
         "projLosses": 6,
         "projPoints": 2020,
         "dist": [
-          61.6,
-          38.4,
+          69.4,
+          30.6,
           0,
           0,
           0,
@@ -210,14 +217,14 @@
           {
             "place": 1,
             "label": "$350",
-            "pct": 61.6,
-            "price": "−195"
+            "pct": 69.4,
+            "price": "−290"
           },
           {
             "place": 2,
             "label": "$100",
-            "pct": 38.4,
-            "price": "+140"
+            "pct": 30.6,
+            "price": "+200"
           },
           {
             "place": 3,
@@ -237,14 +244,14 @@
         "rosterId": 8,
         "manager": "kdutta",
         "team": "T-Posers",
-        "projFinish": 1.6,
+        "projFinish": 1.7,
         "medianFinish": 2,
         "projWins": 9,
         "projLosses": 5,
         "projPoints": 1899,
         "dist": [
-          38.4,
-          61.6,
+          30.6,
+          69.4,
           0,
           0,
           0,
@@ -258,14 +265,14 @@
           {
             "place": 1,
             "label": "$350",
-            "pct": 38.4,
-            "price": "+140"
+            "pct": 30.6,
+            "price": "+200"
           },
           {
             "place": 2,
             "label": "$100",
-            "pct": 61.6,
-            "price": "−195"
+            "pct": 69.4,
+            "price": "−290"
           },
           {
             "place": 3,
@@ -293,8 +300,8 @@
         "dist": [
           0,
           0,
-          65.1,
-          34.9,
+          65.3,
+          34.7,
           0,
           0,
           0,
@@ -318,11 +325,11 @@
           {
             "place": 3,
             "label": "$50",
-            "pct": 65.1,
-            "price": "−230"
+            "pct": 65.3,
+            "price": "−240"
           }
         ],
-        "inTheMoney": 65.1,
+        "inTheMoney": 65.3,
         "playoffs": 100,
         "bye": 0,
         "pointsTitle": 0,
@@ -341,8 +348,8 @@
         "dist": [
           0,
           0,
-          34.9,
-          65.1,
+          34.7,
+          65.3,
           0,
           0,
           0,
@@ -366,11 +373,11 @@
           {
             "place": 3,
             "label": "$50",
-            "pct": 34.9,
-            "price": "+165"
+            "pct": 34.7,
+            "price": "+170"
           }
         ],
-        "inTheMoney": 34.9,
+        "inTheMoney": 34.7,
         "playoffs": 100,
         "bye": 0,
         "pointsTitle": 0,
@@ -676,15 +683,15 @@
             "rosterId": 7,
             "manager": "jirish42",
             "team": "Jahmyracle on Ice",
-            "pct": 61.6,
-            "price": "−195"
+            "pct": 69.4,
+            "price": "−290"
           },
           {
             "rosterId": 8,
             "manager": "kdutta",
             "team": "T-Posers",
-            "pct": 38.4,
-            "price": "+140"
+            "pct": 30.6,
+            "price": "+200"
           },
           {
             "rosterId": 6,
@@ -1436,7 +1443,7 @@
       "rosterId": 8,
       "manager": "kdutta",
       "team": "T-Posers",
-      "projected": 134.6,
+      "projected": 127.4,
       "players": [
         {
           "slot": "QB",
@@ -1447,17 +1454,17 @@
         },
         {
           "slot": "RB",
-          "name": "Christian McCaffrey",
-          "position": "RB",
-          "team": "SF",
-          "mu": 21.4
-        },
-        {
-          "slot": "RB",
           "name": "James Cook III",
           "position": "RB",
           "team": "BUF",
           "mu": 17
+        },
+        {
+          "slot": "RB",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "mu": 15.7
         },
         {
           "slot": "WR",
@@ -1482,10 +1489,10 @@
         },
         {
           "slot": "FLEX",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB",
-          "mu": 15.7
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX",
+          "mu": 14.2
         },
         {
           "slot": "K",

@@ -1,0 +1,32 @@
+{
+  "4034": {
+    "player": "Christian McCaffrey",
+    "was": 21.4,
+    "pts": 0,
+    "note": "kidney, expected to miss, priced as out 12-31",
+    "stats": {
+      "bonus_rec_rb": 0,
+      "fum": 0,
+      "fum_lost": 0,
+      "gp": 0,
+      "pts_ppr": 0,
+      "rec": 0,
+      "rec_0_4": 0,
+      "rec_10_19": 0,
+      "rec_20_29": 0,
+      "rec_2pt": 0,
+      "rec_30_39": 0,
+      "rec_40p": 0,
+      "rec_5_9": 0,
+      "rec_fd": 0,
+      "rec_td": 0,
+      "rec_yd": 0,
+      "rush_2pt": 0,
+      "rush_40p": 0,
+      "rush_att": 0,
+      "rush_fd": 0,
+      "rush_td": 0,
+      "rush_yd": 0
+    }
+  }
+}

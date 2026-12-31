@@ -37,7 +37,14 @@
     "scoringKeys": 42,
     "throughWeek": 14,
     "mae": 0.0191,
-    "overrides": [],
+    "overrides": [
+      {
+        "player": "Christian McCaffrey",
+        "was": 21.4,
+        "pts": 0,
+        "note": "kidney, expected to miss, priced as out 12-31"
+      }
+    ],
     "disclosures": [
       "Rosters frozen as of the pull — trades and pickups after it are not priced. A slot nobody on the roster can play is priced at the best free agent eligible for it, and marked waivers.",
       "Lineups simulated as optimal; real managers are not, so totals run a touch high.",
@@ -51,40 +58,40 @@
     {
       "round": "CHAMPIONSHIP",
       "a": {
-        "rosterId": 5,
-        "manager": "kdutta",
-        "team": "3 AM afters in bull room"
-      },
-      "b": {
         "rosterId": 11,
         "manager": "rnath499",
         "team": "The Washington Redskins"
       },
+      "b": {
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room"
+      },
       "moneyline": {
-        "pA": 52.9,
-        "a": "−130",
-        "b": "−100"
+        "pA": 59.9,
+        "a": "−180",
+        "b": "+130"
       },
       "spread": {
-        "line": -2.5,
-        "a": "−2.5",
-        "b": "+2.5",
+        "line": -8,
+        "a": "−8.0",
+        "b": "+8.0",
         "price": "−110",
-        "pCover": 49.9
+        "pCover": 50.1
       },
       "total": {
-        "line": 278.5,
+        "line": 268,
         "over": "−110",
         "under": "−110",
-        "pOver": 50
+        "pOver": 50.3
       },
       "projected": {
-        "a": 141.1,
-        "b": 138.4
+        "a": 138.4,
+        "b": 130.6
       },
       "simMedian": {
-        "a": 139.9,
-        "b": 137.1
+        "a": 137.2,
+        "b": 129.5
       }
     },
     {
@@ -100,30 +107,30 @@
         "team": "Empyrean Athletic"
       },
       "moneyline": {
-        "pA": 73.9,
-        "a": "−390",
-        "b": "+260"
+        "pA": 73.8,
+        "a": "−380",
+        "b": "+250"
       },
       "spread": {
         "line": -21.5,
         "a": "−21.5",
         "b": "+21.5",
         "price": "−110",
-        "pCover": 50
+        "pCover": 49.8
       },
       "total": {
-        "line": 275,
+        "line": 274.5,
         "over": "−110",
         "under": "−110",
-        "pOver": 49.9
+        "pOver": 50.2
       },
       "projected": {
         "a": 149,
         "b": 127.2
       },
       "simMedian": {
-        "a": 147.4,
-        "b": 125.8
+        "a": 147.3,
+        "b": 125.9
       }
     },
     {
@@ -139,30 +146,30 @@
         "team": "Trust the Process"
       },
       "moneyline": {
-        "pA": 61.4,
+        "pA": 61.8,
         "a": "−195",
-        "b": "+140"
+        "b": "+145"
       },
       "spread": {
-        "line": -8.5,
-        "a": "−8.5",
-        "b": "+8.5",
+        "line": -9,
+        "a": "−9.0",
+        "b": "+9.0",
         "price": "−110",
-        "pCover": 50.1
+        "pCover": 49.7
       },
       "total": {
         "line": 235,
         "over": "−110",
         "under": "−110",
-        "pOver": 50.1
+        "pOver": 50.2
       },
       "projected": {
         "a": 122.6,
         "b": 113.6
       },
       "simMedian": {
-        "a": 121.1,
-        "b": 112.6
+        "a": 121.2,
+        "b": 112.5
       }
     },
     {
@@ -183,17 +190,17 @@
         "b": "+200"
       },
       "spread": {
-        "line": -15.5,
-        "a": "−15.5",
-        "b": "+15.5",
+        "line": -16,
+        "a": "−16.0",
+        "b": "+16.0",
         "price": "−110",
-        "pCover": 50.2
+        "pCover": 49.8
       },
       "total": {
         "line": 246.5,
         "over": "−110",
         "under": "−110",
-        "pOver": 50.2
+        "pOver": 50.1
       },
       "projected": {
         "a": 132.3,
@@ -201,7 +208,7 @@
       },
       "simMedian": {
         "a": 130.5,
-        "b": 114.8
+        "b": 114.6
       }
     }
   ],
@@ -214,57 +221,57 @@
           "rosterId": 9,
           "manager": "Christopheryu21",
           "team": "Trust the Process",
-          "pct": 28.4,
-          "price": "+180"
+          "pct": 27.2,
+          "price": "+195"
         },
         {
           "rosterId": 3,
           "manager": "Keeyan99",
           "team": "Yan Dynasty",
-          "pct": 25.4,
-          "price": "+220"
+          "pct": 24.2,
+          "price": "+230"
         },
         {
           "rosterId": 10,
           "manager": "ethansmith2580",
           "team": "‘22 LA Rams ",
-          "pct": 15.9,
-          "price": "+400"
+          "pct": 15.1,
+          "price": "+430"
         },
         {
           "rosterId": 7,
           "manager": "samlaur",
           "team": "Empyrean Athletic",
-          "pct": 11.9,
-          "price": "+570"
-        },
-        {
-          "rosterId": 4,
-          "manager": "MBurnes",
-          "team": "Little St. Lane’s",
-          "pct": 8.1,
-          "price": "+880"
-        },
-        {
-          "rosterId": 11,
-          "manager": "rnath499",
-          "team": "The Washington Redskins",
-          "pct": 4.3,
-          "price": "+1750"
+          "pct": 11.1,
+          "price": "+620"
         },
         {
           "rosterId": 5,
           "manager": "kdutta",
           "team": "3 AM afters in bull room",
-          "pct": 3.9,
-          "price": "+1950"
+          "pct": 8.6,
+          "price": "+830"
+        },
+        {
+          "rosterId": 4,
+          "manager": "MBurnes",
+          "team": "Little St. Lane’s",
+          "pct": 7.7,
+          "price": "+940"
+        },
+        {
+          "rosterId": 11,
+          "manager": "rnath499",
+          "team": "The Washington Redskins",
+          "pct": 4.2,
+          "price": "+1800"
         },
         {
           "rosterId": 2,
           "manager": "tal262000",
           "team": "The DNs",
-          "pct": 2.1,
-          "price": "+3800"
+          "pct": 1.9,
+          "price": "+4000"
         }
       ],
       "parlay": {
@@ -287,17 +294,17 @@
     ],
     "standings": [
       {
-        "rosterId": 5,
-        "manager": "kdutta",
-        "team": "3 AM afters in bull room",
-        "projFinish": 1.5,
+        "rosterId": 11,
+        "manager": "rnath499",
+        "team": "The Washington Redskins",
+        "projFinish": 1.4,
         "medianFinish": 12,
-        "projWins": 8,
-        "projLosses": 6,
-        "projPoints": 1945,
+        "projWins": 9,
+        "projLosses": 5,
+        "projPoints": 1821,
         "dist": [
-          52.9,
-          47.1,
+          59.9,
+          40.1,
           0,
           0,
           0,
@@ -313,11 +320,11 @@
           {
             "place": 1,
             "label": "$1,200",
-            "pct": 52.9,
-            "price": "−130"
+            "pct": 59.9,
+            "price": "−180"
           }
         ],
-        "inTheMoney": 52.9,
+        "inTheMoney": 59.9,
         "playoffs": 100,
         "bye": 0,
         "pointsTitle": 0,
@@ -325,17 +332,17 @@
         "rank": 1
       },
       {
-        "rosterId": 11,
-        "manager": "rnath499",
-        "team": "The Washington Redskins",
-        "projFinish": 1.5,
+        "rosterId": 5,
+        "manager": "kdutta",
+        "team": "3 AM afters in bull room",
+        "projFinish": 1.6,
         "medianFinish": 2,
-        "projWins": 9,
-        "projLosses": 5,
-        "projPoints": 1821,
+        "projWins": 8,
+        "projLosses": 6,
+        "projPoints": 1945,
         "dist": [
-          47.1,
-          52.9,
+          40.1,
+          59.9,
           0,
           0,
           0,
@@ -351,11 +358,11 @@
           {
             "place": 1,
             "label": "$1,200",
-            "pct": 47.1,
-            "price": "−100"
+            "pct": 40.1,
+            "price": "+130"
           }
         ],
-        "inTheMoney": 47.1,
+        "inTheMoney": 40.1,
         "playoffs": 100,
         "bye": 0,
         "pointsTitle": 0,
@@ -374,8 +381,8 @@
         "dist": [
           0,
           0,
-          73.9,
-          26.1,
+          73.8,
+          26.2,
           0,
           0,
           0,
@@ -412,8 +419,8 @@
         "dist": [
           0,
           0,
-          26.1,
-          73.9,
+          26.2,
+          73.8,
           0,
           0,
           0,
@@ -686,8 +693,8 @@
           0,
           0,
           0,
-          61.4,
-          38.6
+          61.8,
+          38.2
         ],
         "money": [
           {
@@ -701,7 +708,7 @@
         "playoffs": 0,
         "bye": 0,
         "pointsTitle": 0,
-        "last": 38.6,
+        "last": 38.2,
         "rank": 11
       },
       {
@@ -724,8 +731,8 @@
           0,
           0,
           0,
-          38.6,
-          61.4
+          38.2,
+          61.8
         ],
         "money": [
           {
@@ -739,7 +746,7 @@
         "playoffs": 0,
         "bye": 0,
         "pointsTitle": 0,
-        "last": 61.4,
+        "last": 61.8,
         "rank": 12
       }
     ],
@@ -750,18 +757,18 @@
         "pays": "$1,200",
         "rows": [
           {
-            "rosterId": 5,
-            "manager": "kdutta",
-            "team": "3 AM afters in bull room",
-            "pct": 52.9,
-            "price": "−130"
-          },
-          {
             "rosterId": 11,
             "manager": "rnath499",
             "team": "The Washington Redskins",
-            "pct": 47.1,
-            "price": "−100"
+            "pct": 59.9,
+            "price": "−180"
+          },
+          {
+            "rosterId": 5,
+            "manager": "kdutta",
+            "team": "3 AM afters in bull room",
+            "pct": 40.1,
+            "price": "+130"
           },
           {
             "rosterId": 10,
@@ -845,15 +852,15 @@
             "rosterId": 9,
             "manager": "Christopheryu21",
             "team": "Trust the Process",
-            "pct": 61.4,
+            "pct": 61.8,
             "price": "−195"
           },
           {
             "rosterId": 10,
             "manager": "ethansmith2580",
             "team": "‘22 LA Rams ",
-            "pct": 38.6,
-            "price": "+140"
+            "pct": 38.2,
+            "price": "+145"
           },
           {
             "rosterId": 5,
@@ -1372,7 +1379,7 @@
       "rosterId": 5,
       "manager": "kdutta",
       "team": "3 AM afters in bull room",
-      "projected": 141.1,
+      "projected": 130.6,
       "players": [
         {
           "slot": "QB",
@@ -1383,17 +1390,17 @@
         },
         {
           "slot": "RB",
-          "name": "Christian McCaffrey",
-          "position": "RB",
-          "team": "SF",
-          "mu": 21.4
-        },
-        {
-          "slot": "RB",
           "name": "James Cook III",
           "position": "RB",
           "team": "BUF",
           "mu": 17
+        },
+        {
+          "slot": "RB",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "mu": 15.7
         },
         {
           "slot": "WR",
@@ -1418,17 +1425,17 @@
         },
         {
           "slot": "FLEX",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB",
-          "mu": 15.7
-        },
-        {
-          "slot": "FLEX",
           "name": "Garrett Wilson",
           "position": "WR",
           "team": "NYJ",
           "mu": 12.7
+        },
+        {
+          "slot": "FLEX",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN",
+          "mu": 10.8
         },
         {
           "slot": "K",
